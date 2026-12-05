@@ -1,0 +1,3226 @@
+[
+  {
+    "id": 1,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S28",
+    "pregunta": "Al abrir esta página servida mediante http, ¿qué se imprime en la consola, en orden?",
+    "imagen": "",
+    "codigo": "<html>\n<head>\n  <script>console.log(document.getElementById('box'));</script>\n</head>\n<body>\n  <div id=\"box\"></div>\n  <script>console.log(document.getElementById('box') !== null);</script>\n</body>\n</html>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El elemento div en el script del head y true en el script del body"
+      },
+      {
+        "letra": "B",
+        "texto": "null en el script del head y false en el script del body"
+      },
+      {
+        "letra": "C",
+        "texto": "null en el script del head y true en el script del body"
+      },
+      {
+        "letra": "D",
+        "texto": "Un error de referencia en el head y true en el script del body"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: momento de ejecución de un script respecto a la carga del DOM. El navegador procesa el HTML de arriba abajo y ejecuta cada <script> en cuanto lo encuentra. Cuando se ejecuta el script del head, el <div id=\"box\"> todavía no existe en el árbol DOM, así que getElementById no lo encuentra y devuelve null (no lanza ninguna excepción). Cuando se ejecuta el segundo script, el div ya ha sido creado, por lo que la comparación '!== null' da true. La opción C es correcta. La opción A supone que el navegador conoce el id antes de analizar el body. La opción B es incoherente: el div sí existe cuando se ejecuta el segundo script. La opción D confunde null con una excepción: getElementById nunca lanza ReferenceError al no encontrar un elemento. Por eso, si el script va en el head, hay que esperar a DOMContentLoaded o colocarlo al final del body."
+  },
+  {
+    "id": 2,
+    "tema": 4,
+    "tipo": "comparacion",
+    "diapositiva": "T4.1-S6",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre DOM y BOM es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El BOM agrupa elementos del navegador como historial o peticiones de red y tiene al DOM como propiedad"
+      },
+      {
+        "letra": "B",
+        "texto": "El DOM tiene al BOM como una de sus propiedades y gestiona además el historial y las peticiones de red"
+      },
+      {
+        "letra": "C",
+        "texto": "El DOM y el BOM son bibliotecas independientes y ninguna es propiedad de la otra en el navegador"
+      },
+      {
+        "letra": "D",
+        "texto": "El BOM sirve para manipular el documento HTML cargado y el DOM para acceder al historial del navegador"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: relación entre DOM y BOM. El DOM es la biblioteca para manipular el documento HTML cargado (insertar y eliminar elementos, eventos, propiedades). El BOM da acceso a otros elementos del navegador (historial, peticiones de red AJAX, etc.) y tiene como propiedad al DOM; por eso la variable global document es accesible desde el objeto global del navegador. La opción A es correcta. La opción B invierte la relación de contención y atribuye al DOM funciones del BOM. La opción C niega la pertenencia, que el temario establece explícitamente. La opción D intercambia los papeles de ambas bibliotecas."
+  },
+  {
+    "id": 3,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.1-S8",
+    "pregunta": "Un equipo clasifica las herramientas de un proyecto web. ¿Qué clasificación es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Map: librería del navegador; Date y fetch: librería del lenguaje; jQuery: librería de terceros"
+      },
+      {
+        "letra": "B",
+        "texto": "Map y Date: librería del lenguaje; fetch: librería de terceros; jQuery: librería del navegador"
+      },
+      {
+        "letra": "C",
+        "texto": "Map, Date y fetch: librería del lenguaje; jQuery: librería de terceros con soporte nativo"
+      },
+      {
+        "letra": "D",
+        "texto": "Map y Date: librería del lenguaje; fetch: librería del navegador; jQuery: librería de terceros"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: tipos de librerías JavaScript. La librería del lenguaje incluye String, Array, Map, Date, Math; la del navegador incluye DOM, BOM y fetch; las de terceros (comunidad o compañías) se declaran en el HTML o se gestionan con Node.js y un bundler, como jQuery. La opción D es la única que respeta esa clasificación. La opción A coloca Map en el navegador y fetch en el lenguaje. La opción B convierte fetch en librería de terceros y jQuery en nativa del navegador. La opción C trata fetch como parte del lenguaje, cuando es una API del navegador, y atribuye a jQuery un soporte nativo que no tiene."
+  },
+  {
+    "id": 4,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S17",
+    "pregunta": "Con el script al final del body, ¿qué ve el usuario y qué ocurre en la consola?",
+    "imagen": "",
+    "codigo": "<p class=\"cita\">Primera</p>\n<p class=\"cita\">Segunda</p>\n<script>\n  let citas = document.getElementsByClassName('cita');\n  citas.innerHTML = '<b>Cambiada</b>';\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Los dos párrafos pasan a mostrar «Cambiada» en negrita"
+      },
+      {
+        "letra": "B",
+        "texto": "Los dos párrafos siguen igual y no se produce ningún error"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo el primer párrafo pasa a mostrar «Cambiada» en negrita"
+      },
+      {
+        "letra": "D",
+        "texto": "Los párrafos no cambian y se lanza un TypeError al asignar sobre una colección"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: getElementsByClassName devuelve una colección de nodos, no un nodo. innerHTML es una propiedad de cada elemento, no de la colección. Asignar citas.innerHTML = ... crea simplemente una propiedad nueva en el objeto colección: no hay error y el DOM no se modifica. Habría que recorrer la colección (citas[0].innerHTML = ...). La opción B es correcta. Las opciones A y C suponen que la colección propaga la asignación a todos sus elementos o al primero. La opción D acierta en que nada cambia, pero JavaScript permite añadir propiedades a un objeto, por lo que no lanza TypeError."
+  },
+  {
+    "id": 5,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S18",
+    "pregunta": "Tras ejecutar el script, ¿qué contenido visible tiene el div?",
+    "imagen": "",
+    "codigo": "<div id=\"c\"><p>Uno</p></div>\n<script>\n  const c = document.getElementById('c');\n  c.innerHTML = '<p>Dos</p>';\n  c.innerHTML += '<p>Tres</p>';\n  c.innerHTML = c.innerHTML + '<p>Cuatro</p>';\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Dos, Tres y Cuatro, cada uno en su párrafo; «Uno» ha desaparecido"
+      },
+      {
+        "letra": "B",
+        "texto": "Uno, Dos, Tres y Cuatro, porque cada asignación añade contenido al anterior"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo Cuatro, porque la última asignación reemplaza todo el contenido"
+      },
+      {
+        "letra": "D",
+        "texto": "Dos y Cuatro, porque «Tres» queda sobrescrito al reasignar innerHTML"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: diferencia entre asignar (=) y acumular (+=) con innerHTML. Paso a paso: la primera asignación con = sustituye <p>Uno</p> por <p>Dos</p>. La segunda usa += y añade Tres al final. La tercera asigna el contenido actual más Cuatro, así que lo conserva y añade. Resultado: Dos, Tres, Cuatro. La opción A es correcta. La opción B ignora que la primera asignación con = elimina «Uno». La opción C ignora que las dos últimas líneas concatenan el contenido previo. La opción D no entiende que += conserva el contenido anterior."
+  },
+  {
+    "id": 6,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S29",
+    "pregunta": "¿Qué ocurre al cargar esta página y pulsar el botón?",
+    "imagen": "",
+    "codigo": "<html>\n<head>\n  <script>\n    function greetings() {\n      document.getElementById('content').innerHTML = '<p>Hola Mundo!</p>';\n    }\n    let buttons = document.getElementsByTagName('button');\n    buttons[0].addEventListener('click', greetings);\n  </script>\n</head>\n<body>\n  <button>Saluda!</button>\n  <div id=\"content\"></div>\n</body>\n</html>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Funciona: la colección devuelta se rellena al terminar la carga y el listener se asocia entonces"
+      },
+      {
+        "letra": "B",
+        "texto": "Funciona: el navegador retrasa automáticamente los scripts del head hasta cargar el body"
+      },
+      {
+        "letra": "C",
+        "texto": "buttons[0] es undefined y se lanza un TypeError; el clic nunca ejecuta greetings"
+      },
+      {
+        "letra": "D",
+        "texto": "No hay error, pero el clic no hace nada porque addEventListener solo registra tras DOMContentLoaded"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: scripts en el head y carga del DOM. El script se ejecuta al analizarse el head, cuando el <button> aún no existe: getElementsByTagName devuelve una colección vacía y buttons[0] vale undefined. Llamar a addEventListener sobre undefined lanza un TypeError y el listener nunca se registra. La solución es envolver el código en un listener de DOMContentLoaded o colocar el script al final del body. La opción C es correcta. La opción A confunde colección viva con ejecución diferida: la línea buttons[0] se evalúa una sola vez, ahora. La opción B inventa un retraso automático que no existe. La opción D atribuye a addEventListener una espera que no tiene; el fallo es anterior."
+  },
+  {
+    "id": 7,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S30",
+    "pregunta": "¿Qué se imprime en la consola, en orden?",
+    "imagen": "",
+    "codigo": "<html>\n<head>\n  <script>\n    console.log('A');\n    document.addEventListener('DOMContentLoaded', function () {\n      console.log('B');\n    });\n  </script>\n</head>\n<body>\n  <script>\n    console.log('C');\n    document.addEventListener('DOMContentLoaded', function () {\n      console.log('D');\n    });\n  </script>\n</body>\n</html>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "A, C, D, B"
+      },
+      {
+        "letra": "B",
+        "texto": "A, C, B, D"
+      },
+      {
+        "letra": "C",
+        "texto": "A, B, C, D"
+      },
+      {
+        "letra": "D",
+        "texto": "A, B, D, C"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: orden de ejecución y evento DOMContentLoaded. Los scripts se ejecutan según se analiza el documento: primero el del head (imprime A y registra el listener B) y luego el del body (imprime C y registra el listener D). Cuando el documento termina de cargarse se dispara DOMContentLoaded y los listeners se ejecutan en el orden de registro: B y después D. La opción B es correcta. La opción A invierte el orden de los listeners. Las opciones C y D suponen que los listeners se ejecutan antes de terminar de analizar el body, cuando solo se disparan al final."
+  },
+  {
+    "id": 8,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S33",
+    "pregunta": "Tras ejecutar el script, ¿cómo se muestra el texto?",
+    "imagen": "",
+    "codigo": ".red { color: #F00; }\n.bold { font-weight: bold; }\n.italic { font-style: italic; }\n\n<div id=\"content\" class=\"red bold\">Hola Mundo!</div>\n<script>\n  let content = document.getElementById('content');\n  content.classList.remove('red');\n  content.classList.add('bold');\n  content.classList.toggle('italic');\n  content.classList.toggle('bold');\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En cursiva y en negrita, sin color rojo"
+      },
+      {
+        "letra": "B",
+        "texto": "En negrita, sin cursiva y sin color rojo"
+      },
+      {
+        "letra": "C",
+        "texto": "En rojo y cursiva, sin negrita"
+      },
+      {
+        "letra": "D",
+        "texto": "En cursiva, sin negrita y sin color rojo"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: classList.add, remove y toggle. Se parte de las clases red y bold. remove('red') deja bold. add('bold') no duplica una clase ya presente. toggle('italic') la añade (bold italic). toggle('bold') la quita porque estaba (italic). Resultado: solo italic. La opción D es correcta. La opción A supone que el segundo toggle no quita bold, por creer que add la duplicó. La opción B invierte el efecto de ambos toggles. La opción C ignora que remove('red') elimina el color."
+  },
+  {
+    "id": 9,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S40",
+    "pregunta": "¿Qué valores imprime la última línea?",
+    "imagen": "",
+    "codigo": "const book = { title: '1984', year: 1949 };\nconst a = '<p>${book.title} (${book.year})</p>';\nconst b = `<p>${book.title} (${book.year})</p>`;\nconst c = '<p>' + book.title + ' (' + book.year + ')</p>';\nconsole.log(a === b, b === c);",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "true true"
+      },
+      {
+        "letra": "B",
+        "texto": "true false"
+      },
+      {
+        "letra": "C",
+        "texto": "false true"
+      },
+      {
+        "letra": "D",
+        "texto": "false false"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: template literals. La interpolación ${...} solo funciona con comillas invertidas (backticks). La cadena a usa comillas simples, así que conserva literalmente el texto '${book.title}'. La cadena b se interpola como <p>1984 (1949)</p> y c, mediante concatenación, produce exactamente el mismo texto. Por tanto a === b es false y b === c es true. La opción C es correcta. La opción A cree que la interpolación funciona con cualquier comilla. La opción B invierte ambos resultados. La opción D ignora que concatenar y usar template literals generan la misma cadena."
+  },
+  {
+    "id": 10,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S43",
+    "pregunta": "Con <div id=\"content\"></div> vacío en el documento, ¿qué ve el usuario tras ejecutar el script?",
+    "imagen": "",
+    "codigo": "let text = \"<b>Hola</b>\";\nlet content = document.getElementById(\"content\");\nlet p = document.createElement(\"p\");\np.textContent = text;\ncontent.appendChild(p);\ncontent.innerHTML += \"<p>\" + text + \"</p>\";",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«Hola» en negrita en ambos párrafos, porque los dos usan la misma variable text"
+      },
+      {
+        "letra": "B",
+        "texto": "Primero el texto literal «<b>Hola</b>» y debajo «Hola» en negrita"
+      },
+      {
+        "letra": "C",
+        "texto": "El texto literal «<b>Hola</b>» en ambos párrafos, porque innerHTML escapa siempre las etiquetas"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo «Hola» en negrita, porque innerHTML += reemplaza el párrafo creado con createElement"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: textContent frente a innerHTML. textContent inserta el texto tal cual, sin interpretar etiquetas, por lo que el primer párrafo muestra literalmente <b>Hola</b>. Con innerHTML la cadena se interpreta como HTML y produce «Hola» en negrita. El operador += conserva el contenido previo (se serializa y se vuelve a interpretar, con el texto literal escapado), así que el primer párrafo sigue visible. La opción B es correcta. La opción A ignora que textContent no interpreta HTML. La opción C atribuye a innerHTML un escapado que no hace. La opción D cree que += sustituye el contenido en vez de añadirlo."
+  },
+  {
+    "id": 11,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S26",
+    "pregunta": "El script está al final del body y la página tiene un único botón. El usuario recarga y pulsa el botón dos veces. ¿Qué aparece en la consola?",
+    "imagen": "",
+    "codigo": "function greetings() {\n  console.log('Hola');\n}\nlet button = document.getElementsByTagName('button')[0];\nbutton.addEventListener('click', greetings());",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«Hola» tres veces: una al cargar y una por cada clic"
+      },
+      {
+        "letra": "B",
+        "texto": "«Hola» dos veces, una por cada clic, igual que pasando greetings sin paréntesis"
+      },
+      {
+        "letra": "C",
+        "texto": "Nada: addEventListener lanza un error al recibir un valor que no es una función"
+      },
+      {
+        "letra": "D",
+        "texto": "«Hola» una sola vez, al cargar la página; los clics no imprimen nada"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: pasar una referencia a función frente a invocarla. addEventListener espera la función (greetings), no su resultado. Con greetings() la función se ejecuta inmediatamente al evaluar los argumentos y imprime «Hola» en la carga; devuelve undefined, que es lo que recibe como manejador y no registra nada útil (no se lanza error). Los clics no hacen nada. En el atributo HTML onclick=\"greetings()\" los paréntesis sí son necesarios porque el atributo contiene código a ejecutar. La opción D es correcta. La opción A supone que además queda registrado como manejador. La opción B confunde la llamada con la referencia. La opción C supone un error que el navegador no lanza."
+  },
+  {
+    "id": 12,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S31",
+    "pregunta": "¿Qué comportamiento tiene el botón al pulsarlo varias veces?",
+    "imagen": "",
+    "codigo": "<button onclick=\"toggleText()\">Alternar</button>\n<p id=\"text\">Hola Mundo</p>\n<script>\n  let visible = true;\n  function toggleText() {\n    let text = document.getElementById('text');\n    if (visible) {\n      text.style.display = 'none';\n    } else {\n      text.style.display = 'block';\n    }\n  }\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Oculta el texto en el primer clic y los clics siguientes lo mantienen oculto"
+      },
+      {
+        "letra": "B",
+        "texto": "Alterna: lo oculta en los clics impares y lo muestra en los pares"
+      },
+      {
+        "letra": "C",
+        "texto": "Lo oculta en el primer clic y lo muestra en el segundo, y después deja de responder"
+      },
+      {
+        "letra": "D",
+        "texto": "Lanza un error al ejecutarse porque visible no se declara dentro de la función"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: ocultar y mostrar con style.display (Ejercicio 2) y lógica de estado. La variable visible nunca se actualiza: sigue siendo true, así que siempre se entra en la rama que pone display = 'none'. El texto se oculta y permanece oculto. Faltaría visible = !visible. La opción A es correcta. La opción B presupone que la variable se invierte sola. La opción C inventa un cambio de comportamiento que el código no contiene. La opción D ignora que una variable declarada con let en el ámbito global es accesible desde la función."
+  },
+  {
+    "id": 13,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.1-S40",
+    "pregunta": "¿Qué atributo onclick tendrá el botón del libro «1984» en el HTML generado?",
+    "imagen": "",
+    "codigo": "const books = ['Cien años de soledad', '1984', 'Un mundo feliz'];\nlet html = '';\nfor (let i = 0; i < books.length; i++) {\n  html += `<li>${books[i]} <button onclick=\"showInfo(${i})\">Más info</button></li>`;\n}\ndocument.getElementById('list').innerHTML = html;",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "onclick=\"showInfo(i)\""
+      },
+      {
+        "letra": "B",
+        "texto": "onclick=\"showInfo(${i})\""
+      },
+      {
+        "letra": "C",
+        "texto": "onclick=\"showInfo(1)\""
+      },
+      {
+        "letra": "D",
+        "texto": "onclick=\"showInfo('1984')\""
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: interpolación con template literals al generar HTML. La expresión ${i} se evalúa en el momento de construir la cadena; para «1984» el índice es 1, así que el HTML resultante contiene showInfo(1) con el valor ya sustituido. La opción C es correcta. La opción A supone que el texto i se copia literalmente; además, al pulsar el botón no existiría ninguna variable i accesible. La opción B supone que la interpolación no se resuelve. La opción D confunde el índice con el título del libro, que habría que interpolar explícitamente con ${books[i]}."
+  },
+  {
+    "id": 14,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S42",
+    "pregunta": "Con <div id=\"content\"></div> vacío, ¿qué texto muestran finalmente los párrafos del div?",
+    "imagen": "",
+    "codigo": "let content = document.getElementById('content');\nlet p = document.createElement('p');\np.textContent = 'A';\ncontent.appendChild(p);\ncontent.innerHTML += '<p>B</p>';\np.textContent = 'C';",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«C» y «B», porque p sigue siendo el primer párrafo del div"
+      },
+      {
+        "letra": "B",
+        "texto": "«A», «B» y un tercer párrafo «C» añadido por la última línea"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo «B», porque innerHTML += descarta el párrafo creado antes"
+      },
+      {
+        "letra": "D",
+        "texto": "«A» y «B»: la variable p ya no apunta a un nodo del documento"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: innerHTML frente a la API de nodos. Al asignar innerHTML (incluso con +=), el navegador vuelve a crear todos los nodos hijos a partir del HTML. El nodo original guardado en p queda desconectado del documento, y modificarlo no tiene efecto visible. El div muestra A y B. La opción D es correcta. La opción A supone que p sigue enlazado al DOM. La opción B cree que textContent añade un párrafo. La opción C ignora que += conserva el contenido anterior (reconstruido)."
+  },
+  {
+    "id": 15,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S46",
+    "pregunta": "El usuario escribe «Ana» y pulsa el botón. La página se ejecuta en una pestaña normal (clásica, no módulo). ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "<div>\n  Nombre: <input id=\"userName\" type=\"text\">\n  <button onclick=\"greetings()\">Saluda</button>\n</div>\n<div id=\"content\"></div>\n<script>\n  function greetings() {\n    let nombre = document.getElementById('userName').value;\n    let content = document.getElementById('content');\n    content.innerHTML += '<p>Hola ' + name + '!</p>';\n  }\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se añade «Hola !»: name no es nombre, sino window.name, que está vacía"
+      },
+      {
+        "letra": "B",
+        "texto": "Se lanza ReferenceError: name is not defined y no se añade nada"
+      },
+      {
+        "letra": "C",
+        "texto": "Se añade «Hola undefined!» porque name no tiene valor asignado alguno"
+      },
+      {
+        "letra": "D",
+        "texto": "Se añade «Hola Ana!» porque el navegador enlaza name con el campo escrito"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: ámbito de variables y objeto global del navegador (BOM). La variable local se llama nombre, pero la concatenación usa name. Al no existir una variable local con ese nombre, JavaScript la busca en el ámbito global, donde window.name existe y, en una ventana sin nombre asignado, es la cadena vacía. No hay error y se añade «Hola !». La opción A es correcta. La opción B supone que name no está definida, pero es una propiedad estándar de window. La opción C confunde window.name (cadena vacía) con undefined. La opción D supone un enlace con el campo que no existe."
+  },
+  {
+    "id": 16,
+    "tema": 4,
+    "tipo": "comparacion",
+    "diapositiva": "T4.1-S9",
+    "pregunta": "En 2012, un equipo necesita (1) acceder al DOM de forma homogénea entre navegadores y (2) generar HTML con plantillas a partir de datos. ¿Qué librerías encajan según el temario?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(1) underscore.js, por su acceso al DOM compatible entre navegadores; (2) jQuery"
+      },
+      {
+        "letra": "B",
+        "texto": "(1) jQuery, por su acceso al DOM compatible entre navegadores; (2) underscore.js"
+      },
+      {
+        "letra": "C",
+        "texto": "(1) y (2) jQuery, que además de acceder al DOM incorpora plantillas y estructuras funcionales"
+      },
+      {
+        "letra": "D",
+        "texto": "(1) el BOM, por ser compatible entre navegadores; (2) el DOM, por generar HTML desde datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: librerías de terceros en desuso. jQuery ofrece una forma alternativa de acceder al DOM, con facilidad de uso y compatibilidad entre navegadores (y peticiones ajax). underscore.js trabaja con estructuras de datos con enfoque funcional y gestiona plantillas para generar HTML. Hoy están en desuso porque los navegadores modernos soportan bien el estándar. La opción B es correcta. La opción A intercambia los papeles. La opción C atribuye a jQuery las plantillas de underscore. La opción D usa DOM y BOM, que no son librerías de terceros y no resuelven la incompatibilidad entre navegadores."
+  },
+  {
+    "id": 17,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S28",
+    "pregunta": "Se quiere insertar texto en <div id='content'> desde app.js usando getElementById. ¿Cuál de estas configuraciones NO funcionaría?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "app.js cargado en el head, con el código dentro de un listener de DOMContentLoaded sobre document"
+      },
+      {
+        "letra": "B",
+        "texto": "app.js cargado con <script src> justo antes de </body>, con el código fuera de cualquier listener"
+      },
+      {
+        "letra": "C",
+        "texto": "app.js cargado en el head, con el código ejecutándose directamente, sin ningún listener"
+      },
+      {
+        "letra": "D",
+        "texto": "Un script inline escrito inmediatamente después del div dentro del body, sin listener"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: momento de carga del DOM. Un script solo puede localizar un elemento si ya ha sido analizado. En la opción C el script se ejecuta en el head, antes de que exista el div: getElementById devuelve null y el acceso a innerHTML falla. Las otras tres funcionan: A espera al evento DOMContentLoaded; B se ejecuta cuando el documento ya está cargado hasta ese punto; D se ejecuta después de que el div haya sido creado."
+  },
+  {
+    "id": 18,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S27",
+    "pregunta": "El usuario pulsa primero «Uno» y después «Dos». ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "<button>Uno</button>\n<button onclick=\"greet()\">Dos</button>\n<script>\n  function greet(event) {\n    console.log('Origen:', event.target.textContent);\n  }\n  let buttons = document.getElementsByTagName('button');\n  buttons[0].addEventListener('click', greet);\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El primero imprime «Origen: Uno» y el segundo lanza un TypeError, porque greet() se invoca sin argumento"
+      },
+      {
+        "letra": "B",
+        "texto": "Ambos imprimen su texto, porque el navegador pasa siempre el evento al manejador"
+      },
+      {
+        "letra": "C",
+        "texto": "El primero imprime «Origen: Uno» y el segundo imprime «Origen: undefined»"
+      },
+      {
+        "letra": "D",
+        "texto": "El primero lanza un TypeError, porque addEventListener no pasa el evento, y el segundo imprime «Origen: Dos»"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: el manejador recibe el objeto evento. Con addEventListener el navegador llama a greet pasándole el evento, y event.target es el botón pulsado: se imprime «Origen: Uno». En el atributo onclick=\"greet()\" el código es una llamada sin argumentos, por lo que event vale undefined y acceder a event.target lanza un TypeError. Habría que escribir onclick=\"greet(event)\", como se hace con onsubmit en el tema de AJAX. La opción A es correcta. La opción B supone que el evento se pasa siempre. La opción C cree que acceder a una propiedad de undefined da undefined. La opción D invierte el comportamiento de ambos mecanismos."
+  },
+  {
+    "id": 19,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.2-S4",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre AJAX es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Exige que el servidor responda siempre en XML, ya que la X de su nombre significa XML"
+      },
+      {
+        "letra": "B",
+        "texto": "Recarga la página completa en segundo plano y después muestra solo la parte modificada"
+      },
+      {
+        "letra": "C",
+        "texto": "Sustituye a HTTP: la comunicación con el servidor usa un protocolo propio asíncrono"
+      },
+      {
+        "letra": "D",
+        "texto": "JavaScript pide solo la parte que cambia y la actualiza sin recargar toda la página"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: qué es AJAX. Es una técnica por la que JavaScript solicita al servidor únicamente la parte que cambia y actualiza esa parte de la página, evitando la recarga completa, con menos transferencia de datos y menos espera. La opción D es correcta. La opción A se apoya en el nombre: el servidor puede devolver fragmentos de HTML o información estructurada, normalmente JSON. La opción B describe lo contrario de lo que se busca. La opción C es falsa: AJAX usa peticiones HTTP normales, hechas desde JavaScript en segundo plano."
+  },
+  {
+    "id": 20,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S9",
+    "pregunta": "Un alumno olvida el primer await. ¿Qué ocurre al invocar loadAJAX()?",
+    "imagen": "",
+    "codigo": "async function loadAJAX() {\n  const response = fetch('/pagePart');\n  const pagePart = await response.text();\n  const content = document.getElementById('content');\n  content.innerHTML = pagePart;\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Funciona igual, porque await response.text() espera también a que termine la petición fetch"
+      },
+      {
+        "letra": "B",
+        "texto": "La promesa de loadAJAX() se rechaza con un TypeError: response es una promesa sin text()"
+      },
+      {
+        "letra": "C",
+        "texto": "Inserta en content el texto «[object Promise]», al convertirse la promesa en cadena"
+      },
+      {
+        "letra": "D",
+        "texto": "La petición no llega a enviarse al servidor hasta que se añada el await que falta"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: fetch devuelve una promesa. Sin await, response contiene la promesa, que no tiene el método text(); al llamarlo se produce un TypeError dentro de la función async, que rechaza su promesa y deja content sin modificar. La petición sí se envía, porque fetch la lanza al ser llamada. La opción B es correcta. La opción A supone que el await posterior espera a algo que no es una Response. La opción C no se alcanza: el error ocurre antes de asignar. La opción D confunde enviar la petición con esperar su resultado."
+  },
+  {
+    "id": 21,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S10",
+    "pregunta": "¿Qué imprime la consola, en orden?",
+    "imagen": "",
+    "codigo": "async function load() {\n  console.log('1');\n  const response = await fetch('/pagePart');\n  console.log('2');\n}\nconsole.log('A');\nload();\nconsole.log('B');",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "A, 1, 2, B"
+      },
+      {
+        "letra": "B",
+        "texto": "A, B, 1, 2"
+      },
+      {
+        "letra": "C",
+        "texto": "A, 1, B, 2"
+      },
+      {
+        "letra": "D",
+        "texto": "1, A, 2, B"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: ejecución asíncrona con async/await. Se imprime A; se invoca load(), que se ejecuta de forma síncrona hasta el primer await e imprime 1; al esperar a la respuesta cede el control y el código principal imprime B; cuando llega la respuesta continúa y se imprime 2. La opción C es correcta. La opción A supone que load() bloquea el programa hasta terminar. La opción B supone que load() no empieza hasta acabar el código principal. La opción D altera el orden de las primeras líneas."
+  },
+  {
+    "id": 22,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S24",
+    "pregunta": "Se cambia response.json() por response.text() en el cliente y el servidor no cambia (usa res.json). ¿Qué muestra la página?",
+    "imagen": "",
+    "codigo": "// Cliente\nasync function checkInfo() {\n  const info = 'someInfo';\n  const response = await fetch(`/checkInfo?info=${info}`);\n  const infoCheck = await response.text();\n  document.getElementById('content').innerHTML =\n    `<p>Valid: ${infoCheck.valid}</p><p>Message: ${infoCheck.message}</p>`;\n}\n// Servidor\nres.json({ valid: false, message: `Info '${info}' not valid` });",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«Valid: undefined» y «Message: undefined», sin ningún error"
+      },
+      {
+        "letra": "B",
+        "texto": "«Valid: false» y «Message: Info 'someInfo' not valid», porque el JSON se interpreta automáticamente"
+      },
+      {
+        "letra": "C",
+        "texto": "Un SyntaxError, porque text() no puede leer una respuesta con formato JSON"
+      },
+      {
+        "letra": "D",
+        "texto": "El texto JSON completo en ambos párrafos, porque infoCheck es la cadena serializada"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: diferencia entre text() y json(). text() devuelve el cuerpo como cadena; json() lo interpreta y devuelve un objeto. Con text(), infoCheck es una cadena y leer .valid o .message en una cadena da undefined, sin error. La opción A es correcta. La opción B supone una interpretación automática que solo hace json(). La opción C es falsa: text() lee cualquier cuerpo. La opción D confunde la cadena completa con el resultado de acceder a propiedades inexistentes."
+  },
+  {
+    "id": 23,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.2-S21",
+    "pregunta": "¿Qué formato de respuesta es más adecuado en cada caso? (1) Botón «Cargar más» que añade tarjetas. (2) Validación que debe marcar email como error y name como correcto.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(1) JSON interpretado por JavaScript para modificar la página; (2) fragmento HTML incrustado con innerHTML"
+      },
+      {
+        "letra": "B",
+        "texto": "(1) fragmento HTML incrustado con innerHTML; (2) JSON que JavaScript interpreta para actuar"
+      },
+      {
+        "letra": "C",
+        "texto": "(1) y (2) JSON, porque un fragmento HTML no puede enviarse mediante peticiones AJAX"
+      },
+      {
+        "letra": "D",
+        "texto": "(1) y (2) fragmento HTML, porque el JSON solo se utiliza en peticiones POST"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: fragmentos HTML frente a información estructurada. Un fragmento HTML se incrusta directamente en la página (ejemplo: «Cargar más»). La información estructurada, normalmente JSON, se interpreta con JavaScript para decidir cómo modificar la página (ejemplo: errores de validación por campo). La opción B es correcta. La opción A invierte los casos. La opción C es falsa: AJAX puede devolver HTML. La opción D es falsa: JSON también se recibe en peticiones GET (como en /checkInfo)."
+  },
+  {
+    "id": 24,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S19",
+    "pregunta": "Con nueve superhéroes (ids 0 a 8), ¿qué llamada devuelve exactamente los de id 3, 4 y 5?",
+    "imagen": "",
+    "codigo": "const superheros = new Map();\nlet id = 0;\nexport function addSuperhero(superhero) {\n  superheros.set(id, superhero);\n  superhero.id = id;\n  id++;\n}\nexport function getSuperheros(from, to) {\n  let values = [...superheros.values()];\n  if (from !== undefined) {\n    return values.slice(from, to);\n  } else {\n    return values;\n  }\n}\n// Se han añadido 9 superhéroes (ids 0 a 8)",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "getSuperheros(3, 5)"
+      },
+      {
+        "letra": "B",
+        "texto": "getSuperheros(3)"
+      },
+      {
+        "letra": "C",
+        "texto": "getSuperheros(2, 5)"
+      },
+      {
+        "letra": "D",
+        "texto": "getSuperheros(3, 6)"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: slice(from, to) y paginación. slice incluye la posición from y excluye la posición to. Para obtener las posiciones 3, 4 y 5 hay que pedir (3, 6). Como los ids coinciden con las posiciones (0 a 8), la respuesta es getSuperheros(3, 6). La opción D es correcta. La opción A devuelve solo 3 y 4. La opción B sin to devuelve de la posición 3 hasta el final (3 a 8). La opción C devuelve 2, 3 y 4."
+  },
+  {
+    "id": 25,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S19",
+    "pregunta": "Una ruta ejecuta getSuperheros(req.query.from, req.query.to) y el navegador accede a /more?to=3, sin from. ¿Qué devuelve?",
+    "imagen": "",
+    "codigo": "const superheros = new Map();\nlet id = 0;\nexport function addSuperhero(superhero) {\n  superheros.set(id, superhero);\n  superhero.id = id;\n  id++;\n}\nexport function getSuperheros(from, to) {\n  let values = [...superheros.values()];\n  if (from !== undefined) {\n    return values.slice(from, to);\n  } else {\n    return values;\n  }\n}\n// Se han añadido 9 superhéroes (ids 0 a 8)\n\nrouter.get('/more', (req, res) => {\n  const superheros = getSuperheros(req.query.from, req.query.to);\n  res.render('pagePart', { superheros });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Los nueve superhéroes, porque from es undefined y el parámetro to se ignora"
+      },
+      {
+        "letra": "B",
+        "texto": "Los tres primeros (ids 0, 1 y 2), porque slice(undefined, 3) empieza en la posición 0"
+      },
+      {
+        "letra": "C",
+        "texto": "Una lista vacía, porque la ausencia de from invalida el rango pedido"
+      },
+      {
+        "letra": "D",
+        "texto": "Un TypeError, al intentar usar undefined como índice de inicio"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: flujo de control con parámetros opcionales. req.query.from es undefined, por lo que la condición from !== undefined es falsa y se ejecuta el else: se devuelven todos los valores sin aplicar slice, ignorando to. La opción A es correcta. La opción B sería cierta si el código llamase a slice sin comprobar from, pero la condición lo evita. La opción C y la D suponen errores que no ocurren: no se ejecuta slice."
+  },
+  {
+    "id": 26,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S17",
+    "pregunta": "Se han cargado 9 superhéroes. Al cargar la página se muestran 0, 1 y 2. ¿Qué ha ocurrido en la tercera pulsación del botón?",
+    "imagen": "",
+    "codigo": "let next = 3;\nasync function loadMore() {\n  const response = await fetch(`/more?from=${next}&to=${next + 3}`);\n  document.getElementById('content').innerHTML += await response.text();\n  next += 3;\n}\n// Servidor: getSuperheros(from, to) con slice(from, to); la plantilla recorre superheros",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se pidió /more?from=6&to=9 y se añadieron los superhéroes 6, 7 y 8"
+      },
+      {
+        "letra": "B",
+        "texto": "El servidor respondió con un error porque from=9 está fuera del rango del Map"
+      },
+      {
+        "letra": "C",
+        "texto": "Se pidió /more?from=9&to=12 y se recibió un fragmento sin superhéroes"
+      },
+      {
+        "letra": "D",
+        "texto": "Se pidió /more?from=9&to=12 y se repitieron los superhéroes 0, 1 y 2"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: seguimiento de estado en el cliente y comportamiento de slice. Primera pulsación: from=3&to=6 (ids 3, 4, 5). Segunda: from=6&to=9 (ids 6, 7, 8). Tercera: from=9&to=12; slice con un inicio fuera del rango devuelve un array vacío, la plantilla no genera elementos y no se añade nada. La opción C es correcta. La opción A describe la segunda pulsación. La opción B supone un error que slice no produce. La opción D supone que hay una vuelta al principio inexistente."
+  },
+  {
+    "id": 27,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S29",
+    "pregunta": "Se eliminan las cabeceras de la petición del Ejemplo 3, y el servidor mantiene express.json() y express.urlencoded(). ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "const response = await fetch(`/textToUppercase`, {\n  method: \"POST\",\n  body: JSON.stringify({ text: text }),\n});\n// Servidor\nrouter.post(\"/textToUppercase\", (req, res) => {\n  let text = req.body.text;\n  res.json({ text, textUppercase: text.toUpperCase() });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "fetch deduce application/json al ver JSON.stringify, así que funciona exactamente igual"
+      },
+      {
+        "letra": "B",
+        "texto": "El servidor devuelve text vacío y textUppercase vacío, sin producir ningún error"
+      },
+      {
+        "letra": "C",
+        "texto": "El navegador se niega a enviar la petición mientras no se declare el Content-Type"
+      },
+      {
+        "letra": "D",
+        "texto": "El cuerpo no se interpreta como JSON y la ruta falla con un error del servidor"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: Content-Type y middleware de Express. Al enviar una cadena como cuerpo sin cabecera, fetch usa text/plain; express.json() solo procesa application/json y express.urlencoded() solo application/x-www-form-urlencoded, así que ninguno interpreta el cuerpo. text no llega con valor y la llamada a toUpperCase falla con un error del servidor, por lo que el cliente no recibe el JSON esperado. La opción D es correcta. La opción A supone una deducción de tipo que fetch no hace para cadenas. La opción B supone un tratamiento silencioso que no ocurre. La opción C es falsa: fetch envía la petición igualmente."
+  },
+  {
+    "id": 28,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S37",
+    "pregunta": "En el Ejemplo 4 (formulario sin ficheros) se cambia body: new URLSearchParams(formData) por body: formData, sin tocar nada más. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "<form onsubmit=\"processUserData(event)\">\n  <input type=\"text\" name=\"userName\" required />\n  <input type=\"text\" name=\"userSurname\" required />\n  <button type=\"submit\">Procesar</button>\n</form>\n<div id=\"content\"></div>\n\nasync function processUserData(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  const userData = await response.json();\n  const content = document.getElementById(\"content\");\n  content.innerHTML = `<p>Name: ${userData.userName}</p>`;\n  content.innerHTML += `<p>Username: ${userData.userSurname}</p>`;\n  event.target.reset();\n}\n\n// Servidor (con express.urlencoded y express.json)\nrouter.post(\"/processUserData\", (req, res) => {\n  let { userName, userSurname } = req.body;\n  res.json({ userName: userName.toUpperCase(), userSurname: userSurname.toUpperCase() });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se envía como multipart/form-data, que los middleware no interpretan, y la ruta falla"
+      },
+      {
+        "letra": "B",
+        "texto": "Funciona igual: un FormData siempre se codifica como application/x-www-form-urlencoded en el envío"
+      },
+      {
+        "letra": "C",
+        "texto": "Funciona, y además permite enviar ficheros sin ningún cambio adicional en el servidor ni en el cliente"
+      },
+      {
+        "letra": "D",
+        "texto": "El navegador lanza un error al serializar un FormData que no contiene ningún fichero adjunto"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: codificación del cuerpo según el tipo de formulario. Al pasar un FormData directamente a fetch, el navegador lo envía como multipart/form-data. Con URLSearchParams(formData) se envía como application/x-www-form-urlencoded, que sí procesa express.urlencoded(). Con multipart, los middleware configurados no rellenan req.body y la ruta no obtiene userName, por lo que falla. La opción A es correcta. La opción B atribuye al FormData una codificación que no tiene. La opción C es falsa: el servidor no tiene middleware para multipart. La opción D es falsa: un FormData sin ficheros es válido."
+  },
+  {
+    "id": 29,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S45",
+    "pregunta": "Un alumno cambia body: formData por body: new URLSearchParams(formData) en uploadImage y selecciona una imagen válida. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "async function uploadImage(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/upload_image`, {\n    method: \"POST\",\n    body: formData,\n  });\n  const result = await response.json();\n  if (result.valid) {\n    alert(result.message);\n    window.location = \"/view_image\";\n  } else {\n    alert(`Error: ${result.message}`);\n  }\n}\n\n// Servidor\nconst upload = multer({ dest: \"uploads/\" });\nlet filename;\nrouter.post(\"/upload_image\", upload.single(\"image\"), (req, res) => {\n  let response = { valid: false, message: \"\" };\n  if (req.file) {\n    filename = req.file.filename;\n    response.valid = true;\n    response.message = `The image ${filename} has been uploaded`;\n  } else {\n    response.message = \"File not found!\";\n  }\n  res.json(response);\n});\nrouter.get(\"/view_image\", (req, res) => {\n  res.render(\"view_image\", { filename });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se sube la imagen igualmente, ya que URLSearchParams conserva el fichero dentro del cuerpo"
+      },
+      {
+        "letra": "B",
+        "texto": "Se muestra la alerta de éxito, pero la imagen se guarda vacía en la carpeta uploads"
+      },
+      {
+        "letra": "C",
+        "texto": "Alerta «Error: File not found!»: multer no recibe un multipart y req.file queda sin definir"
+      },
+      {
+        "letra": "D",
+        "texto": "El servidor responde con un error 500 y response.json() falla en el navegador"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: formularios con ficheros. Un fichero solo viaja en un cuerpo multipart/form-data. URLSearchParams convierte los valores a texto, así que no se envía el contenido de la imagen y la petición es application/x-www-form-urlencoded. multer solo procesa peticiones multipart y, si no lo son, deja pasar la petición: req.file queda sin definir y el servidor devuelve valid: false con «File not found!», que el cliente muestra con alert. La opción C es correcta. La opción A supone que el fichero se conserva. La opción B supone un éxito que requeriría req.file. La opción D supone un fallo del servidor que no ocurre: la ruta responde con JSON."
+  },
+  {
+    "id": 30,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S34",
+    "pregunta": "Se elimina la línea event.preventDefault() de processUserData. El usuario rellena el formulario y pulsa «Procesar». ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "<form onsubmit=\"processUserData(event)\">\n  <input type=\"text\" name=\"userName\" required />\n  <input type=\"text\" name=\"userSurname\" required />\n  <button type=\"submit\">Procesar</button>\n</form>\n<div id=\"content\"></div>\n\nasync function processUserData(event) {\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  const userData = await response.json();\n  const content = document.getElementById(\"content\");\n  content.innerHTML = `<p>Name: ${userData.userName}</p>`;\n  content.innerHTML += `<p>Username: ${userData.userSurname}</p>`;\n  event.target.reset();\n}\n\n// Servidor (con express.urlencoded y express.json)\nrouter.post(\"/processUserData\", (req, res) => {\n  let { userName, userSurname } = req.body;\n  res.json({ userName: userName.toUpperCase(), userSurname: userSurname.toUpperCase() });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Nada cambia: fetch ya impide el envío tradicional al ser una operación asíncrona"
+      },
+      {
+        "letra": "B",
+        "texto": "El navegador hace también el envío tradicional y recarga la página, sin mostrar nada"
+      },
+      {
+        "letra": "C",
+        "texto": "El formulario se envía dos veces al servidor y se muestran dos resultados duplicados"
+      },
+      {
+        "letra": "D",
+        "texto": "Se lanza un error en new FormData(event.target) por no haberse cancelado el evento"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: evento submit y su comportamiento por defecto. Si no se cancela con preventDefault(), el navegador, tras ejecutar el manejador, realiza el envío predeterminado del formulario, lo que recarga la página. El código asíncrono no tiene tiempo de completarse o insertar el resultado de forma visible: la página se reemplaza y se pierde. La opción B es correcta. La opción A ignora que fetch no cancela el envío del formulario. La opción C imagina un doble resultado que desaparecería con la recarga. La opción D es falsa: FormData se construye correctamente aunque no se cancele el evento."
+  },
+  {
+    "id": 31,
+    "tema": 4,
+    "tipo": "comparacion",
+    "diapositiva": "T4.2-S43",
+    "pregunta": "En la subida de imágenes del tema, ¿qué ventaja concreta aporta la versión con AJAX cuando el usuario envía el formulario sin imagen?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El servidor deja de validar la imagen, porque la validación pasa a hacerse en el navegador"
+      },
+      {
+        "letra": "B",
+        "texto": "El error se detecta antes de enviar nada, por lo que se evita la petición HTTP al servidor"
+      },
+      {
+        "letra": "C",
+        "texto": "La redirección a la página de la imagen se hace antes, sin esperar la respuesta del servidor"
+      },
+      {
+        "letra": "D",
+        "texto": "Un diálogo de error y el usuario sigue en el formulario, sin perder lo que ya introdujo"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: experiencia de usuario con AJAX en formularios. Sin AJAX, el envío navega a otra página (también en caso de error). Con AJAX, la petición se hace en segundo plano; si hay error se muestra un cuadro de diálogo (alert) y, al cerrarlo, el usuario puede seguir modificando el formulario sin perder los datos. La opción D es correcta. La opción A es falsa: la validación sigue en el servidor. La opción B es falsa: la petición se envía y la respuesta indica el error. La opción C es falsa: la redirección solo se produce si la subida es correcta, tras cerrar el alert."
+  },
+  {
+    "id": 32,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S50",
+    "pregunta": "Hay un único servidor. Ana sube a.jpg y, justo después, Luis sube b.jpg. Si Ana accede ahora a /view_image, ¿qué ocurre?",
+    "imagen": "",
+    "codigo": "// Servidor\nconst upload = multer({ dest: \"uploads/\" });\nlet filename;\nrouter.post(\"/upload_image\", upload.single(\"image\"), (req, res) => {\n  let response = { valid: false, message: \"\" };\n  if (req.file) {\n    filename = req.file.filename;\n    response.valid = true;\n    response.message = `The image ${filename} has been uploaded`;\n  } else {\n    response.message = \"File not found!\";\n  }\n  res.json(response);\n});\nrouter.get(\"/view_image\", (req, res) => {\n  res.render(\"view_image\", { filename });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ve a.jpg, porque cada navegador conserva su propio filename en el servidor"
+      },
+      {
+        "letra": "B",
+        "texto": "Obtiene un error 404, porque multer elimina la imagen anterior al subir otra"
+      },
+      {
+        "letra": "C",
+        "texto": "Ve b.jpg, porque filename es una variable compartida por todas las peticiones"
+      },
+      {
+        "letra": "D",
+        "texto": "Ve a.jpg, porque multer asocia cada fichero subido con la sesión de quien lo subió"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: estado compartido en el servidor. La variable filename se declara fuera del manejador, a nivel de módulo, y se reasigna en cada subida. El servidor es un único proceso: todas las peticiones, de cualquier usuario, leen y escriben la misma variable. Tras la subida de Luis, filename vale el nombre de b.jpg, que es lo que ve Ana. La opción C es correcta. La opción A supone un estado por navegador que no existe sin sesiones. La opción B es falsa: multer no borra ficheros previos. La opción D atribuye a multer una gestión de sesiones que no realiza."
+  },
+  {
+    "id": 33,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.2-S45",
+    "pregunta": "Con el Ejemplo 5 en funcionamiento, el usuario pulsa Save sin seleccionar ningún fichero. ¿Qué ve?",
+    "imagen": "",
+    "codigo": "async function uploadImage(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/upload_image`, {\n    method: \"POST\",\n    body: formData,\n  });\n  const result = await response.json();\n  if (result.valid) {\n    alert(result.message);\n    window.location = \"/view_image\";\n  } else {\n    alert(`Error: ${result.message}`);\n  }\n}\n\n// Servidor\nconst upload = multer({ dest: \"uploads/\" });\nlet filename;\nrouter.post(\"/upload_image\", upload.single(\"image\"), (req, res) => {\n  let response = { valid: false, message: \"\" };\n  if (req.file) {\n    filename = req.file.filename;\n    response.valid = true;\n    response.message = `The image ${filename} has been uploaded`;\n  } else {\n    response.message = \"File not found!\";\n  }\n  res.json(response);\n});\nrouter.get(\"/view_image\", (req, res) => {\n  res.render(\"view_image\", { filename });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una alerta de éxito con «The image undefined has been uploaded» y redirección a /view_image"
+      },
+      {
+        "letra": "B",
+        "texto": "Una alerta «Error: File not found!» y sigue en la página del formulario, sin redirección"
+      },
+      {
+        "letra": "C",
+        "texto": "Ninguna alerta, porque el navegador impide enviar un campo de fichero vacío"
+      },
+      {
+        "letra": "D",
+        "texto": "Un error de JavaScript, porque result.valid no existe en la respuesta del servidor"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: camino de error en el envío con AJAX. Sin fichero seleccionado, la petición llega al servidor pero req.file queda sin definir, por lo que la respuesta es {valid: false, message: \"File not found!\"}. El cliente entra en el else y muestra alert con «Error: File not found!»; no hay redirección y el usuario sigue en el formulario. La opción B es correcta. La opción A describe el camino de éxito. La opción C es falsa: el campo no tiene required, así que el navegador envía el formulario. La opción D es falsa: el servidor siempre devuelve valid en el JSON."
+  },
+  {
+    "id": 34,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S33",
+    "pregunta": "En el Ejemplo 4, el usuario deja vacío el campo de nombre (con required) y pulsa «Procesar». ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "<form onsubmit=\"processUserData(event)\">\n  <input type=\"text\" name=\"userName\" required />\n  <input type=\"text\" name=\"userSurname\" required />\n  <button type=\"submit\">Procesar</button>\n</form>\n<div id=\"content\"></div>\n\nasync function processUserData(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  const userData = await response.json();\n  const content = document.getElementById(\"content\");\n  content.innerHTML = `<p>Name: ${userData.userName}</p>`;\n  content.innerHTML += `<p>Username: ${userData.userSurname}</p>`;\n  event.target.reset();\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "processUserData se ejecuta y el servidor recibe userName vacío, devolviendo una cadena vacía en mayúsculas"
+      },
+      {
+        "letra": "B",
+        "texto": "processUserData se ejecuta y falla, porque FormData omite los campos vacíos"
+      },
+      {
+        "letra": "C",
+        "texto": "El evento submit se dispara, pero preventDefault() hace que el navegador ignore required"
+      },
+      {
+        "letra": "D",
+        "texto": "El navegador muestra el aviso de validación y no se dispara submit, así que processUserData no se ejecuta"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: validación nativa de formularios y evento submit. El atributo required hace que el navegador valide los campos antes de enviar. Si no se cumple, muestra un aviso y no se dispara el evento submit, de modo que onsubmit no ejecuta processUserData y no hay petición. La opción D es correcta. La opción A supone que el manejador se ejecuta con datos vacíos. La opción B es falsa: FormData incluye los campos aunque estén vacíos y, además, el manejador no llega a ejecutarse. La opción C invierte el orden: la validación ocurre antes del evento submit."
+  },
+  {
+    "id": 35,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S34",
+    "pregunta": "Un alumno mueve el manejador al botón y quita onsubmit del form: <button type=\"submit\" onclick=\"processUserData(event)\">. ¿Qué falla dentro de processUserData?",
+    "imagen": "",
+    "codigo": "async function processUserData(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  const userData = await response.json();\n  const content = document.getElementById(\"content\");\n  content.innerHTML = `<p>Name: ${userData.userName}</p>`;\n  content.innerHTML += `<p>Username: ${userData.userSurname}</p>`;\n  event.target.reset();\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "new FormData(event.target) recibe el botón, no el formulario, y lanza un TypeError"
+      },
+      {
+        "letra": "B",
+        "texto": "Nada falla: event.target apunta siempre al formulario más cercano que contiene el elemento"
+      },
+      {
+        "letra": "C",
+        "texto": "preventDefault() deja de funcionar, porque solo puede llamarse en eventos submit"
+      },
+      {
+        "letra": "D",
+        "texto": "fetch deja de enviar el cuerpo, porque el evento click no admite peticiones POST"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: event.target. En onsubmit del formulario, event.target es el formulario, que es lo que espera new FormData. En un onclick del botón, event.target es el botón pulsado; FormData solo acepta un elemento de formulario, por lo que lanza un TypeError y el resto de la función no se ejecuta. La opción A es correcta. La opción B atribuye a target un comportamiento de ascenso que no tiene. La opción C es falsa: preventDefault funciona en cualquier evento cancelable, incluido click. La opción D es falsa: el tipo de evento que lanza la función no limita las peticiones."
+  },
+  {
+    "id": 36,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S28",
+    "pregunta": "Con oninput en el Ejercicio 2, un usuario escribe «ana» tecla a tecla y pulsa Retroceso una vez. Si cada ejecución de checkUsernameAvailability() hace una petición, ¿cuántas se lanzan?",
+    "imagen": "",
+    "codigo": "<input id='username' oninput='checkUsernameAvailability()' type='text'>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una: solo cuando el campo pierde el foco, con el valor final ya escrito"
+      },
+      {
+        "letra": "B",
+        "texto": "Cuatro: una por cada cambio del texto, incluido el borrado del último carácter"
+      },
+      {
+        "letra": "C",
+        "texto": "Tres: la tecla Retroceso no cambia el valor, así que no dispara el evento"
+      },
+      {
+        "letra": "D",
+        "texto": "Dos: una al empezar a escribir y otra al terminar de hacerlo"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: evento input. Se dispara cada vez que cambia el contenido del campo: tres al escribir a, n, a y una cuarta al borrar un carácter. Por eso en las webs reales solo se hace la petición cuando el usuario deja de escribir durante un tiempo, para no saturar al servidor. La opción B es correcta. La opción A describe un evento distinto, como el de pérdida de foco. La opción C es falsa: borrar un carácter cambia el valor y dispara el evento. La opción D supone un comportamiento de inicio y fin que input no tiene."
+  },
+  {
+    "id": 37,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S10",
+    "pregunta": "Sobre el recurso identificado por http://midireccion.es/#piolin en RDF, ¿cuál de las siguientes afirmaciones es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El URI debe ser una dirección accesible, porque RDF recupera el recurso con una petición HTTP"
+      },
+      {
+        "letra": "B",
+        "texto": "El URI identifica al recurso, pero no tiene por qué indicar su ubicación ni ser una página accesible"
+      },
+      {
+        "letra": "C",
+        "texto": "El URI solo sirve para nombrar propiedades, y los recursos se identifican mediante literales"
+      },
+      {
+        "letra": "D",
+        "texto": "El URI identifica a Piolín únicamente si el servidor devuelve un documento RDF con su descripción"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: identificación de recursos con URIs. En RDF, recursos y propiedades se identifican con URIs, lo que facilita integrar datos distribuidos en la red; pero un URI identifica un recurso y no necesariamente apunta a su localización. La opción B es correcta. La opción A confunde identificar con localizar. La opción C es falsa: tanto recursos como propiedades se identifican con URIs, y los literales son valores. La opción D condiciona la identidad a que exista una respuesta del servidor, algo que el modelo no exige."
+  },
+  {
+    "id": 38,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S14",
+    "pregunta": "¿Cuál de las siguientes tripletas está bien formada en RDF?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(_:x, ej:nombreDePila, \"Pedro\")"
+      },
+      {
+        "letra": "B",
+        "texto": "(\"Pedro\", ej:nombreDePila, ej:Pedro)"
+      },
+      {
+        "letra": "C",
+        "texto": "(ej:Pedro, \"nombreDePila\", \"Pedro\")"
+      },
+      {
+        "letra": "D",
+        "texto": "(ej:Piolin, _:p, \"amarillo\")"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: posiciones permitidas en una tripleta. El sujeto puede ser un recurso o un nodo en blanco; el predicado es una propiedad (identificada con URI); el objeto puede ser un literal, un recurso o un nodo en blanco. Los literales solo pueden ser objetos. La opción A cumple todo: nodo en blanco como sujeto, propiedad como predicado y literal como objeto. La opción B usa un literal como sujeto. La opción C usa un literal como predicado, en lugar de una propiedad con URI. La opción D usa un nodo en blanco como predicado, que debe ser una propiedad identificada."
+  },
+  {
+    "id": 39,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S16",
+    "pregunta": "Dadas las tripletas (Ej:Pedro, Ej:tieneNombre, _:x), (_:x, Ej:NombreDePila, \"Pedro\") y (_:x, Ej:PrimerApellido, \"Martínez\"), ¿cuántos nodos y arcos tiene el grafo y qué papel cumple _:x?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "3 nodos y 3 arcos, porque el literal «Pedro» y el recurso Ej:Pedro son el mismo nodo"
+      },
+      {
+        "letra": "B",
+        "texto": "4 nodos y 3 arcos; _:x es un recurso con URI propio que debe declararse previamente"
+      },
+      {
+        "letra": "C",
+        "texto": "4 nodos y 3 arcos; _:x es un nodo auxiliar sin URI que agrupa los componentes del nombre"
+      },
+      {
+        "letra": "D",
+        "texto": "5 nodos y 3 arcos; _:x cuenta como dos nodos, uno por cada propiedad que sale de él"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: nodos en blanco y estructura del grafo. Los nodos son Ej:Pedro, _:x, el literal «Pedro» y el literal «Martínez»; los arcos son las tres propiedades. El recurso Ej:Pedro y el literal «Pedro» son nodos distintos. Un nodo en blanco no tiene URI y sirve como recurso sin nombre o auxiliar para construcciones complejas. La opción C es correcta. La opción A confunde recurso y literal. La opción B acierta los números pero asigna a _:x un URI que no tiene. La opción D cuenta varias veces un mismo nodo."
+  },
+  {
+    "id": 40,
+    "tema": 5,
+    "tipo": "codigo",
+    "diapositiva": "T5-S21",
+    "pregunta": "¿Cuántas tripletas define el fragmento y cuántos sujetos distintos aparecen?",
+    "imagen": "",
+    "codigo": "@prefix ej: <http://ejemplo.org/>.\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.\nej:Ana ej:nombre \"Ana\"; ej:conoce ej:Luis.\nej:Luis ej:nombre \"Luis\"; rdf:type ej:Persona; ej:edad 24.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "5 tripletas y 3 sujetos distintos"
+      },
+      {
+        "letra": "B",
+        "texto": "2 tripletas y 2 sujetos distintos"
+      },
+      {
+        "letra": "C",
+        "texto": "4 tripletas y 2 sujetos distintos"
+      },
+      {
+        "letra": "D",
+        "texto": "5 tripletas y 2 sujetos distintos"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: agrupación de tripletas con el mismo sujeto en Turtle. El punto y coma repite el sujeto. Ana: nombre y conoce (2 tripletas). Luis: nombre, type y edad (3 tripletas). Total: 5 tripletas. Los sujetos distintos son Ana y Luis: que Luis aparezca también como objeto no lo convierte en un tercer sujeto. La opción D es correcta. La opción A cuenta un tercer sujeto inexistente. La opción B cuenta una tripleta por línea. La opción C omite una tripleta."
+  },
+  {
+    "id": 41,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S20",
+    "pregunta": "En Turtle, ¿cuál de las siguientes afirmaciones sobre literales es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El literal 24 abrevia \"24\"^^xsd:integer, por lo que es distinto del literal \"24\" sin tipo"
+      },
+      {
+        "letra": "B",
+        "texto": "El literal 24 y el literal \"24\" son idénticos, porque las comillas son opcionales"
+      },
+      {
+        "letra": "C",
+        "texto": "El literal 2.4 abrevia \"2.4\"^^xsd:integer, porque Turtle solo dispone de tipos enteros"
+      },
+      {
+        "letra": "D",
+        "texto": "\"Hello\"@en-GB equivale a \"Hello\"^^xsd:string, pues ambos fijan el tipo de dato"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: literales en Turtle. Un literal puede llevar idioma (@idioma) o tipo (^^tipo). Un número entero sin comillas, como 24, abrevia \"24\"^^xsd:integer; un número con decimales como 2.4 es un decimal. «24» entre comillas sin tipo es una cadena y se distingue del entero. La opción A es correcta. La opción B ignora la diferencia entre cadena y entero. La opción C es falsa: 2.4 se interpreta como decimal. La opción D confunde el idioma con el tipo de dato."
+  },
+  {
+    "id": 42,
+    "tema": 5,
+    "tipo": "codigo",
+    "diapositiva": "T5-S21",
+    "pregunta": "Suponiendo declarado el prefijo ej:, ¿qué fragmento de Turtle es sintácticamente correcto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ej:Juan ej:nombre \"Juan\", ej:edad 24."
+      },
+      {
+        "letra": "B",
+        "texto": "ej:Juan ej:nombre \"Juan\"; ej:edad 24"
+      },
+      {
+        "letra": "C",
+        "texto": "ej:Juan ej:nombre \"Juan\"; ej:edad 24."
+      },
+      {
+        "letra": "D",
+        "texto": "ej:Juan ej:nombre \"Juan\". ej:edad 24."
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: sintaxis de Turtle. Las tripletas con el mismo sujeto se agrupan con punto y coma (sujeto predicado objeto; predicado objeto) y cada sentencia termina con un punto. La opción C cumple ambas reglas. La opción A usa coma (que repite predicado, no sujeto) y deja ej:edad 24 sin sentido. La opción B omite el punto final. La opción D cierra la primera sentencia y deja ej:edad 24 sin sujeto."
+  },
+  {
+    "id": 43,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S9",
+    "pregunta": "¿Qué diferencia fundamental establece el temario entre la web convencional y el modelo RDF?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En RDF los documentos se enlazan con hiperenlaces tipados y los recursos solo existen como páginas HTML"
+      },
+      {
+        "letra": "B",
+        "texto": "La web convencional enlaza recursos mediante propiedades y RDF enlaza documentos mediante URLs"
+      },
+      {
+        "letra": "C",
+        "texto": "Ambos enlazan documentos, pero RDF añade una capa de estilos para que las máquinas los entiendan"
+      },
+      {
+        "letra": "D",
+        "texto": "La web enlaza documentos con hiperenlaces; RDF enlaza recursos con propiedades, ambos con URIs"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: unidad fundamental de la web convencional frente a RDF. En la web convencional la unidad son los documentos enlazados con hiperenlaces. En RDF la unidad son los recursos, que representan entidades lógicas, enlazados por propiedades que representan relaciones lógicas; ambos se identifican con URIs. La opción D es correcta. La opción A mezcla ambos modelos. La opción B invierte los papeles. La opción C confunde semántica con estilos."
+  },
+  {
+    "id": 44,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S17",
+    "pregunta": "Un equipo valora (a) reutilizar herramientas XML como análisis sintáctico y transformación XSLT, y (b) agrupar las tripletas por sujeto con prefijos para leerlas mejor. ¿Qué sintaxis encaja con cada necesidad?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(a) Turtle; (b) RDF/XML, por sus prefijos y agrupación"
+      },
+      {
+        "letra": "B",
+        "texto": "(a) RDF/XML; (b) Turtle, por sus prefijos y agrupación"
+      },
+      {
+        "letra": "C",
+        "texto": "(a) y (b) RDF/XML, gracias a la agrupación con XSLT"
+      },
+      {
+        "letra": "D",
+        "texto": "(a) y (b) Turtle, por su compatibilidad con XML"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: sintaxis de RDF. RDF/XML es la notación estándar y permite usar las herramientas XML existentes (análisis, transformación con XSLT, visualización), pero es engorrosa y no es trivial reconstruir el grafo. Turtle permite agrupar las tripletas por sujeto y usar prefijos de espacios de nombres, y es la base de SPARQL. La opción B es correcta. La opción A intercambia las sintaxis. La opción C atribuye legibilidad a RDF/XML. La opción D atribuye a Turtle compatibilidad con herramientas XML."
+  },
+  {
+    "id": 45,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S8",
+    "pregunta": "Una ontología solo lista términos con jerarquía (Vehículo > Coche). Se amplía para (i) definir la relación tieneConductor entre clases y (ii) añadir una regla lógica que permita deducir nuevas relaciones. ¿Qué niveles se añaden?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(i) una taxonomía simple; (ii) un vocabulario"
+      },
+      {
+        "letra": "B",
+        "texto": "(i) una teoría axiomática; (ii) un sistema relacional"
+      },
+      {
+        "letra": "C",
+        "texto": "(i) un vocabulario; (ii) una taxonomía simple"
+      },
+      {
+        "letra": "D",
+        "texto": "(i) un sistema relacional; (ii) una teoría axiomática"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: niveles de estructura de una ontología. Vocabularios; taxonomías simples (clasificaciones jerárquicas); sistemas relacionales (definición de nuevas relaciones); teorías axiomáticas y reglas de inferencia (restricciones y enunciados lógicos que permiten demostrar nuevas relaciones). Definir tieneConductor corresponde a un sistema relacional y la regla de deducción a una teoría axiomática. La opción D es correcta. La opción A remite a niveles que la ontología ya tiene. La opción B invierte el orden. La opción C remite a los niveles más básicos."
+  },
+  {
+    "id": 46,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S27",
+    "pregunta": "¿Cuál de las siguientes afirmaciones NO puede inferirse de las tripletas dadas?",
+    "imagen": "",
+    "codigo": "ej:MiFurgoneta rdf:type ej:VehiculoDeCarga.\nej:VehiculoDeCarga rdfs:subClassOf ej:VehiculoAMotor.\nej:VehiculoAMotor rdfs:subClassOf ej:Vehiculo.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ej:MiFurgoneta es instancia de ej:VehiculoAMotor"
+      },
+      {
+        "letra": "B",
+        "texto": "ej:MiFurgoneta es instancia de ej:Vehiculo"
+      },
+      {
+        "letra": "C",
+        "texto": "ej:VehiculoAMotor es subclase de ej:VehiculoDeCarga"
+      },
+      {
+        "letra": "D",
+        "texto": "ej:VehiculoDeCarga es subclase de ej:Vehiculo"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: inferencia con jerarquías de clases en RDFS. Si un individuo es instancia de una clase, lo es también de sus superclases, y subClassOf es transitiva. De las tripletas se deduce que MiFurgoneta es VehiculoAMotor y Vehiculo, y que VehiculoDeCarga es subclase de Vehiculo. En cambio, la opción C invierte la dirección de la relación: una subclase es una subcategoría, pero no al revés, por lo que no puede deducirse. Las opciones A, B y D sí se infieren por la relación de pertenencia y la transitividad de subClassOf."
+  },
+  {
+    "id": 47,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S31",
+    "pregunta": "Con las tripletas dadas, ¿qué puede inferirse?",
+    "imagen": "",
+    "codigo": "ej:tienePadre rdfs:domain ej:Persona.\nej:tienePadre rdfs:range ej:Varon.\nej:Ana ej:tienePadre ej:Luis.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ana es instancia de Varon y Luis es instancia de Persona"
+      },
+      {
+        "letra": "B",
+        "texto": "Ana y Luis son instancias de Persona, pero ninguno es Varon"
+      },
+      {
+        "letra": "C",
+        "texto": "Luis es instancia de Varon y de Persona, porque el rango hereda el dominio"
+      },
+      {
+        "letra": "D",
+        "texto": "Ana es instancia de Persona y Luis es instancia de Varon"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: rdfs:domain y rdfs:range. El dominio indica que los sujetos de las afirmaciones con esa propiedad son instancias de la clase indicada (Ana es Persona). El rango indica que los objetos son miembros de la clase indicada (Luis es Varon). La opción D es correcta. La opción A intercambia dominio y rango. La opción B ignora el rango. La opción C supone que el rango hereda el dominio, algo que RDFS no establece (Luis no es Persona salvo que Varon sea subclase de Persona)."
+  },
+  {
+    "id": 48,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S25",
+    "pregunta": "Se quiere modelar que «Mi furgoneta» es un vehículo de carga y que los vehículos de carga son vehículos a motor. ¿Qué modelado es correcto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ej:MiFurgoneta rdfs:subClassOf ej:VehiculoDeCarga. ej:VehiculoDeCarga rdf:type ej:VehiculoAMotor."
+      },
+      {
+        "letra": "B",
+        "texto": "ej:MiFurgoneta rdf:type ej:VehiculoDeCarga. ej:VehiculoDeCarga rdfs:subClassOf ej:VehiculoAMotor."
+      },
+      {
+        "letra": "C",
+        "texto": "ej:MiFurgoneta rdf:type ej:VehiculoDeCarga. ej:VehiculoAMotor rdfs:subClassOf ej:VehiculoDeCarga."
+      },
+      {
+        "letra": "D",
+        "texto": "ej:MiFurgoneta rdfs:subClassOf ej:VehiculoAMotor. ej:VehiculoDeCarga rdf:type rdfs:Class."
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: pertenencia a una clase (rdf:type) frente a subclase (rdfs:subClassOf). Un individuo pertenece a una clase con rdf:type; una clase es subcategoría de otra con rdfs:subClassOf. La opción B es correcta. La opción A usa subClassOf para un individuo y type entre clases. La opción C invierte la jerarquía. La opción D usa subClassOf para un individuo y no relaciona las dos clases."
+  },
+  {
+    "id": 49,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S33",
+    "pregunta": "Se declara ej:persona rdfs:isDefinedBy <http://xmlns.com/wordnet/1.6/Human>. Sabiendo que isDefinedBy es subpropiedad de seeAlso, ¿qué puede deducirse?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Que ej:persona también tiene esa URI como valor de rdfs:seeAlso"
+      },
+      {
+        "letra": "B",
+        "texto": "Que ej:persona tiene como rdfs:label el texto «Human»"
+      },
+      {
+        "letra": "C",
+        "texto": "Que rdfs:seeAlso es subpropiedad de rdfs:isDefinedBy y son intercambiables"
+      },
+      {
+        "letra": "D",
+        "texto": "Nada, porque isDefinedBy debe apuntar obligatoriamente a un grafo RDFS"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: jerarquía de propiedades y metadatos. Si isDefinedBy es subpropiedad de seeAlso, toda afirmación hecha con isDefinedBy implica la misma afirmación con seeAlso: ej:persona rdfs:seeAlso <...Human>. La opción A es correcta. La opción B confunde seeAlso con label, que da la versión legible del nombre. La opción C invierte la relación. La opción D es falsa: isDefinedBy se usa habitualmente para enlazar a otro grafo RDFS, pero no es imprescindible."
+  },
+  {
+    "id": 50,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S40",
+    "pregunta": "Una tienda genera sus fichas desde una base de datos y las anota con schema.org. Prioridad: que las anotaciones sean siempre coherentes con lo que ve el usuario. ¿Qué enfoque encaja mejor y qué inconveniente asume?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "JSON-LD en un script; duplica los datos en un solo bloque y garantiza coherencia"
+      },
+      {
+        "letra": "B",
+        "texto": "Elementos meta con Open Graph; es lo más sencillo y queda integrado con el contenido"
+      },
+      {
+        "letra": "C",
+        "texto": "GRDDL; transforma el HTML en RDF sin tocar la página y evita inconsistencias"
+      },
+      {
+        "letra": "D",
+        "texto": "Atributos RDFa o microdatos sobre los elementos visibles; es más laborioso"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: formas de anotar HTML. Los atributos (microformatos, microdatos, RDFa) se integran con los datos mostrados, por lo que las anotaciones tienden a ser consistentes, a costa de ser laboriosos. Los elementos flexibles (meta, scripts JSON-LD) son más fáciles para el desarrollador, pero peor integrados con los datos del documento y más propensos a inconsistencias. La opción D es correcta. La opción A afirma lo contrario de lo que ocurre con JSON-LD. La opción B elige meta, que es peor integrado. La opción C propone GRDDL, un mecanismo para extraer RDF de documentos XML/XHTML mediante transformaciones."
+  },
+  {
+    "id": 51,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S42",
+    "pregunta": "¿Qué papel cumplen las anotaciones semánticas en los buscadores, según el temario?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ayudan a detectar la relevancia y a enriquecer el resultado, pero no suelen decidir el orden"
+      },
+      {
+        "letra": "B",
+        "texto": "Determinan directamente la posición en el ranking, por lo que anotar garantiza aparecer antes"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo las usan buscadores semánticos especializados; los grandes buscadores las ignoran"
+      },
+      {
+        "letra": "D",
+        "texto": "Se usan únicamente para fragmentos enriquecidos y no influyen en la relevancia percibida"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: uso de anotaciones por buscadores. Los buscadores y asistentes las usan para detectar si la página es relevante y para añadir enlaces o fragmentos enriquecidos (rich snippets); no suelen emplearlas para determinar el orden de los resultados. La opción A es correcta. La opción B les atribuye un efecto directo sobre el ranking. La opción C es falsa: los grandes buscadores usan técnicas de web semántica. La opción D niega su contribución a detectar relevancia."
+  },
+  {
+    "id": 52,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S44",
+    "pregunta": "¿Qué rasgo describe correctamente a schema.org?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Vocabulario del W3C que solo admite JSON-LD y exige un único tipo por rango"
+      },
+      {
+        "letra": "B",
+        "texto": "Vocabulario exclusivo de Google, que solo admite microdatos y no se basa en RDFS"
+      },
+      {
+        "letra": "C",
+        "texto": "Vocabulario de varios buscadores, basado en RDFS, con rangos que admiten uniones"
+      },
+      {
+        "letra": "D",
+        "texto": "Ontología OWL que añade axiomas lógicos y reglas de inferencia sobre RDFS"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: schema.org. Fue elaborado conjuntamente por Google, Bing, Yahoo y Yandex; admite microdatos, RDFa y JSON-LD; su estructura se basa en RDFS y añade que dominios y rangos puedan ser la unión de varias clases o tipos de datos. La opción C es correcta. La opción A lo atribuye al W3C, admite un único formato y niega las uniones. La opción B lo limita a Google y a un formato. La opción D lo confunde con OWL."
+  },
+  {
+    "id": 53,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S35",
+    "pregunta": "Empareja cada necesidad con su estándar: (1) consultar un grafo RDF; (2) extraer RDF de XML mediante una transformación; (3) leer y escribir RDF con servicios REST; (4) representar datos enlazados con JSON para anotar HTML.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(1) SPARQL; (2) RDFa; (3) LDP; (4) JSON-LD"
+      },
+      {
+        "letra": "B",
+        "texto": "(1) SPARQL; (2) GRDDL; (3) LDP; (4) JSON-LD"
+      },
+      {
+        "letra": "C",
+        "texto": "(1) LDP; (2) GRDDL; (3) SPARQL; (4) JSON-LD"
+      },
+      {
+        "letra": "D",
+        "texto": "(1) SPARQL; (2) GRDDL; (3) JSON-LD; (4) LDP"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: estándares asociados a RDF. SPARQL es el lenguaje de consulta sobre RDF. GRDDL extrae información RDF de documentos XML (y XHTML) mediante una transformación, típicamente XSLT. LDP define patrones para servicios web tipo REST que leen y escriben RDF. JSON-LD es un lenguaje basado en JSON para datos enlazados, usado para anotar HTML. La opción B es correcta. La opción A confunde GRDDL con RDFa, que es una sintaxis para anotar HTML. Las opciones C y D intercambian estándares."
+  },
+  {
+    "id": 54,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S49",
+    "pregunta": "Entre los problemas de la web semántica se cita el avance de la ciencia de datos y del procesamiento de lenguaje natural. ¿Por qué reduce su utilidad?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Porque extraen significado de contenidos sin anotar, reduciendo la necesidad de anotar"
+      },
+      {
+        "letra": "B",
+        "texto": "Porque obligan a reescribir los datos en RDF/XML para que las máquinas los procesen"
+      },
+      {
+        "letra": "C",
+        "texto": "Porque eliminan la necesidad de URIs, al identificar los recursos mediante lenguaje natural"
+      },
+      {
+        "letra": "D",
+        "texto": "Porque los buscadores han prohibido vocabularios como schema.org desde su creación"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: limitaciones de la web semántica. La web semántica busca que las máquinas distingan significado gracias a anotaciones. Los avances en ciencia de datos y PLN permiten extraer significado directamente de los contenidos, reduciendo la necesidad de anotarlos. La opción A es correcta. La opción B es lo contrario: ninguno de esos avances exige RDF/XML. La opción C es falsa. La opción D es falsa: schema.org sigue usándose por los grandes buscadores."
+  },
+  {
+    "id": 55,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.1-S12",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre la integración de JavaScript en una página HTML es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Cada página admite un único <script>, que debe cargar un fichero .js externo desde el head"
+      },
+      {
+        "letra": "B",
+        "texto": "Va inline en <script> o en ficheros .js, en head o body, y se ejecuta en orden de aparición"
+      },
+      {
+        "letra": "C",
+        "texto": "Los scripts del head se ejecutan siempre después de los del body, aunque aparezcan antes"
+      },
+      {
+        "letra": "D",
+        "texto": "Los scripts con atributo src se ejecutan al final de la carga, tras todos los scripts inline"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: etiqueta <script>. El código puede incluirse en el propio HTML o en ficheros .js, en el head o en el body, y puede haber varios scripts (aunque no sea necesario). El navegador los ejecuta según los va encontrando al analizar el documento. La opción B es correcta. La opción A limita el número y el lugar sin motivo. La opción C invierte el orden real. La opción D supone que los scripts externos se aplazan, cuando se ejecutan en su posición."
+  },
+  {
+    "id": 56,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S12",
+    "pregunta": "El código de app1.js es console.log(\"H2\"); y el de app2.js es console.log(\"B2\");. ¿Qué imprime la consola, en orden?",
+    "imagen": "",
+    "codigo": "<html>\n<head>\n  <script>console.log(\"H1\");</script>\n  <script src=\"app1.js\"></script>\n</head>\n<body>\n  <script src=\"app2.js\"></script>\n  <script>console.log(\"B1\");</script>\n</body>\n</html>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "H1, B1, H2, B2"
+      },
+      {
+        "letra": "B",
+        "texto": "H1, H2, B1, B2"
+      },
+      {
+        "letra": "C",
+        "texto": "H1, H2, B2, B1"
+      },
+      {
+        "letra": "D",
+        "texto": "H2, B2, H1, B1"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: orden de ejecución de scripts. Los scripts, inline o externos, se ejecutan en el orden en que aparecen en el documento: primero los del head (H1 y luego app1.js, que imprime H2) y después los del body (app2.js imprime B2 y a continuación el inline imprime B1). La opción C es correcta. La opción A supone que los inline van antes que los externos. La opción B supone que los externos se ejecutan siempre antes que los inline del mismo bloque. La opción D supone que los externos se ejecutan antes que los inline."
+  },
+  {
+    "id": 57,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.1-S4",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre la historia de JavaScript es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Nació en 1995 en Netscape, ECMAScript es su estándar y Node.js (2009) lo sacó del navegador"
+      },
+      {
+        "letra": "B",
+        "texto": "Nació en 2009 con Node.js, y ECMAScript es el nombre de su motor de ejecución en Chrome"
+      },
+      {
+        "letra": "C",
+        "texto": "ECMAScript fue su primer nombre en Netscape, y con ES6 se empezó a ejecutar fuera del navegador"
+      },
+      {
+        "letra": "D",
+        "texto": "Se creó en 1995 para Node.js, y ES6 lo renombró con el estándar ECMAScript en 2015"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: origen y evolución. JavaScript lo creó Brendan Eich en 1995 para añadir interactividad al navegador Netscape. Se llamó Mocha, luego LiveScript y luego JavaScript; el estándar es ECMAScript. Node.js (2009) permitió su ejecución fuera del navegador, y ES6/ES2015 inició su modernización. La opción A es correcta. La opción B invierte el orden histórico y confunde estándar con motor. La opción C da a ECMAScript el papel de primer nombre y atribuye a ES6 lo que hizo Node.js. La opción D sitúa el origen en Node.js, que apareció después."
+  },
+  {
+    "id": 58,
+    "tema": 4,
+    "tipo": "comparacion",
+    "diapositiva": "T4.1-S6",
+    "pregunta": "¿Cuál de estas tareas corresponde al DOM y no al resto de elementos del navegador (BOM)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Consultar y recorrer el historial de navegación del usuario"
+      },
+      {
+        "letra": "B",
+        "texto": "Obtener información del navegador mediante el objeto Navigator"
+      },
+      {
+        "letra": "C",
+        "texto": "Lanzar una petición AJAX al servidor en segundo plano"
+      },
+      {
+        "letra": "D",
+        "texto": "Insertar un elemento <li> en una lista del documento cargado"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: reparto de responsabilidades entre DOM y BOM. El DOM manipula el documento HTML cargado: insertar y eliminar elementos, gestionar eventos y cambiar propiedades. El BOM da acceso a otros elementos del navegador, como el historial, el objeto Navigator o las peticiones de red AJAX. La opción D es una manipulación del documento. Las opciones A, B y C son funciones del navegador ajenas al documento."
+  },
+  {
+    "id": 59,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S36",
+    "pregunta": "El usuario pulsa «Más info» del segundo libro. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "const books = [\n  { title: '1984', info: 'Orwell (1949)' },\n  { title: 'Un mundo feliz', info: 'Huxley (1932)' }\n];\nlet html = '';\nfor (const book of books) {\n  html += `<li>${book.title} <button onclick=\"toggleInfo()\">Más info</button>\n    <div id=\"info\" style=\"display:none\">${book.info}</div></li>`;\n}\ndocument.getElementById('list').innerHTML = html;\nfunction toggleInfo() {\n  const info = document.getElementById('info');\n  info.style.display = info.style.display === 'none' ? 'block' : 'none';\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se muestra la info del primer libro: getElementById devuelve solo el primer elemento con ese id"
+      },
+      {
+        "letra": "B",
+        "texto": "Se muestra la información del segundo libro, porque el clic se produjo en su botón"
+      },
+      {
+        "letra": "C",
+        "texto": "Se muestran las informaciones de ambos libros, porque getElementById devuelve todos los elementos"
+      },
+      {
+        "letra": "D",
+        "texto": "No ocurre nada, porque getElementById devuelve null cuando el id está repetido"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: ids únicos y getElementById. El bucle genera un div con id=\"info\" por cada libro, por lo que el id se repite (no debería). getElementById devuelve un único nodo, el primero que encuentra en el documento, así que toggleInfo siempre actúa sobre la información del primer libro. La solución sería pasar el índice a la función o usar ids distintos. La opción A es correcta. La opción B supone que la función sabe qué botón se pulsó. La opción C confunde getElementById con una función que devuelve colecciones. La opción D supone un null que no se produce."
+  },
+  {
+    "id": 60,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S43",
+    "pregunta": "¿Dónde aparece el párrafo «X» tras ejecutar el script?",
+    "imagen": "",
+    "codigo": "<div id=\"a\"></div>\n<div id=\"b\"></div>\n<script>\n  let a = document.getElementById('a');\n  let b = document.getElementById('b');\n  let p = document.createElement('p');\n  p.textContent = 'X';\n  a.appendChild(p);\n  b.appendChild(p);\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En a y en b, porque appendChild inserta una copia del nodo en cada llamada"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo dentro de a, porque el segundo appendChild se ignora al estar ya insertado"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo dentro de b: appendChild mueve el nodo, que no puede estar en dos sitios"
+      },
+      {
+        "letra": "D",
+        "texto": "Se lanza un error al intentar insertar un nodo que ya tiene padre"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: API de nodos del DOM. Un nodo solo puede tener un padre. Cuando se llama a appendChild con un nodo ya insertado, el navegador lo retira de su posición anterior y lo coloca en la nueva: el párrafo termina en b y a queda vacío. Para tener dos párrafos habría que crear dos nodos. La opción C es correcta. La opción A supone que se copia el nodo. La opción B supone que la segunda llamada no tiene efecto. La opción D supone un error que el DOM no lanza."
+  },
+  {
+    "id": 61,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S46",
+    "pregunta": "El usuario escribe «Ana» y pulsa el botón; cambia a «Luis» y pulsa; vacía el campo y pulsa. ¿Qué contiene el div content?",
+    "imagen": "",
+    "codigo": "<input id='userName' type='text'>\n<button onclick='greetings()'>Saluda</button>\n<div id='content'></div>\n<script>\n  function greetings() {\n    let nombre = document.getElementById('userName').value;\n    let content = document.getElementById('content');\n    content.innerHTML += '<p>Hola ' + nombre + '!</p>';\n  }\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un solo párrafo, «Hola !», porque cada clic reemplaza el anterior"
+      },
+      {
+        "letra": "B",
+        "texto": "Dos párrafos: «Hola Ana!» y «Hola Luis!», pues el campo vacío no genera salida"
+      },
+      {
+        "letra": "C",
+        "texto": "Tres párrafos, pero los dos últimos con «Hola Ana!», al conservar el valor del primer clic"
+      },
+      {
+        "letra": "D",
+        "texto": "Tres párrafos: «Hola Ana!», «Hola Luis!» y «Hola !»"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: lectura del valor de un campo y acumulación con +=. En cada clic se lee value en ese momento, y += añade un párrafo nuevo sin borrar los anteriores. Un campo vacío produce una cadena vacía, y por tanto «Hola !». La opción D es correcta. La opción A confunde += con =. La opción B cree que un valor vacío no genera nada. La opción C cree que el valor se guarda entre clics, pero se vuelve a leer cada vez."
+  },
+  {
+    "id": 62,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.1-S49",
+    "pregunta": "En el Ejercicio 6, al pulsar «Más info» se borra la lista con innerHTML y se muestra el detalle con «Volver a la lista». ¿Cómo se recupera la lista?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Leyendo el HTML borrado, que el navegador conserva en el DOM mientras no se recargue"
+      },
+      {
+        "letra": "B",
+        "texto": "Regenerando su HTML con la función original, pues el array sigue en memoria"
+      },
+      {
+        "letra": "C",
+        "texto": "Recargando la página, porque el array de libros se vacía al reasignar innerHTML"
+      },
+      {
+        "letra": "D",
+        "texto": "Con la propiedad innerHTML en modo lectura, que guarda el estado previo del div"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: separar los datos de su representación en HTML. Los títulos están en un array de JavaScript; innerHTML solo cambia lo que se muestra, no los datos. Para volver a la lista basta volver a ejecutar la función que genera el HTML a partir del array. La opción B es correcta. La opción A supone un historial del DOM que no existe. La opción C supone que el array se modifica al tocar innerHTML. La opción D atribuye a innerHTML una memoria de estados anteriores."
+  },
+  {
+    "id": 63,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.1-S34",
+    "pregunta": "Un div tiene class=\"red\" en el HTML y un botón ejecuta content.classList.toggle('red'). El usuario pulsa el botón 5 veces. ¿Cómo se ve el texto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Sin rojo: con un número impar de pulsaciones la clase queda eliminada"
+      },
+      {
+        "letra": "B",
+        "texto": "En rojo, porque con un número impar de pulsaciones la clase queda añadida"
+      },
+      {
+        "letra": "C",
+        "texto": "En rojo, porque toggle solo añade la clase y nunca la elimina del elemento"
+      },
+      {
+        "letra": "D",
+        "texto": "Se lanza un error en la segunda pulsación al añadir una clase que ya existe"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: classList.toggle. toggle añade la clase si no está y la quita si está. Partiendo de que la clase existe: pulsación 1 la quita, 2 la añade, 3 la quita, 4 la añade y 5 la quita. Tras un número impar de pulsaciones el elemento no tiene red. La opción A es correcta. La opción B invierte el resultado impar-par. La opción C confunde toggle con add. La opción D supone un error que no ocurre."
+  },
+  {
+    "id": 64,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S40",
+    "pregunta": "¿Qué se imprime en la consola?",
+    "imagen": "",
+    "codigo": "const book = { title: '1984', year: 1949 };\nconst html = `<p>${book.title}</p>\n<p>${book.author} (${book.year + 1})</p>`;\nconsole.log(html);",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Dos líneas: <p>1984</p> y <p> (1950)</p>"
+      },
+      {
+        "letra": "B",
+        "texto": "Dos líneas: <p>1984</p> y <p>undefined (19491)</p>"
+      },
+      {
+        "letra": "C",
+        "texto": "Un ReferenceError, porque book no tiene la propiedad author"
+      },
+      {
+        "letra": "D",
+        "texto": "Dos líneas: <p>1984</p> y <p>undefined (1950)</p>"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: template literals. Pueden ocupar varias líneas y dentro de ${...} se evalúa cualquier expresión. book.author no existe, por lo que su valor es undefined y se convierte en el texto «undefined». book.year + 1 suma numéricamente (1949 + 1 = 1950). La opción D es correcta. La opción A supone que undefined se imprime como cadena vacía. La opción B trata la suma como concatenación. La opción C confunde una propiedad inexistente con una variable no definida: acceder a una propiedad que falta no lanza error."
+  },
+  {
+    "id": 65,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S47",
+    "pregunta": "Inicialmente la lista muestra solo «1984». El usuario escribe «Dune» y pulsa «Añadir». ¿Qué ve justo después?",
+    "imagen": "",
+    "codigo": "const books = ['1984'];\nfunction renderBooks() {\n  let html = '';\n  for (const b of books) { html += `<li>${b}</li>`; }\n  document.getElementById('list').innerHTML = html;\n}\nfunction addBook() {\n  const title = document.getElementById('title').value;\n  renderBooks();\n  books.push(title);\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«1984» y «Dune», porque push actualiza automáticamente la lista mostrada"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo «Dune», porque la lista se reemplaza con el último libro añadido"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo «1984»: «Dune» está en el array, pero no se muestra hasta otro renderBooks()"
+      },
+      {
+        "letra": "D",
+        "texto": "Un error, porque renderBooks se llama antes de que el título esté en el array"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: los datos y su representación en el DOM son independientes. renderBooks dibuja el contenido actual del array; en addBook se llama antes de hacer push, así que dibuja solo «1984». Dune queda en el array y aparecerá en el siguiente renderizado. La solución es invertir las dos líneas. La opción C es correcta. La opción A supone un enlace automático entre array y DOM. La opción B ignora que el array conserva el libro anterior. La opción D supone un error inexistente: el array puede crecer tras llamar a la función."
+  },
+  {
+    "id": 66,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.1-S20",
+    "pregunta": "El script con functionAlert está después del botón en el body. ¿Funciona el clic?",
+    "imagen": "",
+    "codigo": "<button onclick=\"functionAlert();\">Botón</button>\n<script>\n  function functionAlert() { alert('El botón ha sido pulsado'); }\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Sí: el código del atributo se evalúa al hacer clic, con functionAlert ya definida"
+      },
+      {
+        "letra": "B",
+        "texto": "No: la función debe definirse antes del botón o se lanza un ReferenceError al analizarlo"
+      },
+      {
+        "letra": "C",
+        "texto": "No: los atributos onclick se ejecutan al analizar el botón, antes de que exista el script"
+      },
+      {
+        "letra": "D",
+        "texto": "Sí, pero solo si el script se carga dentro de un listener de DOMContentLoaded"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: cuándo se ejecuta el código de un manejador. El contenido de onclick no se ejecuta al analizar el botón, sino cada vez que el usuario hace clic. Para entonces la página se ha cargado y functionAlert está definida. La opción A es correcta. La opción B confunde definir un manejador con ejecutarlo. La opción C cree que el atributo se ejecuta al analizar el HTML. La opción D añade una exigencia innecesaria."
+  },
+  {
+    "id": 67,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.1-S17",
+    "pregunta": "¿Qué imprime la consola?",
+    "imagen": "",
+    "codigo": "<p class=\"cita\">A</p>\n<p class=\"cita\">B</p>\n<p class=\"cita\">C</p>\n<script>\n  let citas = document.getElementsByClassName('cita');\n  for (let i = 0; i < citas.length; i++) {\n    citas[i].classList.remove('cita');\n  }\n  console.log(citas.length);\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "0, porque el bucle recorre los tres elementos y todos pierden la clase"
+      },
+      {
+        "letra": "B",
+        "texto": "1, porque la colección se actualiza y el bucle se salta un elemento"
+      },
+      {
+        "letra": "C",
+        "texto": "2, porque el bucle solo llega a procesar el primer elemento"
+      },
+      {
+        "letra": "D",
+        "texto": "3, porque remove no modifica la colección ya obtenida"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: getElementsByClassName devuelve una colección viva. Al quitar la clase cita a un elemento, deja de pertenecer a la colección. Paso a paso: i=0, la colección es [A, B, C] y se quita la clase a A; ahora es [B, C]. i=1, citas[1] es C y se le quita; ahora es [B]. i=2, la condición 2 < 1 es falsa y termina. B conserva la clase y citas.length vale 1. La opción B es correcta. La opción A ignora que la colección se encoge durante el bucle. La opción C cuenta mal las iteraciones. La opción D ignora que la colección se actualiza."
+  },
+  {
+    "id": 68,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.1-S26",
+    "pregunta": "Tras ejecutar el script, el usuario pulsa «Uno» y «Dos». ¿Qué imprime la consola?",
+    "imagen": "",
+    "codigo": "<div id=\"content\">\n  <button id=\"b1\" onclick=\"hello()\">Uno</button>\n  <button id=\"b2\">Dos</button>\n</div>\n<script>\n  function hello() { console.log('Hola'); }\n  document.getElementById('b2').addEventListener('click', hello);\n  document.getElementById('content').innerHTML += '<p>Texto añadido</p>';\n</script>",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "«Hola» al pulsar cada botón, porque innerHTML += conserva los nodos y sus listeners"
+      },
+      {
+        "letra": "B",
+        "texto": "«Hola» solo al pulsar «Dos», porque los atributos onclick se pierden al reasignar innerHTML"
+      },
+      {
+        "letra": "C",
+        "texto": "Nada con ninguno de los dos, porque innerHTML += elimina todos los manejadores"
+      },
+      {
+        "letra": "D",
+        "texto": "«Hola» solo al pulsar «Uno»: el botón «Dos» se recreó y perdió su listener"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: innerHTML += recrea los nodos. El navegador serializa el contenido, le añade el nuevo HTML y vuelve a crear todos los hijos. El atributo onclick forma parte del HTML serializado y sobrevive, así que «Uno» sigue funcionando. El listener añadido con addEventListener pertenece al objeto nodo, no al HTML, y se pierde con el nodo antiguo. La opción D es correcta. La opción A supone que se conservan los nodos. La opción B invierte qué manejador sobrevive. La opción C supone que se pierden ambos."
+  },
+  {
+    "id": 69,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.1-S6",
+    "pregunta": "¿Qué imprime la consola?",
+    "imagen": "",
+    "codigo": "console.log(window.document === document, typeof window.fetch);",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "false function"
+      },
+      {
+        "letra": "B",
+        "texto": "true function"
+      },
+      {
+        "letra": "C",
+        "texto": "true undefined"
+      },
+      {
+        "letra": "D",
+        "texto": "false undefined"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: relación DOM-BOM. En el navegador, el objeto global window forma parte del BOM y tiene como propiedad al DOM: window.document es la variable global document, por lo que la comparación es true. fetch es una API del navegador accesible desde window, así que typeof devuelve function. La opción B es correcta. Las opciones A, C y D niegan una de las dos relaciones."
+  },
+  {
+    "id": 70,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.1-S13",
+    "pregunta": "Un alumno abre index.html con doble clic (file://) y su script ejecuta fetch('/pagePart'). ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Funciona igual, porque fetch usa siempre el servidor Express del proyecto"
+      },
+      {
+        "letra": "B",
+        "texto": "Funciona, pero solo si el navegador es Chrome o un derivado de Chrome"
+      },
+      {
+        "letra": "C",
+        "texto": "Carga pagePart.mustache del disco y lo inserta en la página sin renderizar"
+      },
+      {
+        "letra": "D",
+        "texto": "No llega a ningún servidor: la ruta se resuelve sobre file:// y la petición falla"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: servidor web frente a sistema de ficheros. El temario recomienda cargar el HTML desde un servidor web (http://) y no desde el sistema de ficheros (file://) para poder usar todas las funcionalidades. Una ruta absoluta como /pagePart se resuelve sobre el origen de la página: con file:// no hay servidor que ejecute la ruta de Express y la petición falla. La opción D es correcta. La opción A supone un servidor que no interviene. La opción B atribuye el comportamiento a un navegador concreto. La opción C supone que se lee un fichero de plantilla del servidor."
+  },
+  {
+    "id": 71,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S13",
+    "pregunta": "En el Ejemplo 1, la ruta /pagePart renderiza por error la plantilla completa index (con <html>, <head>, <script src> y <body>). Tras pulsar el botón, ¿qué ocurre?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Dentro del div reaparece el contenido del body, y el script insertado no se ejecuta"
+      },
+      {
+        "letra": "B",
+        "texto": "La página se reemplaza por la respuesta, como en una navegación normal"
+      },
+      {
+        "letra": "C",
+        "texto": "innerHTML rechaza la respuesta y lanza un error por contener etiquetas html y body"
+      },
+      {
+        "letra": "D",
+        "texto": "Se ejecuta de nuevo app.js, por lo que el botón puede cargar contenido sin límite"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: fragmentos de HTML. El servidor genera el fragmento con una plantilla igual que las páginas completas, pero el cliente solo debe recibir la parte que cambia. Al asignar a innerHTML un documento completo, el navegador ignora las etiquetas html, head y body y inserta el contenido dentro del div (encabezado, botón, etc.). Los scripts insertados mediante innerHTML no se ejecutan. La opción A es correcta. La opción B describe una navegación, que AJAX evita. La opción C supone un error que innerHTML no produce. La opción D atribuye ejecución a un script insertado con innerHTML."
+  },
+  {
+    "id": 72,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S25",
+    "pregunta": "El cliente cambia la petición a fetch(`/checkInfo/${info}`), pero el servidor mantiene su ruta. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "// Cliente\nconst response = await fetch(`/checkInfo/${info}`);\nconst infoCheck = await response.json();\n// Servidor\nrouter.get('/checkInfo', (req, res) => {\n  let info = req.query.info;\n  res.json({ valid: false, message: `Info '${info}' not valid` });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Funciona: Express asigna automáticamente el segmento final a req.query.info"
+      },
+      {
+        "letra": "B",
+        "texto": "Responde 200 con un JSON vacío, que json() interpreta como un objeto sin propiedades"
+      },
+      {
+        "letra": "C",
+        "texto": "Responde 404 al no coincidir ninguna ruta, y response.json() falla al recibir HTML"
+      },
+      {
+        "letra": "D",
+        "texto": "fetch lanza una excepción de red por usar una URL con segmentos adicionales"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: coincidencia de rutas y consulta de datos. El servidor lee info de la query string (?info=...). La nueva URL /checkInfo/someInfo no coincide con la ruta /checkInfo, por lo que Express devuelve una respuesta 404 con un cuerpo de texto/HTML. fetch no lanza excepción por un 404, pero response.json() falla al intentar interpretar ese cuerpo como JSON. La opción C es correcta. La opción A confunde segmentos de ruta con query string. La opción B inventa una respuesta 200. La opción D supone que fetch falla por una URL válida."
+  },
+  {
+    "id": 73,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S22",
+    "pregunta": "¿Qué expresión obtiene siempre el mensaje del campo con id «email», aunque cambie su posición en el array?",
+    "imagen": "",
+    "codigo": "const data = await response.json();\n// data = {\n//   \"validation\": [\n//     { \"id\": \"name\", \"status\": \"ok\" },\n//     { \"id\": \"email\", \"status\": \"error\", \"message\": \"Invalid format\" }\n//   ]\n// }",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "data.validation.filter(v => v.id === 'email').message"
+      },
+      {
+        "letra": "B",
+        "texto": "data.validation.find(v => v.id === 'email').message"
+      },
+      {
+        "letra": "C",
+        "texto": "data.validation.get('email').message"
+      },
+      {
+        "letra": "D",
+        "texto": "data.validation[data.validation.length - 1].message"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: manejo de información estructurada recibida con AJAX. response.json() devuelve un objeto; validation es un array de objetos. find devuelve el primer elemento que cumple la condición, y de ese objeto se lee message. La opción B es correcta. La opción A usa filter, que devuelve un array; un array no tiene propiedad message y daría undefined. La opción C usa un método get que los arrays no tienen y lanzaría un TypeError. La opción D toma el último elemento: acierta hoy, pero depende de la posición."
+  },
+  {
+    "id": 74,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S33",
+    "pregunta": "El segundo input tiene id pero no tiene atributo name. Con el cliente y servidor del Ejemplo 4, ¿qué ocurre al enviar el formulario?",
+    "imagen": "",
+    "codigo": "<form onsubmit=\"processUserData(event)\">\n  <input type=\"text\" name=\"userName\" required />\n  <input type=\"text\" id=\"userSurname\" required />\n  <button type=\"submit\">Procesar</button>\n</form>\n\nasync function processUserData(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  const userData = await response.json();\n  /* ... se muestra userData ... */\n}\n// Servidor\nlet { userName, userSurname } = req.body;\nres.json({ userName: userName.toUpperCase(), userSurname: userSurname.toUpperCase() });",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "FormData omite el campo sin name, userSurname llega undefined y falla en toUpperCase"
+      },
+      {
+        "letra": "B",
+        "texto": "FormData usa el id como nombre cuando falta name, y todo funciona igual"
+      },
+      {
+        "letra": "C",
+        "texto": "El servidor recibe userSurname como cadena vacía y devuelve una cadena vacía"
+      },
+      {
+        "letra": "D",
+        "texto": "El navegador impide el envío, porque required exige que el campo tenga name"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: construcción de FormData. FormData toma los campos del formulario usando su atributo name; un campo sin name no se incluye. Por tanto, el cuerpo solo contiene userName, el servidor obtiene userSurname como undefined y userSurname.toUpperCase() lanza un TypeError (la petición acaba en un error del servidor). La opción A es correcta. La opción B supone que el id sustituye al name. La opción C supone un valor vacío en vez de ausente. La opción D atribuye a required una comprobación sobre name, cuando valida que el campo no esté vacío."
+  },
+  {
+    "id": 75,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.2-S11",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre response.text() y response.json() es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "response.json() es síncrono y text() asíncrono, porque el JSON ya viene interpretado"
+      },
+      {
+        "letra": "B",
+        "texto": "response.text() solo funciona con respuestas HTML y response.json() solo con JSON"
+      },
+      {
+        "letra": "C",
+        "texto": "fetch devuelve ya el cuerpo, y text() o json() solo cambian su formato"
+      },
+      {
+        "letra": "D",
+        "texto": "Ambos devuelven una promesa, así que se esperan con await antes de usar el resultado"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: lectura del cuerpo de una respuesta. fetch devuelve una promesa que se resuelve con un objeto Response; leer su cuerpo con text() o json() también es asíncrono y devuelve otra promesa. Por eso en los ejemplos se escribe await response.text() y await response.json(). La opción D es correcta. La opción A supone que json() es síncrono. La opción B limita text() a HTML, aunque lee cualquier cuerpo como cadena. La opción C ignora que la respuesta es un objeto Response y no el cuerpo."
+  },
+  {
+    "id": 76,
+    "tema": 4,
+    "tipo": "comparacion",
+    "diapositiva": "T4.2-S31",
+    "pregunta": "¿Qué herramienta del servidor interpreta cada cuerpo? (1) JSON.stringify con Content-Type application/json; (2) new URLSearchParams(formData); (3) un FormData con un fichero.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(1) express.urlencoded(); (2) express.json(); (3) multer"
+      },
+      {
+        "letra": "B",
+        "texto": "(1) express.json(); (2) express.urlencoded(); (3) multer"
+      },
+      {
+        "letra": "C",
+        "texto": "(1) express.json(); (2) multer; (3) express.urlencoded()"
+      },
+      {
+        "letra": "D",
+        "texto": "(1) express.json(); (2) express.urlencoded(); (3) express.json()"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: relación entre formato del cuerpo y middleware. Un cuerpo JSON con Content-Type application/json lo interpreta express.json(). URLSearchParams se envía como application/x-www-form-urlencoded, que procesa express.urlencoded(). Un FormData con fichero se envía como multipart/form-data, que interpreta multer (upload.single). La opción B es correcta. La opción A intercambia los dos primeros. La opción C asigna multer al formato urlencoded y deja el multipart sin tratar. La opción D supone que express.json() procesa multipart."
+  },
+  {
+    "id": 77,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S17",
+    "pregunta": "Hay 9 superhéroes y ya se muestran los ids 0, 1 y 2. El usuario hace doble clic muy rápido en «Cargar más», antes de que llegue la primera respuesta. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "let next = 3;\nasync function loadMore() {\n  const response = await fetch(`/more?from=${next}&to=${next + 3}`);\n  document.getElementById('content').innerHTML += await response.text();\n  next += 3;\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ambas peticiones piden from=3&to=6 y los superhéroes 3, 4 y 5 aparecen duplicados"
+      },
+      {
+        "letra": "B",
+        "texto": "La segunda petición pide from=6&to=9 y se muestran los superhéroes 3 a 8 sin repetir"
+      },
+      {
+        "letra": "C",
+        "texto": "El navegador cancela la segunda petición hasta recibir la respuesta de la primera"
+      },
+      {
+        "letra": "D",
+        "texto": "La segunda petición pide from=3&to=6, pero se descarta por estar repetida"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: estado y peticiones asíncronas. next solo se incrementa después de esperar la respuesta. Con dos clics seguidos, ambas ejecuciones leen next = 3 antes de que ninguna lo actualice, así que las dos piden 3 a 6 y se añaden dos veces los mismos superhéroes. La opción A es correcta. La opción B supone que next se actualiza al instante. La opción C supone una cola de peticiones que el navegador no impone. La opción D supone un descarte de duplicados que no existe."
+  },
+  {
+    "id": 78,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S46",
+    "pregunta": "Cuando el servidor devuelve valid: true, ¿en qué momento se navega a /view_image?",
+    "imagen": "",
+    "codigo": "async function uploadImage(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  const response = await fetch(`/upload_image`, { method: \"POST\", body: formData });\n  const result = await response.json();\n  if (result.valid) {\n    alert(result.message);\n    window.location = \"/view_image\";\n  } else {\n    alert(`Error: ${result.message}`);\n  }\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Antes de mostrar el alert, ya que window.location cambia la página inmediatamente"
+      },
+      {
+        "letra": "B",
+        "texto": "En paralelo: el alert se muestra mientras la página ya está cargando /view_image"
+      },
+      {
+        "letra": "C",
+        "texto": "Tras cerrar el alert, porque alert detiene la ejecución hasta que se acepta"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo si el usuario cancela el alert, ya que aceptar mantiene la página"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: secuencia síncrona del manejador y cuadro de diálogo. alert es bloqueante: la ejecución se detiene hasta que el usuario lo acepta. La asignación a window.location está después, así que solo se ejecuta al cerrarlo; el temario lo indica: «Al cerrarlo, el usuario es redirigido a la página de visualización». La opción C es correcta. La opción A invierte el orden del código. La opción B supone que alert no bloquea. La opción D supone un botón de cancelar que alert no ofrece."
+  },
+  {
+    "id": 79,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S28",
+    "pregunta": "En el Ejercicio 2, el usuario escribe «ab» muy rápido y salen dos peticiones: «a» y «ab». La respuesta de «ab» llega antes que la de «a». Si cada respuesta escribe en un div con innerHTML =, ¿qué ve finalmente?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El resultado de «ab», porque AJAX garantiza que las respuestas llegan en el orden de las peticiones"
+      },
+      {
+        "letra": "B",
+        "texto": "Ambos resultados a la vez, porque innerHTML = acumula las respuestas anteriores"
+      },
+      {
+        "letra": "C",
+        "texto": "El resultado de «a», que llega el último y sobrescribe al de «ab» aunque el campo tenga «ab»"
+      },
+      {
+        "letra": "D",
+        "texto": "Ninguno, porque la segunda petición cancela automáticamente la primera"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: peticiones asíncronas y orden de llegada. Las respuestas pueden llegar en un orden distinto al de las peticiones. Con innerHTML = la última en llegar sobrescribe a la anterior; si es la de «a», la página muestra un resultado desfasado respecto al texto del campo. Es otro motivo por el que en la práctica solo se lanza la petición cuando el usuario deja de escribir. La opción C es correcta. La opción A atribuye a AJAX un orden garantizado. La opción B confunde = con +=. La opción D supone una cancelación automática inexistente."
+  },
+  {
+    "id": 80,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S9",
+    "pregunta": "El servidor devuelve un 404 para /noExiste. ¿Qué imprime la consola?",
+    "imagen": "",
+    "codigo": "try {\n  const response = await fetch('/noExiste');\n  console.log('status', response.status);\n} catch (e) {\n  console.log('error');\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "error: un código 404 hace que fetch rechace la promesa y entre en el catch"
+      },
+      {
+        "letra": "B",
+        "texto": "status 200, porque Express devuelve la página principal ante rutas desconocidas"
+      },
+      {
+        "letra": "C",
+        "texto": "Nada: la promesa queda pendiente hasta que la ruta exista en el servidor"
+      },
+      {
+        "letra": "D",
+        "texto": "status 404: fetch solo rechaza ante fallos de red, no por un código HTTP de error"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: comportamiento de fetch ante errores HTTP. fetch devuelve una promesa que solo se rechaza ante problemas de red; una respuesta 404 o 500 se resuelve con un Response cuyo status refleja el código (y ok es false). Por eso se imprime status 404 y no se entra en el catch. La opción D es correcta. La opción A supone que los códigos de error rechazan la promesa. La opción B supone que Express responde con la página principal. La opción C supone una espera indefinida, cuando el servidor responde de inmediato."
+  },
+  {
+    "id": 81,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S33",
+    "pregunta": "Un alumno escribe onsubmit=\"processUserData()\" (sin event). ¿Qué ocurre al enviar el formulario?",
+    "imagen": "",
+    "codigo": "<form onsubmit=\"processUserData()\"> ... </form>\n\nasync function processUserData(event) {\n  event.preventDefault();\n  const formData = new FormData(event.target);\n  ...\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "preventDefault() falla por ser event undefined, y se hace el envío tradicional recargando"
+      },
+      {
+        "letra": "B",
+        "texto": "Funciona igual: el navegador pasa el evento automáticamente a cualquier función llamada en onsubmit"
+      },
+      {
+        "letra": "C",
+        "texto": "El manejador se ejecuta bien, pero el formulario se envía dos veces al servidor"
+      },
+      {
+        "letra": "D",
+        "texto": "El envío queda bloqueado, porque un error en el manejador cancela el evento submit"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: paso del objeto evento en manejadores en línea. Dentro del atributo, event solo está disponible si se escribe en la llamada (processUserData(event)). Sin argumento, el parámetro event vale undefined, y event.preventDefault() lanza un TypeError antes de cancelar nada. Un error en el manejador no cancela el envío, así que el navegador realiza el envío tradicional y recarga la página. La opción A es correcta. La opción B supone un paso automático de argumentos. La opción C inventa un doble envío. La opción D supone que un error cancela el evento."
+  },
+  {
+    "id": 82,
+    "tema": 4,
+    "tipo": "concepto",
+    "diapositiva": "T4.2-S52",
+    "pregunta": "¿Qué afirmación resume correctamente la interacción cliente-servidor con AJAX?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "JavaScript del navegador ejecuta funciones del servidor directamente, sin petición HTTP, mediante el DOM"
+      },
+      {
+        "letra": "B",
+        "texto": "JavaScript hace una petición HTTP que ejecuta código del servidor, que devuelve HTML o JSON"
+      },
+      {
+        "letra": "C",
+        "texto": "El servidor modifica el DOM del navegador al responder, sin que el código del cliente intervenga"
+      },
+      {
+        "letra": "D",
+        "texto": "El servidor solo puede devolver JSON, que el navegador transforma en HTML con innerHTML"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: conclusiones del tema. El código JavaScript del navegador puede provocar la ejecución de código en el servidor haciendo una petición http. El servidor puede devolver HTML, que se incrusta en la página, o JSON, que se procesa. La opción B es correcta. La opción A elimina la petición HTTP. La opción C atribuye al servidor un control del DOM que no tiene. La opción D limita las respuestas a JSON, cuando los fragmentos HTML son un formato habitual."
+  },
+  {
+    "id": 83,
+    "tema": 4,
+    "tipo": "caso_practico",
+    "diapositiva": "T4.2-S18",
+    "pregunta": "La ruta / sigue mostrando todos los superhéroes (getSuperheros() sin parámetros), y «Cargar más» pide from=3&to=6 y concatena con +=. ¿Qué ocurre al pulsar?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "No se añade nada, porque los superhéroes 3, 4 y 5 ya existen en el DOM"
+      },
+      {
+        "letra": "B",
+        "texto": "Se reemplaza la lista completa por los superhéroes 3, 4 y 5, que pasan a ser los únicos"
+      },
+      {
+        "letra": "C",
+        "texto": "El servidor devuelve un error, porque from no puede solaparse con lo ya mostrado"
+      },
+      {
+        "letra": "D",
+        "texto": "Se añaden de nuevo los superhéroes 3, 4 y 5, ya presentes, quedando duplicados"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: coherencia entre la carga inicial y la carga incremental. El servidor no sabe qué muestra la página: atiende la petición con from=3&to=6 y devuelve esos tres. El cliente los concatena con += sin comprobar duplicados. Para evitarlo, la ruta inicial debe mostrar solo los primeros tres (0, 1 y 2), como pide el enunciado del ejercicio. La opción D es correcta. La opción A supone que el navegador evita repeticiones. La opción B confunde += con =. La opción C supone una validación en el servidor que no existe."
+  },
+  {
+    "id": 84,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S50",
+    "pregunta": "Tras arrancar el servidor, un usuario accede a /download_image sin que nadie haya subido nada. ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "let filename;\nrouter.post(\"/upload_image\", upload.single(\"image\"), (req, res) => { /* ... filename = req.file.filename ... */ });\nrouter.get(\"/download_image\", (req, res) => {\n  res.download(\"uploads/\" + filename);\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se descarga la última imagen almacenada en la carpeta uploads del servidor"
+      },
+      {
+        "letra": "B",
+        "texto": "Se descarga un fichero vacío llamado undefined, creado al vuelo por Express"
+      },
+      {
+        "letra": "C",
+        "texto": "filename es undefined, se pide uploads/undefined, que no existe, y falla"
+      },
+      {
+        "letra": "D",
+        "texto": "Express redirige a /upload_image porque falta el nombre del fichero a descargar"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: estado del servidor y concatenación de cadenas. filename se declara sin valor y solo se asigna al subir una imagen. Sin subidas, vale undefined; al concatenarlo se obtiene la ruta «uploads/undefined», que no existe, y res.download responde con un error. La opción C es correcta. La opción A supone que el servidor busca imágenes por su cuenta. La opción B supone que se crea un fichero. La opción D atribuye a Express una redirección que no existe."
+  },
+  {
+    "id": 85,
+    "tema": 4,
+    "tipo": "codigo",
+    "diapositiva": "T4.2-S12",
+    "pregunta": "El usuario pulsa tres veces «Cargar AJAX». ¿Qué contiene el div content?",
+    "imagen": "",
+    "codigo": "// Cliente\nasync function loadAJAX() {\n  const response = await fetch('/pagePart');\n  const pagePart = await response.text();\n  document.getElementById('content').innerHTML = pagePart;\n}\n// pagePart.mustache\n<p>Info: {{info}}</p>\n// Servidor\nrouter.get('/pagePart', (req, res) => {\n  res.render('pagePart', { info: \"Part\" });\n});",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un solo párrafo «Info: Part», porque cada respuesta reemplaza el contenido anterior"
+      },
+      {
+        "letra": "B",
+        "texto": "Tres párrafos «Info: Part», porque cada petición añade su fragmento al div"
+      },
+      {
+        "letra": "C",
+        "texto": "Un solo párrafo «Info: {{info}}», porque la plantilla se inserta sin renderizar"
+      },
+      {
+        "letra": "D",
+        "texto": "Tres párrafos, pero solo el último con el texto «Info: Part»"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: fragmentos generados en el servidor e insertados con innerHTML. El servidor renderiza la plantilla igual que una página completa, sustituyendo {{info}} por Part. El cliente recibe <p>Info: Part</p> y lo asigna con innerHTML =, que reemplaza el contenido; tras tres pulsaciones queda un único párrafo. Con += se acumularían. La opción A es correcta. La opción B confunde = con +=. La opción C ignora que la plantilla se renderiza en el servidor. La opción D no tiene base: todas las respuestas son iguales y reemplazan."
+  },
+  {
+    "id": 86,
+    "tema": 4,
+    "tipo": "razonamiento",
+    "diapositiva": "T4.2-S34",
+    "pregunta": "En processUserData se coloca event.preventDefault() después del await fetch(...). El usuario pulsa «Procesar». ¿Qué ocurre?",
+    "imagen": "",
+    "codigo": "async function processUserData(event) {\n  const formData = new FormData(event.target);\n  const response = await fetch(`/processUserData`, {\n    method: \"POST\",\n    body: new URLSearchParams(formData),\n  });\n  event.preventDefault();\n  /* ... se muestra el resultado ... */\n}",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Funciona igual: preventDefault se ejecuta antes de que el navegador termine el envío"
+      },
+      {
+        "letra": "B",
+        "texto": "El manejador cede el control en el await y el navegador ya hace el envío tradicional"
+      },
+      {
+        "letra": "C",
+        "texto": "preventDefault lanza un error, porque el evento deja de ser cancelable tras un await"
+      },
+      {
+        "letra": "D",
+        "texto": "El formulario se envía solo por AJAX, ya que fetch sustituye al envío tradicional"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: cancelar el comportamiento por defecto a tiempo. El manejador se ejecuta de forma síncrona hasta el primer await. En cuanto cede el control, el navegador termina de procesar el evento y, como no se ha cancelado, realiza el envío tradicional del formulario y recarga la página. Cuando la ejecución continúa tras el await, ya es tarde. Por eso preventDefault() debe ser la primera instrucción. La opción B es correcta. La opción A supone que el envío espera al código asíncrono. La opción C supone un error que no se produce. La opción D cree que fetch cancela el envío tradicional."
+  },
+  {
+    "id": 87,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S22",
+    "pregunta": "¿Qué diferencia hay entre RDF y RDFS?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "RDF define clases y jerarquías, y RDFS solo aporta la sintaxis con la que se serializan los grafos"
+      },
+      {
+        "letra": "B",
+        "texto": "RDFS sustituye a RDF y exige un documento aparte donde declarar todos los datos"
+      },
+      {
+        "letra": "C",
+        "texto": "RDF asocia propiedades a recursos sin significado; RDFS añade clases, dominio y rango para inferir"
+      },
+      {
+        "letra": "D",
+        "texto": "RDF permite inferencias por sí solo, y RDFS únicamente añade metadatos como label o comment"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: RDF frente a RDFS. RDF permite establecer propiedades y asociarlas a recursos y literales, pero no atribuye significado a esas propiedades. RDF Schema define los tipos de recursos y propiedades de un grafo: clases y subclases, herencia, jerarquías de propiedades, restricciones de dominio y rango y metadatos; añade significado y permite deducciones. No exige documento separado. La opción C es correcta. La opción A atribuye a RDF lo que aporta RDFS. La opción B es falsa: RDFS extiende RDF y no lo sustituye. La opción D invierte los papeles."
+  },
+  {
+    "id": 88,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S32",
+    "pregunta": "Se quiere describir ej:persona con el nombre legible «Ser humano» y la descripción «Una persona es un ser humano». ¿Qué propiedades corresponden?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "rdfs:comment para el nombre legible y rdfs:label para la descripción"
+      },
+      {
+        "letra": "B",
+        "texto": "rdfs:seeAlso para el nombre legible y rdfs:comment para la descripción"
+      },
+      {
+        "letra": "C",
+        "texto": "rdfs:isDefinedBy para el nombre legible y rdfs:label para la descripción"
+      },
+      {
+        "letra": "D",
+        "texto": "rdfs:label para el nombre legible y rdfs:comment para la descripción"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: metadatos en RDFS. rdfs:label da una versión legible del nombre de un recurso. rdfs:comment da una descripción legible. rdfs:seeAlso enlaza información adicional y rdfs:isDefinedBy, subpropiedad de seeAlso, enlaza normalmente a otro grafo RDFS. La opción D es correcta. La opción A intercambia los papeles. La opción B usa seeAlso, que sirve para enlazar a otros recursos, no para dar un nombre. La opción C usa isDefinedBy para un nombre y label para una descripción."
+  },
+  {
+    "id": 89,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S28",
+    "pregunta": "Con las tripletas dadas, ¿qué puede inferirse sobre ej:MiAnfibio?",
+    "imagen": "",
+    "codigo": "ej:VehiculoAnfibio rdfs:subClassOf ej:VehiculoTerrestre.\nej:VehiculoAnfibio rdfs:subClassOf ej:VehiculoAcuatico.\nej:MiAnfibio rdf:type ej:VehiculoAnfibio.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Es de VehiculoTerrestre y de VehiculoAcuatico, pues una clase admite varias superclases"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo de VehiculoTerrestre, la primera declarada, porque RDFS admite una única superclase"
+      },
+      {
+        "letra": "C",
+        "texto": "De ninguna de las dos, porque son clases sin relación entre sí en el vocabulario"
+      },
+      {
+        "letra": "D",
+        "texto": "De VehiculoTerrestre o de VehiculoAcuatico, de forma excluyente según el contexto"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: herencia múltiple en RDFS. En RDFS (y OWL) una clase puede ser subclase de varias clases no relacionadas entre sí, heredando las características de todas ellas. Una instancia de VehiculoAnfibio lo es también de ambas superclases. La opción A es correcta. La opción B supone herencia simple. La opción C exige relación entre las superclases. La opción D supone una pertenencia excluyente que RDFS no define."
+  },
+  {
+    "id": 90,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S6",
+    "pregunta": "¿Qué especifica una ontología en informática?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Solo los datos concretos (individuos) de un dominio, sin definir conceptos ni relaciones"
+      },
+      {
+        "letra": "B",
+        "texto": "Un vocabulario de conceptos, relaciones y propiedades de un dominio, para formar nuevos términos"
+      },
+      {
+        "letra": "C",
+        "texto": "La estructura visual y de estilos con la que se presenta un documento HTML"
+      },
+      {
+        "letra": "D",
+        "texto": "El esquema de tablas y claves de una base de datos relacional para un dominio"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: ontología. En filosofía estudia la naturaleza y organización de la realidad; en informática proporciona un vocabulario de términos para describir un área de conocimiento. Se especifican definiciones de conceptos básicos del dominio, relaciones entre ellos y propiedades o atributos, y permite formar nuevos términos combinando los existentes. La opción B es correcta. La opción A describe solo los individuos. La opción C la confunde con el diseño de un documento. La opción D la reduce a un esquema relacional, sin conceptos ni inferencia."
+  },
+  {
+    "id": 91,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S36",
+    "pregunta": "Una página HTML contiene <h1>Piolín</h1>. ¿Qué aporta la anotación semántica que HTML por sí solo no aporta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Indica que es un encabezado de primer nivel, para que el navegador lo muestre más grande"
+      },
+      {
+        "letra": "B",
+        "texto": "Ordena el documento para que los buscadores lo coloquen el primero en los resultados"
+      },
+      {
+        "letra": "C",
+        "texto": "Identifica «Piolín» como recurso con propiedades, enlazado a una ontología externa"
+      },
+      {
+        "letra": "D",
+        "texto": "Cambia la estructura del documento HTML, que pasa a describir la información en lugar del texto"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: HTML representa la estructura de un documento, no la estructura de la información ni su semántica. Con anotaciones se identifican datos como recursos (individuos) y propiedades, relacionándolos en muchos casos con ontologías o vocabularios externos. La opción C es correcta. La opción A describe lo que ya hace HTML. La opción B atribuye a las anotaciones un efecto directo en el orden de resultados, que el temario niega. La opción D supone que anotar cambia la estructura del documento, cuando la anotación se añade sobre ella."
+  },
+  {
+    "id": 92,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S41",
+    "pregunta": "Al compartir un enlace en una red social aparecen título, imagen y descripción del contenido. ¿Con qué técnica del temario se anota la página para lograrlo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una consulta SPARQL que la red social lanza sobre el HTML"
+      },
+      {
+        "letra": "B",
+        "texto": "GRDDL, que transforma el HTML en RDF mediante XSLT"
+      },
+      {
+        "letra": "C",
+        "texto": "Un documento RDF/XML que sustituye al HTML de la página"
+      },
+      {
+        "letra": "D",
+        "texto": "Elementos meta con anotaciones Open Graph"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: anotaciones con elementos meta. Open Graph (Facebook) anota las páginas con elementos meta, lo que permite resaltar la información más relevante de enlaces, resultados de búsqueda o emails. La opción D es correcta. La opción A confunde SPARQL, un lenguaje de consulta sobre RDF, con una forma de anotar HTML. La opción B atribuye a GRDDL una función de anotación, cuando extrae RDF de XML/XHTML. La opción C supone sustituir el HTML, que sigue siendo necesario."
+  },
+  {
+    "id": 93,
+    "tema": 5,
+    "tipo": "verdadero_falso",
+    "diapositiva": "T5-S13",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre un grafo RDF es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Nodos: recursos, literales o nodos en blanco; arcos: afirmaciones etiquetadas con propiedades"
+      },
+      {
+        "letra": "B",
+        "texto": "Los nodos son propiedades, y los arcos, los recursos que se enlazan entre sí en el grafo"
+      },
+      {
+        "letra": "C",
+        "texto": "Los literales pueden ser sujeto, pero no objeto, de una tripleta RDF cualquiera"
+      },
+      {
+        "letra": "D",
+        "texto": "Cada tripleta es un nodo cuyo contenido son su sujeto, predicado y objeto"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: grafo y tripletas. Una descripción RDF puede verse como un grafo cuyos nodos son recursos, literales o nodos en blanco y cuyos arcos son afirmaciones etiquetadas con propiedades, o como un conjunto de tripletas (sujeto, predicado, objeto). Los literales solo pueden ser objetos. La opción A es correcta. La opción B intercambia nodos y arcos. La opción C invierte la restricción de los literales. La opción D confunde la tripleta, que es un arco, con un nodo."
+  },
+  {
+    "id": 94,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S49",
+    "pregunta": "¿Cuál NO aparece entre los problemas de la web semántica señalados en el temario?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "La falta de madurez y la complejidad de lenguajes y herramientas"
+      },
+      {
+        "letra": "B",
+        "texto": "Que los URIs no permitan identificar recursos distribuidos en la red"
+      },
+      {
+        "letra": "C",
+        "texto": "La preferencia por APIs web que utilizan JSON"
+      },
+      {
+        "letra": "D",
+        "texto": "Los datasets de mala calidad y la necesidad de buena intención de quien añade datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: limitaciones de la web semántica. El temario cita la complejidad de transformar documentos en datos, lenguajes y herramientas complejos, falta de madurez, preferencia por APIs web con JSON, datasets de mala calidad, necesidad de buena intención, avances en ciencia de datos y PLN y alto coste sin un beneficio obvio. La opción B no figura entre ellos; además, el temario señala que los URIs facilitan la gestión integrada de datos distribuidos. Las opciones A, C y D sí se mencionan."
+  },
+  {
+    "id": 95,
+    "tema": 5,
+    "tipo": "caso_practico",
+    "diapositiva": "T5-S4",
+    "pregunta": "Un programa debe distinguir si «Jaguar» en una página es el coche o el animal. ¿Qué enfoque propone la web semántica?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Añadir más palabras clave alrededor del texto, para que el buscador acierte mejor"
+      },
+      {
+        "letra": "B",
+        "texto": "Usar etiquetas HTML distintas para cada significado, como <b> y <i>, según el caso"
+      },
+      {
+        "letra": "C",
+        "texto": "Anotar el contenido con recursos con URI de una ontología, para distinguir significados"
+      },
+      {
+        "letra": "D",
+        "texto": "Enlazar cada palabra con documentos diferentes mediante hiperenlaces en la página"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: objetivo de la web semántica. Añade información semántica a los contenidos y confiere a las máquinas la capacidad de distinguir entre significados; se logra anotando con recursos identificados por URI y con ontologías que especifican el significado. La opción C es correcta. La opción A se limita a palabras clave, sin significado formal. La opción B confunde presentación con significado. La opción D usa hiperenlaces entre documentos, el modelo de la web convencional."
+  },
+  {
+    "id": 96,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S5",
+    "pregunta": "Relaciona: (1) sistemas que emulan la forma de razonar de los humanos; (2) disciplina que extrae y codifica el conocimiento de expertos para automatizar tareas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "(1) ingeniería del conocimiento; (2) inteligencia artificial"
+      },
+      {
+        "letra": "B",
+        "texto": "(1) y (2) inteligencia artificial, porque ambas emulan el razonamiento"
+      },
+      {
+        "letra": "C",
+        "texto": "(1) y (2) ingeniería del conocimiento, porque ambas codifican conocimiento"
+      },
+      {
+        "letra": "D",
+        "texto": "(1) inteligencia artificial; (2) ingeniería del conocimiento"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: áreas de conocimiento de la web semántica. La inteligencia artificial trata de emular la forma de razonar de los humanos (aprendizaje, toma de decisiones, deducciones). La ingeniería del conocimiento extrae y codifica el conocimiento de expertos humanos y lo usa para automatizar tareas. La opción D es correcta. La opción A las intercambia. Las opciones B y C las funden en una sola disciplina."
+  },
+  {
+    "id": 97,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S29",
+    "pregunta": "¿Qué expresa la tripleta ej:edad rdfs:range xsd:integer?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Que los valores de la propiedad edad son enteros"
+      },
+      {
+        "letra": "B",
+        "texto": "Que los recursos que tienen la propiedad edad son enteros"
+      },
+      {
+        "letra": "C",
+        "texto": "Que la propiedad edad es una subclase de xsd:integer"
+      },
+      {
+        "letra": "D",
+        "texto": "Que cada recurso solo puede tener un único valor de edad"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: rdfs:range con un tipo de dato. El rango restringe los valores (objetos) de una propiedad: pueden ser una clase o un tipo, como xsd:integer. La opción A es correcta. La opción B confunde rango con dominio, que afecta a los sujetos. La opción C mezcla propiedades con clases. La opción D atribuye al rango una restricción de cardinalidad que RDFS no expresa."
+  },
+  {
+    "id": 98,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S17",
+    "pregunta": "¿Cuál NO es una característica de RDF/XML señalada en el temario?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Permite usar herramientas XML existentes de análisis y comprobación sintáctica"
+      },
+      {
+        "letra": "B",
+        "texto": "Es una sintaxis concisa en la que resulta trivial reconstruir el grafo RDF"
+      },
+      {
+        "letra": "C",
+        "texto": "Permite transformar con XSLT a otras representaciones de RDF"
+      },
+      {
+        "letra": "D",
+        "texto": "Permite visualizar el contenido mediante XHTML"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: RDF/XML. Es la notación estándar. Sus ventajas son reutilizar las herramientas XML (análisis, comprobación sintáctica, transformación con XSLT, visualización en XHTML). Sus inconvenientes: es engorrosa y no es trivial reconstruir el grafo RDF. La opción B afirma lo contrario de lo que indica el temario. Las opciones A, C y D son ventajas citadas."
+  },
+  {
+    "id": 99,
+    "tema": 5,
+    "tipo": "comparacion",
+    "diapositiva": "T5-S40",
+    "pregunta": "¿Cuál de estos mecanismos NO anota con atributos sobre los elementos visibles del HTML?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Microformatos, que añaden la semántica en atributos de los elementos"
+      },
+      {
+        "letra": "B",
+        "texto": "Microdatos, que anotan con atributos sobre los propios elementos"
+      },
+      {
+        "letra": "C",
+        "texto": "JSON-LD, que incluye los datos en un elemento script"
+      },
+      {
+        "letra": "D",
+        "texto": "RDFa, que usa atributos sobre los elementos del documento"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: formas de anotar HTML. Los atributos sobre elementos (microformatos, microdatos, RDFa) se integran con los datos mostrados, por lo que tienden a ser consistentes, aunque son laboriosos. Los elementos flexibles (meta, scripts con JSON-LD) son más fáciles para el desarrollador, pero peor integrados y más propensos a inconsistencias. La opción C es la única que usa un elemento script. Las opciones A, B y D anotan con atributos."
+  },
+  {
+    "id": 100,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S37",
+    "pregunta": "¿Por qué resulta bastante fácil generar anotaciones semánticas en muchas páginas?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Porque los navegadores completan automáticamente las anotaciones al cargar la página"
+      },
+      {
+        "letra": "B",
+        "texto": "Porque los buscadores infieren las anotaciones leyendo el texto visible de cada página"
+      },
+      {
+        "letra": "C",
+        "texto": "Porque HTML incluye las anotaciones semánticas como etiquetas obligatorias del documento"
+      },
+      {
+        "letra": "D",
+        "texto": "Porque muchas páginas se generan desde información estructurada, como bases de datos o XML"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: generación de anotaciones. Muchas páginas HTML se generan automáticamente a partir de información estructurada (bases de datos, documentos XML), por lo que resulta bastante fácil generar también las anotaciones. Aproximadamente la mitad de los sitios web actuales están anotados. La opción D es correcta. La opción A atribuye la tarea al navegador. La opción B la atribuye al buscador. La opción C supone etiquetas obligatorias que no existen."
+  },
+  {
+    "id": 101,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S31",
+    "pregunta": "Con las tripletas dadas, ¿qué puede inferirse?",
+    "imagen": "",
+    "codigo": "ej:tieneAutor rdfs:domain ej:Libro.\nej:Libro rdfs:subClassOf ej:Obra.\nej:Quijote ej:tieneAutor ej:Cervantes.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Quijote es instancia de Libro y de Obra, pero nada sobre la clase de Cervantes"
+      },
+      {
+        "letra": "B",
+        "texto": "Cervantes es instancia de Libro, porque es el objeto de la propiedad tieneAutor"
+      },
+      {
+        "letra": "C",
+        "texto": "Quijote es instancia de Libro, pero no de Obra hasta que se declare explícitamente"
+      },
+      {
+        "letra": "D",
+        "texto": "Cervantes es instancia de Obra, por herencia desde la clase Libro"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Concepto evaluado: dominio y jerarquía de clases. rdfs:domain indica que los sujetos de tieneAutor son instancias de Libro, y subClassOf hace que toda instancia de Libro lo sea de Obra. Cervantes es el objeto, y no existe rdfs:range que diga nada sobre su clase. La opción A es correcta. La opción B confunde dominio y rango. La opción C ignora la inferencia por subclase. La opción D aplica la herencia al objeto."
+  },
+  {
+    "id": 102,
+    "tema": 5,
+    "tipo": "verdadero_falso",
+    "diapositiva": "T5-S22",
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre RDF Schema es correcta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Exige un documento separado, como XML Schema, para declarar los tipos de un grafo"
+      },
+      {
+        "letra": "B",
+        "texto": "Define los tipos de recursos y propiedades de un grafo RDF, sin documento aparte"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo permite herencia simple entre clases y no admite jerarquías de propiedades"
+      },
+      {
+        "letra": "D",
+        "texto": "Atribuye significado a los literales, pero no a los recursos ni a las propiedades"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Concepto evaluado: RDFS. De manera similar a XML Schema, permite definir los tipos de recursos y propiedades de un grafo RDF, pero no se requiere que se defina en un documento separado. Admite jerarquías de clases y de propiedades, herencia (incluida la múltiple), restricciones de rango y dominio y metadatos. La opción B es correcta. La opción A atribuye a RDFS una exigencia que no tiene. La opción C es falsa: admite herencia múltiple y jerarquías de propiedades. La opción D invierte lo que RDFS describe."
+  },
+  {
+    "id": 103,
+    "tema": 5,
+    "tipo": "concepto",
+    "diapositiva": "T5-S11",
+    "pregunta": "En la tripleta (ej:Piolin, ej:tieneColor, \"amarillo\"), ¿qué papel tiene «amarillo» en el grafo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Es la etiqueta del arco que une los dos nodos del grafo RDF"
+      },
+      {
+        "letra": "B",
+        "texto": "Es el sujeto, un recurso que tiene su propio URI en el grafo"
+      },
+      {
+        "letra": "C",
+        "texto": "Es el nodo destino del arco: el valor de la propiedad tieneColor"
+      },
+      {
+        "letra": "D",
+        "texto": "Es un nodo en blanco que agrupa varios valores de la propiedad"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Concepto evaluado: elementos del grafo RDF. Los recursos son nodos; las propiedades son etiquetas de los arcos; el nodo destino se denomina valor de la propiedad. «amarillo» es un literal en posición de objeto: nodo destino del arco etiquetado tieneColor. La opción C es correcta. La opción A confunde valor con propiedad. La opción B lo trata como sujeto con URI, pero un literal no puede ser sujeto ni tiene URI. La opción D lo confunde con un nodo en blanco, que carece de valor propio."
+  },
+  {
+    "id": 104,
+    "tema": 5,
+    "tipo": "razonamiento",
+    "diapositiva": "T5-S23",
+    "pregunta": "Con las tripletas dadas, ¿qué puede inferirse en RDFS?",
+    "imagen": "",
+    "codigo": "ej:tienePadre rdfs:subPropertyOf ej:tienePariente.\nej:Ana ej:tienePadre ej:Luis.",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ej:Luis ej:tienePariente ej:Ana"
+      },
+      {
+        "letra": "B",
+        "texto": "ej:Ana ej:tienePadre ej:tienePariente"
+      },
+      {
+        "letra": "C",
+        "texto": "ej:tienePariente rdfs:subPropertyOf ej:tienePadre"
+      },
+      {
+        "letra": "D",
+        "texto": "ej:Ana ej:tienePariente ej:Luis"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Concepto evaluado: jerarquías de propiedades. Si tienePadre es subpropiedad de tienePariente, toda afirmación con tienePadre implica la misma con tienePariente, con el mismo sujeto y objeto: Ana tienePariente Luis. La opción D es correcta. La opción A invierte sujeto y objeto, lo que supondría simetría. La opción B usa una propiedad como objeto. La opción C invierte la jerarquía."
+  }
+]
