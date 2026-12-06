@@ -3223,3 +3223,4 @@
     ],
     "explicacion": "Concepto evaluado: jerarquías de propiedades. Si tienePadre es subpropiedad de tienePariente, toda afirmación con tienePadre implica la misma con tienePariente, con el mismo sujeto y objeto: Ana tienePariente Luis. La opción D es correcta. La opción A invierte sujeto y objeto, lo que supondría simetría. La opción B usa una propiedad como objeto. La opción C invierte la jerarquía."
   }
+]
