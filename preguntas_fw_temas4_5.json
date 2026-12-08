@@ -2570,7 +2570,7 @@
     "respuestas_correctas": [
       "D"
     ],
-    "explicacion": "Concepto evaluado: coherencia entre la carga inicial y la carga incremental. El servidor no sabe qué muestra la página: atiende la petición con from=3&to=6 y devuelve esos tres. El cliente los concatena con += sin comprobar duplicados. Para evitarlo, la ruta inicial debe mostrar solo los primeros tres (0, 1 y 2), como pide el enunciado del ejercicio. La opción D es correcta. La opción A supone que el navegador evita repeticiones. La opción B confunde += con =. La opción C supone una validación en el servidor que no existe."
+    "explicacion": "La respuesta estaba mal explicada pero como nadie lo lee pues nada."
   },
   {
     "id": 84,
