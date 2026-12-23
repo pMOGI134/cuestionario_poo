@@ -1,0 +1,2717 @@
+[
+  {
+    "id": 1,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿En qué consiste la predicción estática de salto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En suponer, por configuración del software, que en todos los saltos condicionales se va a cumplir siempre o no se va cumplir nunca la condición"
+      },
+      {
+        "letra": "B",
+        "texto": "En predecir en tiempo real el resultado de la comparación de un salto condicional según lo ocurrido en los saltos anteriores"
+      },
+      {
+        "letra": "C",
+        "texto": "En esperar siempre a que se resuelva la decisión de un salto condicional antes de empezar la ejecución de otra instrucción"
+      },
+      {
+        "letra": "D",
+        "texto": "En suponer, por diseño del hardware, que en todos los saltos condicionales se va a cumplir siempre o no se va cumplir nunca la condición"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La predicción estática establece de antemano el comportamiento esperado de los saltos, sin utilizar información dinámica de ejecuciones anteriores.",
+    "importante": true
+  },
+  {
+    "id": 2,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿Cuál es el orden de magnitud del número de transistores del primer procesador de la historia, el Intel 4004 de 1971?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "10³"
+      },
+      {
+        "letra": "B",
+        "texto": "10²"
+      },
+      {
+        "letra": "C",
+        "texto": "10⁴"
+      },
+      {
+        "letra": "D",
+        "texto": "10⁵"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "El Intel 4004 tenía aproximadamente 2300 transistores, cuyo orden de magnitud es 10³.",
+    "importante": true
+  },
+  {
+    "id": 3,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "En la implementación segmentada de MIPS (la original no optimizada), ¿en qué etapas se realizan las siguientes operaciones de la instrucción beq?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "La resta de registros se produce en la etapa EX y la activación de la señal de salto, en la etapa MEM"
+      },
+      {
+        "letra": "B",
+        "texto": "Tanto la resta de registros como la activación de la señal de salto se producen en la etapa MEM"
+      },
+      {
+        "letra": "C",
+        "texto": "Tanto la resta de registros como la activación de la señal de salto se producen en la etapa EX"
+      },
+      {
+        "letra": "D",
+        "texto": "La resta de registros se produce en la etapa MEM y la activación de la señal de salto, en la etapa EX"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "En la implementación MIPS segmentada original considerada en el cuestionario, la comparación de los registros y la decisión del salto se realizan en EX.",
+    "importante": true
+  },
+  {
+    "id": 4,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿Cómo se llama el tipo de paralelismo en el que un único procesador puede ejecutar simultáneamente varias instrucciones del mismo programa?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Paralelismo a nivel de procesador"
+      },
+      {
+        "letra": "B",
+        "texto": "Paralelismo a nivel de datos"
+      },
+      {
+        "letra": "C",
+        "texto": "Paralelismo a nivel de instrucción"
+      },
+      {
+        "letra": "D",
+        "texto": "Paralelismo a nivel de hilo"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El paralelismo a nivel de instrucción (ILP) permite ejecutar varias instrucciones de un mismo programa simultáneamente.",
+    "importante": true
+  },
+  {
+    "id": 5,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿En qué etapa se ponen los resultados a disposición de las demás instrucciones a través del CDB en el algoritmo de Tomasulo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Emisión"
+      },
+      {
+        "letra": "B",
+        "texto": "WB"
+      },
+      {
+        "letra": "C",
+        "texto": "MEM"
+      },
+      {
+        "letra": "D",
+        "texto": "EX"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "En WB se publica el resultado en el Common Data Bus (CDB), permitiendo que otras instrucciones reciban el valor.",
+    "importante": true
+  },
+  {
+    "id": 6,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "De los 4 tipos de computadores de la taxonomía de Flynn, ¿cuál corresponde al modelo de von Neumann clásico?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SIMD"
+      },
+      {
+        "letra": "B",
+        "texto": "MIMD"
+      },
+      {
+        "letra": "C",
+        "texto": "MISD"
+      },
+      {
+        "letra": "D",
+        "texto": "SISD"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "SISD significa Single Instruction, Single Data: un flujo de instrucciones y un flujo de datos.",
+    "importante": true
+  },
+  {
+    "id": 7,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿Cómo se llama el tipo de paralelismo en el que varios núcleos de un procesador pueden ejecutar simultáneamente instrucciones de diferentes programas?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Paralelismo a nivel de procesador"
+      },
+      {
+        "letra": "B",
+        "texto": "Paralelismo a nivel de instrucción"
+      },
+      {
+        "letra": "C",
+        "texto": "Paralelismo a nivel de hilo"
+      },
+      {
+        "letra": "D",
+        "texto": "Paralelismo a nivel de datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El paralelismo a nivel de hilo permite ejecutar distintos hilos de ejecución en diferentes núcleos.",
+    "importante": true
+  },
+  {
+    "id": 8,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿Cuánto dura la etapa EX en un procesador segmentado multifuncional?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Depende de la operación, si es entera o de coma flotante"
+      },
+      {
+        "letra": "B",
+        "texto": "4 ciclos"
+      },
+      {
+        "letra": "C",
+        "texto": "2 ciclos"
+      },
+      {
+        "letra": "D",
+        "texto": "1 ciclo"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La duración de EX depende de la unidad funcional y de la operación que se esté ejecutando.",
+    "importante": true
+  },
+  {
+    "id": 9,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "¿Cuánto vale el CPI para la implementación uniciclo de MIPS?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Más que 1"
+      },
+      {
+        "letra": "B",
+        "texto": "Aproximadamente 1"
+      },
+      {
+        "letra": "C",
+        "texto": "Menos que 1"
+      },
+      {
+        "letra": "D",
+        "texto": "Exactamente 1"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "En una implementación uniciclo cada instrucción se ejecuta en exactamente un ciclo de reloj, por lo que CPI = 1.",
+    "importante": true
+  },
+  {
+    "id": 10,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Predicción de saltos y paralelismo",
+    "pregunta": "Dadas dos instrucciones de coma flotante, del mismo tipo y consecutivas en el programa, que se ejecutan en un procesador multifuncional con la etapa EX NO segmentada:",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "No puede pasar a la etapa de EX la segunda instrucción hasta que no haya quedado libre la ALU que usaba la primera"
+      },
+      {
+        "letra": "B",
+        "texto": "Se pueden solapar en su ejecución, siempre que cada una esté en una subetapa de segmentación diferente de la etapa EX"
+      },
+      {
+        "letra": "C",
+        "texto": "No puede pasar a la etapa de EX la segunda instrucción hasta que no haya quedado libre la estación de reserva que ocupaba la primera"
+      },
+      {
+        "letra": "D",
+        "texto": "No puede pasar a la etapa EX la segunda instrucción hasta que la primera no ha avanzado a la etapa WB"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Si EX no está segmentada, la unidad funcional debe quedar libre antes de que pueda comenzar a utilizarla la siguiente instrucción.",
+    "importante": true
+  },
+  {
+    "id": 11,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "multiple",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En PCIe, ¿qué señales se envían mediante los paquetes DLLP?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ACK"
+      },
+      {
+        "letra": "B",
+        "texto": "Request"
+      },
+      {
+        "letra": "C",
+        "texto": "NAK"
+      },
+      {
+        "letra": "D",
+        "texto": "DataRdy"
+      },
+      {
+        "letra": "E",
+        "texto": "Grant"
+      }
+    ],
+    "respuestas_correctas": [
+      "A",
+      "C"
+    ],
+    "explicacion": "Los DLLP transportan información de control del enlace, incluyendo ACK y NAK.",
+    "importante": true
+  },
+  {
+    "id": 12,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En la topología de PCIe, ¿cómo se llama el nodo intermedio que cuelga de otro y del que cuelgan otros?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Switch"
+      },
+      {
+        "letra": "B",
+        "texto": "Punto final"
+      },
+      {
+        "letra": "C",
+        "texto": "Complejo raíz"
+      },
+      {
+        "letra": "D",
+        "texto": "Puente"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Un switch PCIe es un nodo intermedio que permite conectar otros dispositivos o nodos.",
+    "importante": true
+  },
+  {
+    "id": 13,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "¿Cómo se llama el componente del computador que tiene acceso al bus?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Esclavo"
+      },
+      {
+        "letra": "B",
+        "texto": "Árbitro"
+      },
+      {
+        "letra": "C",
+        "texto": "Maestro"
+      },
+      {
+        "letra": "D",
+        "texto": "Procesador"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El maestro es el componente que obtiene el control del bus y puede iniciar una transferencia.",
+    "importante": true
+  },
+  {
+    "id": 14,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "¿Quién puede escribir en el bus de datos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Solo el procesador"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo la memoria principal"
+      },
+      {
+        "letra": "C",
+        "texto": "Todos los componentes del computador excepto el procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Tanto el procesador como el resto de componentes del computador"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Cualquier componente que tenga autorización para transmitir puede escribir en el bus de datos.",
+    "importante": true
+  },
+  {
+    "id": 15,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "¿Cuál de los siguientes símiles representa mejor al bus de un computador?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Canal por el que el agua solo puede fluir en un sentido"
+      },
+      {
+        "letra": "B",
+        "texto": "Cadena de montaje de una fábrica"
+      },
+      {
+        "letra": "C",
+        "texto": "Carretera con sus normas de tráfico"
+      },
+      {
+        "letra": "D",
+        "texto": "Autobús"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El bus es un medio compartido de comunicación que necesita reglas para organizar el tráfico de información.",
+    "importante": true
+  },
+  {
+    "id": 16,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En el esquema de arbitraje de bus por autoselección:",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Cada dispositivo compara lo que lee del bus con lo que acaba de escribir"
+      },
+      {
+        "letra": "B",
+        "texto": "Cada dispositivo envía su código de identificación al árbitro, el cual envía la señal de Grant al dispositivo al que se concede el acceso al bus"
+      },
+      {
+        "letra": "C",
+        "texto": "El dispositivo más cercano al árbitro se autoselecciona para tener acceso al bus"
+      },
+      {
+        "letra": "D",
+        "texto": "Cada dispositivo escribe un código de identificación y el resultado de la escritura múltiple es el código del dispositivo con acceso al bus"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "En la autoselección, los dispositivos escriben sus identificadores simultáneamente y el mecanismo determina cuál obtiene el bus.",
+    "importante": true
+  },
+  {
+    "id": 17,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En una transacción de salida, ¿desde dónde hasta dónde fluyen los datos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "De la memoria al periférico"
+      },
+      {
+        "letra": "B",
+        "texto": "Del banco de registros a la memoria"
+      },
+      {
+        "letra": "C",
+        "texto": "De un periférico a otro periférico"
+      },
+      {
+        "letra": "D",
+        "texto": "Del periférico a la memoria"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "En una operación de salida, los datos se transfieren desde el computador hacia el periférico.",
+    "importante": true
+  },
+  {
+    "id": 18,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "Cuando se dice que la máxima velocidad de transferencia del bus PCI era de 528 megabytes por segundo, ¿qué queremos decir?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "553 648 128 b/s"
+      },
+      {
+        "letra": "B",
+        "texto": "553 648 128 B/s"
+      },
+      {
+        "letra": "C",
+        "texto": "528 000 000 b/s"
+      },
+      {
+        "letra": "D",
+        "texto": "528 000 000 B/s"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "MB/s expresa megabytes por segundo. En este caso se interpreta como 528 millones de bytes por segundo.",
+    "importante": true
+  },
+  {
+    "id": 19,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En PCIe, ¿cómo se llaman los paquetes de datos que se envían desde una capa de enlace de datos a otra?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "PLP"
+      },
+      {
+        "letra": "B",
+        "texto": "DLLP"
+      },
+      {
+        "letra": "C",
+        "texto": "Datapack"
+      },
+      {
+        "letra": "D",
+        "texto": "TLP"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Los Data Link Layer Packets (DLLP) se intercambian entre las capas de enlace de datos de los extremos del enlace PCIe.",
+    "importante": true
+  },
+  {
+    "id": 20,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "PCIe y buses",
+    "pregunta": "En la topología de PCIe, ¿cómo se llama el nodo que permite conectar dispositivos PCI convencionales?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Punto final"
+      },
+      {
+        "letra": "B",
+        "texto": "Complejo raíz"
+      },
+      {
+        "letra": "C",
+        "texto": "Puente"
+      },
+      {
+        "letra": "D",
+        "texto": "Switch"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El puente permite conectar dispositivos del bus PCI convencional con la infraestructura PCI Express.",
+    "importante": true
+  },
+  {
+    "id": 21,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué es un bus en la arquitectura de un computador?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un canal de comunicación compartido que conecta distintos componentes"
+      },
+      {
+        "letra": "B",
+        "texto": "Una memoria exclusiva del procesador"
+      },
+      {
+        "letra": "C",
+        "texto": "Un conjunto de procesadores independientes"
+      },
+      {
+        "letra": "D",
+        "texto": "Un dispositivo de almacenamiento"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Un bus es un canal compartido formado por líneas que permiten comunicar componentes del computador.",
+    "importante": false
+  },
+  {
+    "id": 22,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cuál es una de las principales desventajas de utilizar un bus compartido?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Su elevado coste de fabricación"
+      },
+      {
+        "letra": "B",
+        "texto": "Que solo permite conectar dos componentes"
+      },
+      {
+        "letra": "C",
+        "texto": "Que provoca un cuello de botella en la comunicación"
+      },
+      {
+        "letra": "D",
+        "texto": "Que no puede transmitir direcciones"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Al compartir el mismo medio, las comunicaciones compiten por el ancho de banda disponible.",
+    "importante": false
+  },
+  {
+    "id": 23,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué información transportan principalmente las líneas de control de un bus?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Únicamente direcciones de memoria"
+      },
+      {
+        "letra": "B",
+        "texto": "Peticiones, reconocimientos y señales de control"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo datos numéricos"
+      },
+      {
+        "letra": "D",
+        "texto": "Únicamente instrucciones del procesador"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Las líneas de control señalizan peticiones, reconocimientos y el tipo de operación.",
+    "importante": false
+  },
+  {
+    "id": 24,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "En un bus con líneas de dirección independientes, ¿quién puede escribir en el bus de direcciones según el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Cualquier periférico"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo la memoria principal"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo el procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo el árbitro"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El procesador escribe las direcciones; la memoria y los periféricos las leen.",
+    "importante": false
+  },
+  {
+    "id": 25,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "Desde el punto de vista del procesador, ¿qué caracteriza a una transacción de entrada?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Los datos viajan de la memoria al periférico"
+      },
+      {
+        "letra": "B",
+        "texto": "Los datos viajan del dispositivo a la memoria"
+      },
+      {
+        "letra": "C",
+        "texto": "Los datos viajan entre dos procesadores"
+      },
+      {
+        "letra": "D",
+        "texto": "No se transfieren datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "En una operación de entrada, el dispositivo envía los datos hacia la memoria.",
+    "importante": false
+  },
+  {
+    "id": 26,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué caracteriza al bus procesador-memoria?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Suele ser largo, asíncrono y estandarizado"
+      },
+      {
+        "letra": "B",
+        "texto": "Es de poca longitud, alta velocidad y normalmente síncrono"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo conecta periféricos"
+      },
+      {
+        "letra": "D",
+        "texto": "No utiliza señales de reloj"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Está optimizado para comunicar rápidamente procesador y memoria, que suelen estar próximos.",
+    "importante": false
+  },
+  {
+    "id": 27,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cuál es una característica típica del bus backplane?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Conecta únicamente procesador y memoria"
+      },
+      {
+        "letra": "B",
+        "texto": "Permite coexistir en un mismo bus procesador, memoria y E/S"
+      },
+      {
+        "letra": "C",
+        "texto": "Es siempre una conexión inalámbrica"
+      },
+      {
+        "letra": "D",
+        "texto": "No admite dispositivos de E/S"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El backplane permite conectar procesador, memoria y dispositivos de entrada/salida en un bus común.",
+    "importante": false
+  },
+  {
+    "id": 28,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Para qué se utiliza un adaptador de bus en una arquitectura con buses de E/S separados?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Para aumentar el número de instrucciones del procesador"
+      },
+      {
+        "letra": "B",
+        "texto": "Para adaptar las velocidades y conectar los buses"
+      },
+      {
+        "letra": "C",
+        "texto": "Para sustituir la memoria principal"
+      },
+      {
+        "letra": "D",
+        "texto": "Para convertir un bus serie en memoria caché"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El adaptador conecta buses con características y velocidades diferentes.",
+    "importante": false
+  },
+  {
+    "id": 29,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cuál es la diferencia fundamental entre un bus paralelo y uno serie?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El paralelo transmite un bit cada vez y el serie todos a la vez"
+      },
+      {
+        "letra": "B",
+        "texto": "El paralelo transmite varios bits simultáneamente y el serie los transmite uno a uno"
+      },
+      {
+        "letra": "C",
+        "texto": "El serie necesita siempre más cables que el paralelo"
+      },
+      {
+        "letra": "D",
+        "texto": "No existe ninguna diferencia"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El bus paralelo usa varias líneas para transmitir varios bits en un ciclo; el serie transmite los bits secuencialmente.",
+    "importante": false
+  },
+  {
+    "id": 30,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué problema puede aparecer en un bus paralelo largo y de alta frecuencia?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Desbordamiento de la memoria caché"
+      },
+      {
+        "letra": "B",
+        "texto": "Sesgo del reloj (clock skew)"
+      },
+      {
+        "letra": "C",
+        "texto": "Pérdida de direcciones virtuales"
+      },
+      {
+        "letra": "D",
+        "texto": "Fragmentación de archivos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Las señales pueden llegar en momentos distintos a los dispositivos, dificultando la sincronización.",
+    "importante": false
+  },
+  {
+    "id": 31,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué mecanismo utiliza un bus asíncrono para coordinar emisor y receptor?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una señal de reloj común obligatoria"
+      },
+      {
+        "letra": "B",
+        "texto": "El protocolo de apretón de manos o handshaking"
+      },
+      {
+        "letra": "C",
+        "texto": "Una cola de instrucciones del procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "La predicción de saltos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El handshaking coordina los pasos mediante señales de petición, disponibilidad y reconocimiento.",
+    "importante": false
+  },
+  {
+    "id": 32,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "En el protocolo de handshaking descrito en el tema, ¿qué indica DataRdy?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Que el bus está ocupado permanentemente"
+      },
+      {
+        "letra": "B",
+        "texto": "Que la dirección es inválida"
+      },
+      {
+        "letra": "C",
+        "texto": "Que los datos ya están disponibles en las líneas de datos"
+      },
+      {
+        "letra": "D",
+        "texto": "Que el procesador ha terminado un programa"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "DataRdy se activa cuando la palabra solicitada está preparada en el bus.",
+    "importante": false
+  },
+  {
+    "id": 33,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué es un maestro del bus?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El componente que únicamente recibe datos"
+      },
+      {
+        "letra": "B",
+        "texto": "El dispositivo que toma el control e inicia o controla una transferencia"
+      },
+      {
+        "letra": "C",
+        "texto": "El componente que almacena todas las instrucciones"
+      },
+      {
+        "letra": "D",
+        "texto": "El dispositivo que nunca puede solicitar el bus"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El maestro obtiene el control del bus y dirige la transacción; el esclavo responde a la petición.",
+    "importante": false
+  },
+  {
+    "id": 34,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cuál es una característica del arbitraje en serie o daisy chain?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Todos los dispositivos tienen siempre la misma prioridad"
+      },
+      {
+        "letra": "B",
+        "texto": "La prioridad depende de la posición en la cadena; el más cercano al árbitro tiene mayor prioridad"
+      },
+      {
+        "letra": "C",
+        "texto": "No existe señal Grant"
+      },
+      {
+        "letra": "D",
+        "texto": "Cada dispositivo elige un árbitro central distinto"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La señal Grant pasa en cadena y el primer dispositivo solicitante que la recibe puede retenerla.",
+    "importante": false
+  },
+  {
+    "id": 35,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué ocurre en el arbitraje paralelo centralizado?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Cada dispositivo decide sin comunicarse con ningún árbitro"
+      },
+      {
+        "letra": "B",
+        "texto": "Un árbitro central recibe peticiones individuales y concede el bus a uno de los solicitantes"
+      },
+      {
+        "letra": "C",
+        "texto": "Los dispositivos transmiten sin comprobar si el bus está ocupado"
+      },
+      {
+        "letra": "D",
+        "texto": "La prioridad depende únicamente del tamaño de la memoria"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Cada dispositivo tiene señales Request y Grant y el árbitro central selecciona al ganador.",
+    "importante": false
+  },
+  {
+    "id": 36,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "En el arbitraje distribuido por autoselección, ¿cómo se determina el dispositivo ganador?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "El árbitro central envía un Grant individual"
+      },
+      {
+        "letra": "B",
+        "texto": "Gana siempre el dispositivo más cercano al procesador"
+      },
+      {
+        "letra": "C",
+        "texto": "Los dispositivos solicitantes escriben sus códigos y la escritura múltiple deja el código del solicitante más prioritario"
+      },
+      {
+        "letra": "D",
+        "texto": "Se elige al azar"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Cada solicitante coloca su identificador; el resultado corresponde al de mayor prioridad.",
+    "importante": false
+  },
+  {
+    "id": 37,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué sucede cuando se produce una colisión en el arbitraje distribuido por detección de colisión?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Todos los dispositivos continúan transmitiendo indefinidamente"
+      },
+      {
+        "letra": "B",
+        "texto": "El dispositivo detecta que lee algo distinto de lo que escribió, detiene la transmisión y espera un tiempo aleatorio"
+      },
+      {
+        "letra": "C",
+        "texto": "El procesador se apaga"
+      },
+      {
+        "letra": "D",
+        "texto": "La memoria borra todos sus datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La detección de colisión detiene la transmisión y aplica una espera aleatoria antes de reintentar.",
+    "importante": false
+  },
+  {
+    "id": 38,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cuál era el ancho de banda máximo indicado para PCI convencional de 64 bits a 66 MHz?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "66 MB/s"
+      },
+      {
+        "letra": "B",
+        "texto": "132 MB/s"
+      },
+      {
+        "letra": "C",
+        "texto": "528 MB/s"
+      },
+      {
+        "letra": "D",
+        "texto": "4,224 MB/s"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Se calcula como 8 bytes por ciclo × 66 millones de ciclos por segundo = 528 MB/s.",
+    "importante": false
+  },
+  {
+    "id": 39,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué cambio fundamental introduce PCI Express frente al bus PCI convencional?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Sustituye la comunicación serie por un bus paralelo compartido"
+      },
+      {
+        "letra": "B",
+        "texto": "Utiliza interconexiones serie punto a punto en lugar de un bus paralelo compartido"
+      },
+      {
+        "letra": "C",
+        "texto": "Elimina la comunicación con periféricos"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo funciona con procesadores Intel"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "PCIe abandona el bus paralelo compartido y utiliza enlaces serie punto a punto.",
+    "importante": false
+  },
+  {
+    "id": 40,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué significa que un enlace PCIe sea full dúplex?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Que transmite únicamente en una dirección"
+      },
+      {
+        "letra": "B",
+        "texto": "Que transmite y recibe simultáneamente"
+      },
+      {
+        "letra": "C",
+        "texto": "Que solo admite dos dispositivos en todo el computador"
+      },
+      {
+        "letra": "D",
+        "texto": "Que necesita dos procesadores"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Cada enlace permite comunicación bidireccional simultánea.",
+    "importante": false
+  },
+  {
+    "id": 41,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Cómo se representa un bit en la señalización diferencial de PCIe?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Mediante la diferencia de potencial entre D+ y D-"
+      },
+      {
+        "letra": "B",
+        "texto": "Mediante el número de dispositivos conectados"
+      },
+      {
+        "letra": "C",
+        "texto": "Mediante una señal de reloj por cada byte"
+      },
+      {
+        "letra": "D",
+        "texto": "Mediante la dirección IP del dispositivo"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La información se codifica según la diferencia de potencial entre las dos señales complementarias.",
+    "importante": false
+  },
+  {
+    "id": 42,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "En la topología PCIe, ¿qué función desempeña el complejo raíz (Root Complex)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Conectar exclusivamente dispositivos PCI heredados"
+      },
+      {
+        "letra": "B",
+        "texto": "Conectar el procesador y la memoria con los puertos y dispositivos PCIe"
+      },
+      {
+        "letra": "C",
+        "texto": "Actuar como una tarjeta gráfica"
+      },
+      {
+        "letra": "D",
+        "texto": "Sustituir todas las unidades funcionales"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El complejo raíz conecta el sistema principal con la jerarquía PCIe y adapta las transacciones.",
+    "importante": false
+  },
+  {
+    "id": 43,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué componente PCIe es un nodo intermedio del que pueden colgar otros nodos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Punto final"
+      },
+      {
+        "letra": "B",
+        "texto": "Switch"
+      },
+      {
+        "letra": "C",
+        "texto": "Procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Memoria RAM"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El switch gestiona múltiples flujos PCIe y conecta nodos hoja.",
+    "importante": false
+  },
+  {
+    "id": 44,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué componente permite conectar dispositivos PCI convencionales a una estructura PCIe?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Punto final"
+      },
+      {
+        "letra": "B",
+        "texto": "Complejo raíz"
+      },
+      {
+        "letra": "C",
+        "texto": "Puente PCIe/PCI"
+      },
+      {
+        "letra": "D",
+        "texto": "Carril"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El puente PCIe/PCI permite integrar dispositivos antiguos del bus PCI.",
+    "importante": false
+  },
+  {
+    "id": 45,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué tipo de información transportan principalmente los paquetes TLP de PCIe?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Confirmaciones ACK y NAK del enlace"
+      },
+      {
+        "letra": "B",
+        "texto": "Datos y operaciones de transacción, como lecturas y escrituras"
+      },
+      {
+        "letra": "C",
+        "texto": "Únicamente señales eléctricas"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo información de sincronización del reloj"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Los TLP pertenecen a la capa de transacción e incluyen datos, tipo de operación y enrutamiento.",
+    "importante": false
+  },
+  {
+    "id": 46,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué función cumplen los paquetes DLLP en PCIe?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Transportar las instrucciones del programa"
+      },
+      {
+        "letra": "B",
+        "texto": "Transportar información de control del enlace, como ACK y NAK"
+      },
+      {
+        "letra": "C",
+        "texto": "Sustituir los carriles físicos"
+      },
+      {
+        "letra": "D",
+        "texto": "Almacenar datos de forma permanente"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Los DLLP permiten a las capas de enlace intercambiar información de control y reconocimiento.",
+    "importante": false
+  },
+  {
+    "id": 47,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "¿Qué indica un paquete DLLP de tipo NAK?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Que la transmisión del TLP se ha recibido correctamente"
+      },
+      {
+        "letra": "B",
+        "texto": "Que el enlace ha aumentado su número de carriles"
+      },
+      {
+        "letra": "C",
+        "texto": "Que la transmisión ha sido errónea y debe reenviarse el paquete"
+      },
+      {
+        "letra": "D",
+        "texto": "Que el dispositivo se ha desconectado voluntariamente"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "NAK indica un error de recepción; el emisor puede retransmitir la copia temporal del TLP.",
+    "importante": false
+  },
+  {
+    "id": 48,
+    "asignatura": "AIC",
+    "tema": 6,
+    "tipo": "single",
+    "diapositiva": "Tema 6 - Buses",
+    "pregunta": "En PCIe 3.0, ¿qué proporción de bits útiles aporta la codificación 128b/130b?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "8 de cada 10 bits"
+      },
+      {
+        "letra": "B",
+        "texto": "128 de cada 130 bits"
+      },
+      {
+        "letra": "C",
+        "texto": "130 de cada 128 bits"
+      },
+      {
+        "letra": "D",
+        "texto": "64 de cada 128 bits"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La codificación transforma bloques de 128 bits de datos en palabras transmitidas de 130 bits.",
+    "importante": false
+  },
+  {
+    "id": 49,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué es el paralelismo a nivel de instrucción (ILP)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Varios computadores completos ejecutan programas distintos"
+      },
+      {
+        "letra": "B",
+        "texto": "Un único procesador ejecuta simultáneamente varias instrucciones de un mismo programa"
+      },
+      {
+        "letra": "C",
+        "texto": "Una instrucción procesa muchos datos con una única ALU"
+      },
+      {
+        "letra": "D",
+        "texto": "Un procesador alterna entre programas sin solapamiento"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "ILP explota la posibilidad de solapar o ejecutar varias instrucciones del mismo flujo de programa.",
+    "importante": false
+  },
+  {
+    "id": 50,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué representa SISD en la taxonomía de Flynn?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Múltiples instrucciones y múltiples datos"
+      },
+      {
+        "letra": "B",
+        "texto": "Una instrucción y múltiples datos"
+      },
+      {
+        "letra": "C",
+        "texto": "Una instrucción y un flujo de datos"
+      },
+      {
+        "letra": "D",
+        "texto": "Múltiples instrucciones y un único dato"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "SISD significa Single Instruction, Single Data y corresponde al modelo clásico de von Neumann.",
+    "importante": false
+  },
+  {
+    "id": 51,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué tipo de arquitectura de Flynn aplica una misma instrucción simultáneamente a varios datos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SISD"
+      },
+      {
+        "letra": "B",
+        "texto": "SIMD"
+      },
+      {
+        "letra": "C",
+        "texto": "MISD"
+      },
+      {
+        "letra": "D",
+        "texto": "MIMD"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "SIMD significa Single Instruction, Multiple Data.",
+    "importante": false
+  },
+  {
+    "id": 52,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a una arquitectura MIMD?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un único flujo de instrucciones opera sobre un único dato"
+      },
+      {
+        "letra": "B",
+        "texto": "Una misma instrucción se aplica a todos los datos"
+      },
+      {
+        "letra": "C",
+        "texto": "Varios flujos de instrucciones independientes trabajan sobre varios flujos de datos"
+      },
+      {
+        "letra": "D",
+        "texto": "No existe ejecución paralela"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "MIMD permite que distintos procesadores ejecuten instrucciones diferentes sobre sus propios datos.",
+    "importante": false
+  },
+  {
+    "id": 53,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Cuál es el objetivo principal de la segmentación de instrucciones?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Hacer que cada instrucción tarde siempre un único ciclo completo"
+      },
+      {
+        "letra": "B",
+        "texto": "Solapar etapas de distintas instrucciones para aumentar el rendimiento"
+      },
+      {
+        "letra": "C",
+        "texto": "Eliminar la memoria principal"
+      },
+      {
+        "letra": "D",
+        "texto": "Reducir el tamaño de los registros"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La segmentación permite que varias instrucciones estén simultáneamente en distintas etapas.",
+    "importante": false
+  },
+  {
+    "id": 54,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "En una segmentación MIPS clásica de cinco etapas, ¿cuál es el orden habitual?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "F, X, D, W, M"
+      },
+      {
+        "letra": "B",
+        "texto": "IF, ID, EX, MEM, WB"
+      },
+      {
+        "letra": "C",
+        "texto": "ID, IF, WB, EX, MEM"
+      },
+      {
+        "letra": "D",
+        "texto": "EX, MEM, IF, ID, WB"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Las etapas son búsqueda, decodificación, ejecución, acceso a memoria y escritura de resultados.",
+    "importante": false
+  },
+  {
+    "id": 55,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué significa un riesgo de datos RAW (Read After Write)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una instrucción intenta leer un dato antes de que una instrucción anterior haya escrito su resultado"
+      },
+      {
+        "letra": "B",
+        "texto": "Dos instrucciones escriben simultáneamente el mismo registro"
+      },
+      {
+        "letra": "C",
+        "texto": "Una instrucción cambia el orden del programa"
+      },
+      {
+        "letra": "D",
+        "texto": "Dos procesadores acceden a buses distintos"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "RAW es una dependencia verdadera: la instrucción consumidora necesita el resultado de la productora.",
+    "importante": false
+  },
+  {
+    "id": 56,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Para qué sirve la técnica de adelantamiento (forwarding)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Para enviar un resultado directamente a una etapa que lo necesita sin esperar a WB"
+      },
+      {
+        "letra": "B",
+        "texto": "Para duplicar la memoria principal"
+      },
+      {
+        "letra": "C",
+        "texto": "Para cambiar el conjunto de instrucciones"
+      },
+      {
+        "letra": "D",
+        "texto": "Para eliminar todas las instrucciones de salto"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "El adelantamiento evita esperar a que el resultado se escriba y vuelva a leerse del banco de registros.",
+    "importante": false
+  },
+  {
+    "id": 57,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a un procesador multifuncional?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Tiene varias unidades funcionales capaces de ejecutar operaciones en paralelo"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo puede ejecutar instrucciones de memoria"
+      },
+      {
+        "letra": "C",
+        "texto": "No tiene unidad de control"
+      },
+      {
+        "letra": "D",
+        "texto": "Ejecuta necesariamente un único programa por ciclo"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Dispone de varias unidades funcionales, por ejemplo ALUs enteras y de coma flotante.",
+    "importante": false
+  },
+  {
+    "id": 58,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "Si la etapa EX de una unidad funcional de coma flotante no está segmentada, ¿cuándo puede comenzar otra operación en esa misma unidad?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En cuanto la primera instrucción se emite"
+      },
+      {
+        "letra": "B",
+        "texto": "Cuando la unidad funcional queda libre"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo cuando el programa termina"
+      },
+      {
+        "letra": "D",
+        "texto": "Antes de que la primera operación empiece"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Una unidad funcional no segmentada no puede aceptar otra operación mientras está ocupada.",
+    "importante": false
+  },
+  {
+    "id": 59,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué describe un riesgo WAW (Write After Write)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una lectura se produce antes de una escritura"
+      },
+      {
+        "letra": "B",
+        "texto": "Dos instrucciones escriben el mismo destino y la escritura posterior del programa debe prevalecer"
+      },
+      {
+        "letra": "C",
+        "texto": "Una instrucción depende de una dirección de memoria"
+      },
+      {
+        "letra": "D",
+        "texto": "Un salto se predice incorrectamente"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "WAW aparece cuando las escrituras pueden completarse en un orden distinto al del programa.",
+    "importante": false
+  },
+  {
+    "id": 60,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué permite el algoritmo de Tomasulo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Planificación dinámica de instrucciones y ejecución fuera de orden cuando hay operandos disponibles"
+      },
+      {
+        "letra": "B",
+        "texto": "Eliminar todas las unidades funcionales"
+      },
+      {
+        "letra": "C",
+        "texto": "Ejecutar únicamente instrucciones en orden estricto"
+      },
+      {
+        "letra": "D",
+        "texto": "Convertir instrucciones SIMD en SISD"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Tomasulo permite que instrucciones posteriores avancen si tienen operandos disponibles, aunque otras estén esperando.",
+    "importante": false
+  },
+  {
+    "id": 61,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Para qué sirven las estaciones de reserva en el algoritmo de Tomasulo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Almacenar permanentemente el programa"
+      },
+      {
+        "letra": "B",
+        "texto": "Mantener instrucciones pendientes hasta que estén disponibles sus operandos y la unidad funcional"
+      },
+      {
+        "letra": "C",
+        "texto": "Guardar las direcciones de todos los periféricos"
+      },
+      {
+        "letra": "D",
+        "texto": "Sustituir el contador de programa"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Cada estación puede alojar una instrucción que espera a disponer de los operandos necesarios.",
+    "importante": false
+  },
+  {
+    "id": 62,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué función tiene el CDB (Common Data Bus) en Tomasulo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Transportar resultados para que las estaciones de reserva que los esperan puedan recibirlos"
+      },
+      {
+        "letra": "B",
+        "texto": "Conectar la CPU con el monitor"
+      },
+      {
+        "letra": "C",
+        "texto": "Enviar señales de reloj a la memoria"
+      },
+      {
+        "letra": "D",
+        "texto": "Realizar la predicción de saltos"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Los resultados se difunden por el CDB para que las instrucciones dependientes puedan continuar.",
+    "importante": false
+  },
+  {
+    "id": 63,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "En el algoritmo de Tomasulo, ¿cuándo puede emitirse una instrucción?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Siempre, aunque no haya espacio"
+      },
+      {
+        "letra": "B",
+        "texto": "Cuando hay una estación de reserva disponible para su operación"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo después de que todas las instrucciones anteriores lleguen a WB"
+      },
+      {
+        "letra": "D",
+        "texto": "Cuando se vacía la memoria caché"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La emisión se realiza en orden y requiere una estación de reserva libre.",
+    "importante": false
+  },
+  {
+    "id": 64,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "En la implementación segmentada MIPS original descrita en el tema, ¿en qué etapa se toma la decisión de un salto condicional?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "IF"
+      },
+      {
+        "letra": "B",
+        "texto": "ID"
+      },
+      {
+        "letra": "C",
+        "texto": "EX"
+      },
+      {
+        "letra": "D",
+        "texto": "MEM"
+      },
+      {
+        "letra": "E",
+        "texto": "WB"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "En la versión original descrita, la decisión se toma en MEM, lo que puede provocar tres ciclos de parada.",
+    "importante": false
+  },
+  {
+    "id": 65,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué efecto tiene adelantar la decisión del salto condicional desde MEM hasta ID?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Aumenta las paradas a cinco ciclos"
+      },
+      {
+        "letra": "B",
+        "texto": "Reduce las paradas de tres ciclos a uno"
+      },
+      {
+        "letra": "C",
+        "texto": "Elimina la etapa IF"
+      },
+      {
+        "letra": "D",
+        "texto": "Convierte el salto en una operación de memoria"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La comparación y el cálculo del destino se realizan antes, reduciendo la penalización a un ciclo.",
+    "importante": false
+  },
+  {
+    "id": 66,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿En qué consiste la técnica de ranura de retardo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Eliminar la instrucción que sigue al salto"
+      },
+      {
+        "letra": "B",
+        "texto": "Reordenar el código para ejecutar una instrucción independiente durante el ciclo de espera del salto"
+      },
+      {
+        "letra": "C",
+        "texto": "Esperar siempre hasta WB para buscar la siguiente instrucción"
+      },
+      {
+        "letra": "D",
+        "texto": "Duplicar el contador de programa"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El compilador intenta colocar una instrucción útil e independiente en el hueco del salto.",
+    "importante": false
+  },
+  {
+    "id": 67,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué es la predicción estática de salto descrita para MIPS en el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Predecir dinámicamente usando el historial de saltos"
+      },
+      {
+        "letra": "B",
+        "texto": "Predecir siempre que el salto condicional no se tomará"
+      },
+      {
+        "letra": "C",
+        "texto": "Esperar a que termine todo el programa"
+      },
+      {
+        "letra": "D",
+        "texto": "Predecir al azar"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La predicción estática fija de MIPS supone que no se tomará el salto.",
+    "importante": false
+  },
+  {
+    "id": 68,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué ocurre si falla una predicción estática de salto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se mantiene la instrucción incorrecta"
+      },
+      {
+        "letra": "B",
+        "texto": "Se aborta la instrucción obtenida por la predicción y se busca la instrucción del destino"
+      },
+      {
+        "letra": "C",
+        "texto": "Se detiene permanentemente el procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Se borra el banco de registros"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Si el salto sí debía tomarse, la instrucción secuencial obtenida especulativamente se descarta.",
+    "importante": false
+  },
+  {
+    "id": 69,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a un procesador superescalar?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Puede emitir o ejecutar varias instrucciones por ciclo mediante múltiples unidades funcionales"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo tiene una unidad funcional y una etapa"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo ejecuta instrucciones vectoriales"
+      },
+      {
+        "letra": "D",
+        "texto": "No puede solapar instrucciones"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Un procesador superescalar explota ILP emitiendo varias instrucciones en un mismo ciclo.",
+    "importante": false
+  },
+  {
+    "id": 70,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué es un hilo (thread) en el contexto del paralelismo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una secuencia de instrucciones que puede planificarse y ejecutarse de forma independiente"
+      },
+      {
+        "letra": "B",
+        "texto": "Una línea física del bus"
+      },
+      {
+        "letra": "C",
+        "texto": "Una unidad de memoria secundaria"
+      },
+      {
+        "letra": "D",
+        "texto": "Un tipo de paquete PCIe"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Un hilo es una secuencia de instrucciones manejada por el planificador.",
+    "importante": false
+  },
+  {
+    "id": 71,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza al multihilo simultáneo (SMT)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se emiten instrucciones de varios hilos diferentes en un mismo ciclo"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo se ejecuta un hilo durante toda la vida del procesador"
+      },
+      {
+        "letra": "C",
+        "texto": "Cada hilo necesita un procesador físico independiente"
+      },
+      {
+        "letra": "D",
+        "texto": "Se ejecuta una única instrucción vectorial"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "SMT permite aprovechar recursos del procesador emitiendo instrucciones de distintos hilos simultáneamente.",
+    "importante": false
+  },
+  {
+    "id": 72,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "En el multihilo de grano grueso (CMT) descrito en el tema, ¿cómo se alterna la ejecución?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se emiten siempre instrucciones de todos los hilos a la vez"
+      },
+      {
+        "letra": "B",
+        "texto": "Se cambia de hilo entre ciclos según los recursos y las necesidades"
+      },
+      {
+        "letra": "C",
+        "texto": "Se ejecuta cada hilo en una máquina distinta"
+      },
+      {
+        "letra": "D",
+        "texto": "Se desactiva la planificación"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El multihilo de grano grueso alterna los hilos y cambia de uno a otro al comienzo de determinados ciclos.",
+    "importante": false
+  },
+  {
+    "id": 73,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué diferencia hay entre multiprogramación y multiprocesamiento?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Son exactamente lo mismo"
+      },
+      {
+        "letra": "B",
+        "texto": "La multiprogramación reparte el tiempo de un procesador entre programas; el multiprocesamiento dispone de varios procesadores ejecutando en paralelo"
+      },
+      {
+        "letra": "C",
+        "texto": "La multiprogramación exige una GPU"
+      },
+      {
+        "letra": "D",
+        "texto": "El multiprocesamiento solo permite un programa"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "En multiprogramación un procesador alterna entre programas; en multiprocesamiento varios procesadores pueden ejecutar programas simultáneamente.",
+    "importante": false
+  },
+  {
+    "id": 74,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a un multiprocesador simétrico (SMP)?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Procesadores similares comparten memoria principal y E/S con tiempos de acceso aproximadamente iguales"
+      },
+      {
+        "letra": "B",
+        "texto": "Cada procesador tiene una memoria totalmente inaccesible para los demás"
+      },
+      {
+        "letra": "C",
+        "texto": "Solo existe un procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Los procesadores no pueden ejecutar las mismas funciones"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "En un SMP los procesadores son comparables, comparten memoria y E/S y tienen acceso aproximadamente uniforme.",
+    "importante": false
+  },
+  {
+    "id": 75,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué significa NUMA?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Acceso uniforme a memoria"
+      },
+      {
+        "letra": "B",
+        "texto": "Acceso no uniforme a memoria"
+      },
+      {
+        "letra": "C",
+        "texto": "Memoria sin direcciones"
+      },
+      {
+        "letra": "D",
+        "texto": "Una arquitectura de una sola instrucción"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "NUMA significa Non-Uniform Memory Access: el tiempo de acceso depende de la ubicación de la memoria respecto al procesador.",
+    "importante": false
+  },
+  {
+    "id": 76,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "En una arquitectura NUMA, ¿qué suele ocurrir al acceder a memoria local frente a memoria remota?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "La memoria remota siempre es más rápida"
+      },
+      {
+        "letra": "B",
+        "texto": "La memoria local suele tener menor latencia que la memoria remota"
+      },
+      {
+        "letra": "C",
+        "texto": "Ambas tienen necesariamente el mismo tiempo de acceso"
+      },
+      {
+        "letra": "D",
+        "texto": "No se puede acceder a memoria remota"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La distancia o el nodo al que pertenece la memoria puede hacer que el acceso remoto sea más lento.",
+    "importante": false
+  },
+  {
+    "id": 77,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué es un cluster?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un único procesador con muchas ALUs"
+      },
+      {
+        "letra": "B",
+        "texto": "Un grupo de ordenadores completos e independientes conectados para trabajar como un recurso de cómputo conjunto"
+      },
+      {
+        "letra": "C",
+        "texto": "Un tipo de bus paralelo"
+      },
+      {
+        "letra": "D",
+        "texto": "Una memoria caché compartida"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Cada nodo del cluster puede funcionar por sí solo, pero coopera con los demás.",
+    "importante": false
+  },
+  {
+    "id": 78,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Cuál es una ventaja habitual de los clusters?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "No necesitan comunicación entre nodos"
+      },
+      {
+        "letra": "B",
+        "texto": "Escalabilidad incremental y alta disponibilidad"
+      },
+      {
+        "letra": "C",
+        "texto": "No pueden ampliarse"
+      },
+      {
+        "letra": "D",
+        "texto": "Todos los nodos dependen de un único disco local"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Se pueden añadir nodos y el fallo de uno no implica necesariamente la pérdida completa del servicio.",
+    "importante": false
+  },
+  {
+    "id": 79,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a un procesador vectorial?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Una instrucción puede operar sobre múltiples componentes de un vector"
+      },
+      {
+        "letra": "B",
+        "texto": "Solo puede operar con un dato escalar"
+      },
+      {
+        "letra": "C",
+        "texto": "No dispone de registros"
+      },
+      {
+        "letra": "D",
+        "texto": "Ejecuta varios programas independientes sin compartir datos"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Los procesadores vectoriales explotan SIMD y permiten aplicar una operación a muchas componentes.",
+    "importante": false
+  },
+  {
+    "id": 80,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué tipo de paralelismo explotan principalmente los procesadores vectoriales?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Paralelismo a nivel de hilo"
+      },
+      {
+        "letra": "B",
+        "texto": "Paralelismo de datos"
+      },
+      {
+        "letra": "C",
+        "texto": "Paralelismo a nivel de procesador"
+      },
+      {
+        "letra": "D",
+        "texto": "Ningún tipo de paralelismo"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Aplican una misma operación a múltiples elementos de datos.",
+    "importante": false
+  },
+  {
+    "id": 81,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué caracteriza a una GPU según el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Un coprocesador especializado con muchas unidades funcionales y numerosos núcleos sencillos"
+      },
+      {
+        "letra": "B",
+        "texto": "Un dispositivo dedicado exclusivamente a almacenar archivos"
+      },
+      {
+        "letra": "C",
+        "texto": "Un procesador sin memoria"
+      },
+      {
+        "letra": "D",
+        "texto": "Un árbitro central de bus"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Las GPU están orientadas al procesamiento gráfico y operaciones paralelas, con muchos núcleos sencillos.",
+    "importante": false
+  },
+  {
+    "id": 82,
+    "asignatura": "AIC",
+    "tema": 7,
+    "tipo": "single",
+    "diapositiva": "Tema 7 - Introducción a las arquitecturas avanzadas de computadores",
+    "pregunta": "¿Qué significa GPGPU?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Gestión general de periféricos"
+      },
+      {
+        "letra": "B",
+        "texto": "Programación de propósito general utilizando GPU"
+      },
+      {
+        "letra": "C",
+        "texto": "Protocolo gráfico de memoria unificada"
+      },
+      {
+        "letra": "D",
+        "texto": "Procesamiento secuencial de instrucciones"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "GPGPU consiste en aprovechar las GPU para cálculos de propósito general, no solo gráficos.",
+    "importante": false
+  }
+]

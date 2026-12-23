@@ -43,6 +43,7 @@ Cada asignatura tiene su propio archivo JSON, con el mismo formato
 | FW · Bases de datos y MongoDB (Temas 6–7) | `preguntas_fw_bd_mongodb.json` | 62 |
 | Bases de datos relacionales (Temas 6–7) | `preguntas_bd_relacional.json` | 325 |
 | AIC · Arquitectura e Ingeniería de Computadores (Tema 1) | `preguntas_aic_tema1.json` | 50 |
+| AIC · Temas 6–7 · Trakata Asalto al Boyberry | `preguntas_aic_temas6_7.json` | 82 |
 
 ---
 

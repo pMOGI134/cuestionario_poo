@@ -33,6 +33,12 @@ const ASIGNATURAS = [
         descripcion: 'Cuestionario de AIC - Tema 1',
         archivo: 'preguntas_aic_tema1.json',
       },
+      {
+        id: 'temas-6-7',
+        nombre: 'Temas 6-7 (Trakata Asalto al Boyberry)',
+        descripcion: 'Cuestionario de AIC - Temas 6 y 7',
+        archivo: 'preguntas_aic_temas6_7.json',
+      },
     ],
   },
   {
@@ -76,6 +82,7 @@ const ASIGNATURAS = [
 ];
 const TIPOS = {
   test: "Concepto",
+  multiple: "Respuesta múltiple",
   caso_practico: "Caso práctico",
   comparacion: "Comparación",
   concepto: "Concepto",
