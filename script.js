@@ -52,6 +52,12 @@ const ASIGNATURAS = [
         descripcion: 'Cuestionario de bases de datos relacionales',
         archivo: 'preguntas_bd_relacional.json',
       },
+      {
+        id: 'sql-en-vivo',
+        nombre: 'SQL en vivo',
+        descripcion: 'Practica SQL con una base de datos interactiva',
+        url: 'sql-en-vivo.html',
+      },
     ],
   },
   {
@@ -151,6 +157,7 @@ function mostrar(id) {
   ["pantalla-login", "pantalla-asignaturas", "pantalla-tests", "pantalla-perfil", "pantalla-test", "pantalla-revision-examen", "pantalla-autoevaluacion-examen", "pantalla-resultados"].forEach((p) => {
     $(p).hidden = p !== id;
   });
+  $("novedades").hidden = !["pantalla-asignaturas", "pantalla-tests"].includes(id);
   $("btn-menu").hidden = id === "pantalla-login";
   actualizarBotonModo();
   window.scrollTo({ top: 0 });
@@ -281,7 +288,7 @@ function pintarTests() {
     boton.className = "tarjeta-seleccion tema-disponible";
     const estado = document.createElement("span");
     estado.className = "tema-estado";
-    estado.textContent = "Elegir test";
+    estado.textContent = test.url ? "Abrir aplicación" : "Elegir test";
     const nombre = document.createElement("strong");
     nombre.textContent = test.nombre;
     const descripcion = document.createElement("span");
@@ -293,6 +300,11 @@ function pintarTests() {
 }
 
 async function abrirTest(test) {
+  if (test.url) {
+    window.location.assign(test.url);
+    return;
+  }
+
   testActual = test;
   $("modos-dificultad").hidden = false;
   $("estado-banco").hidden = false;
@@ -955,6 +967,16 @@ $("btn-invitado").addEventListener("click", () => {
   modoInvitado = true;
   pintarNombrePerfil();
   mostrar("pantalla-asignaturas");
+});
+$("btn-invitado-bases-datos").addEventListener("click", () => {
+  const asignatura = ASIGNATURAS.find((item) => item.id === "bases-datos");
+  if (!asignatura) throw new Error("No se encontró la asignatura Bases de datos.");
+  modoInvitado = true;
+  pintarNombrePerfil();
+  abrirAsignatura(asignatura);
+});
+$("btn-abrir-sql-novedades").addEventListener("click", () => {
+  window.location.assign("sql-en-vivo.html");
 });
 $("btn-volver-asignaturas").addEventListener("click", () => mostrar("pantalla-asignaturas"));
 $("btn-volver-lista-tests").addEventListener("click", () => pintarTests());

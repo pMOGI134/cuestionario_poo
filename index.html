@@ -39,6 +39,21 @@
   </header>
 
   <main>
+    <section id="novedades" class="tarjeta" aria-labelledby="titulo-novedades" hidden>
+      <h2 id="titulo-novedades">Novedades</h2>
+      <article>
+        <h3>Nuevo: SQL en vivo</h3>
+        <p>Practica consultas SQL con teoría, retos interactivos y bases de datos de ejemplo.</p>
+        <div class="acciones">
+          <button id="btn-abrir-sql-novedades" class="btn btn-principal" type="button">Abrir SQL en vivo</button>
+        </div>
+      </article>
+      <article>
+        <h3>Acceso invitado a Bases de datos</h3>
+        <p>Ya puedes entrar a sus tests sin iniciar sesión. Tus resultados no se guardarán en una cuenta.</p>
+      </article>
+    </section>
+
     <!-- Inicio de sesión -->
     <section id="pantalla-login" class="tarjeta">
       <h2>Inicia sesión</h2>
@@ -68,6 +83,8 @@
           </p>
         </div>
       </div>
+      <p class="nota-pequena">También puedes practicar Bases de datos sin iniciar sesión; el resultado no se guardará en una cuenta.</p>
+      <button id="btn-invitado-bases-datos" class="btn btn-secundario" type="button">Entrar en Bases de datos como invitado</button>
       <p id="login-error" class="error" hidden></p>
     </section>
 
