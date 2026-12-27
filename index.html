@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cuestionarios</title>
-  <link rel="stylesheet" href="estilos.css?v=20261120-logout-confirm">
-  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="estilos.css?v=20261227-local-history">
 </head>
 <body>
   <button id="btn-menu" class="btn btn-secundario boton-menu" type="button" aria-controls="menu-navegacion" aria-expanded="false" aria-label="Abrir menú de navegación">
@@ -19,14 +18,10 @@
         <h2>Navegación</h2>
         <button id="btn-cerrar-menu" class="btn btn-texto" type="button" aria-label="Cerrar menú">✕</button>
       </div>
-      <button id="btn-menu-perfil" class="enlace-menu" type="button">Mi perfil · nombre de usuario</button>
+      <button id="btn-menu-perfil" class="enlace-menu" type="button">Mi progreso</button>
       <h3>Asignaturas</h3>
       <button id="btn-menu-asignaturas" class="enlace-menu" type="button">Ver todas las asignaturas</button>
       <div id="menu-asignaturas" class="menu-asignaturas"></div>
-      <div class="menu-cuenta">
-        <h3>Cuenta</h3>
-        <button id="btn-cerrar-sesion-menu" class="enlace-menu enlace-cerrar-sesion" type="button">Cerrar sesión</button>
-      </div>
     </nav>
   </div>
   <button id="btn-modo-test" class="btn btn-secundario boton-modo-test" type="button">
@@ -49,47 +44,13 @@
         </div>
       </article>
       <article>
-        <h3>Acceso invitado a Bases de datos</h3>
-        <p>Ya puedes entrar a sus tests sin iniciar sesión. Tus resultados no se guardarán en una cuenta.</p>
+        <h3>Notas guardadas en este navegador</h3>
+        <p>Las puntuaciones y el historial de tests se guardan localmente y no se envían a ningún servidor.</p>
       </article>
     </section>
 
-    <!-- Inicio de sesión -->
-    <section id="pantalla-login" class="tarjeta">
-      <h2>Inicia sesión</h2>
-      <p class="nota-pequena">Entra en tu cuenta para ver las asignaturas y guardar tu progreso.</p>
-      <div id="auth">
-        <p id="auth-aviso" class="nota-pequena" hidden></p>
-        <form id="auth-formulario" onsubmit="return false" hidden>
-          <label>Usuario (solo al registrarte)
-            <input id="auth-usuario" type="text" autocomplete="nickname">
-          </label>
-          <p class="nota-pequena aviso-seguridad">No pongas la contraseña real de tu correo. Inventa una fácil de recordar, como "12345678".</p>
-          <label>Email
-            <input id="auth-email" type="email" autocomplete="email">
-          </label>
-          <label>Contraseña (mínimo 8 caracteres)
-            <input id="auth-password" type="password" autocomplete="current-password">
-          </label>
-          <div class="acciones">
-            <button id="btn-entrar" class="btn btn-principal" type="button">Entrar</button>
-            <button id="btn-registrar" class="btn btn-secundario" type="button">Crear cuenta</button>
-          </div>
-          <p id="auth-mensaje" class="nota-pequena" role="status"></p>
-        </form>
-        <button id="btn-invitado" class="btn btn-secundario" type="button" hidden>Entrar como invitado</button>
-        <div id="auth-sesion" hidden>
-          <p>Sesión iniciada: <strong id="auth-nombre"></strong>
-          </p>
-        </div>
-      </div>
-      <p class="nota-pequena">También puedes practicar Bases de datos sin iniciar sesión; el resultado no se guardará en una cuenta.</p>
-      <button id="btn-invitado-bases-datos" class="btn btn-secundario" type="button">Entrar en Bases de datos como invitado</button>
-      <p id="login-error" class="error" hidden></p>
-    </section>
-
     <!-- Selección de asignatura -->
-    <section id="pantalla-asignaturas" class="tarjeta" hidden>
+    <section id="pantalla-asignaturas" class="tarjeta">
       <div class="barra-superior barra-seccion">
         <div><h2>Asignaturas</h2><p class="nota-pequena">Elige una asignatura para ver sus cuestionarios.</p></div>
       </div>
@@ -128,20 +89,19 @@
       </div>
     </section>
 
-    <!-- Perfil -->
+    <!-- Progreso local -->
     <section id="pantalla-perfil" class="tarjeta" hidden>
       <div class="barra-superior barra-seccion">
         <div>
-          <h2>Mi perfil</h2>
-          <p class="nota-pequena">Nombre de usuario: <strong id="nombre-perfil">Invitado</strong></p>
+          <h2>Mi progreso</h2>
+          <p class="nota-pequena">Tus notas se guardan en este navegador.</p>
         </div>
         <button id="btn-perfil-asignaturas" class="btn btn-secundario" type="button">Volver a asignaturas</button>
       </div>
-      <p id="email-perfil" class="nota-pequena" hidden></p>
-      <p id="estado-perfil-cuenta" class="nota-pequena" role="status">Inicia sesión para consultar tus datos guardados.</p>
-      <div id="resumen-perfil" class="historial" hidden></div>
-      <h3 id="titulo-tests-recientes" hidden>Historial completo de tests</h3>
-      <div id="tests-recientes" class="tests-recientes"></div>
+      <p id="estado-historial" class="nota-pequena" role="status"></p>
+      <div id="resumen-progreso" class="historial" hidden></div>
+      <h3 id="titulo-historial" hidden>Historial completo de tests</h3>
+      <div id="historial-tests" class="tests-recientes"></div>
     </section>
 
     <!-- Preguntas -->
@@ -243,9 +203,6 @@
     </p>
   </footer>
 
-  <!-- Orden importante: librería de Supabase, luego supabase.js, luego script.js -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="supabase.js?v=20261120-logout-confirm"></script>
-  <script src="script.js?v=20261120-logout-confirm"></script>
+  <script src="script.js?v=20261227-local-history"></script>
 </body>
 </html>

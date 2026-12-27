@@ -19,7 +19,7 @@ Aplicación web para practicar con **tests tipo examen**, organizada por asignat
 - Cada test tiene su propio banco de preguntas en un archivo `.json`.
 - En cada intento puedes elegir **10 preguntas (fácil), 20 (medio) o 30 (completo)**; las preguntas se seleccionan al azar del banco.
 - Selector de modo disponible para todos los tests: **Estudio**, con corrección inmediata y sin penalización, o **Examen**, con un tercio del valor de cada respuesta incorrecta descontado y las soluciones ocultas hasta el final. Las preguntas en blanco no penalizan y la nota mínima es 0.
-- Menú lateral con acceso al perfil, que muestra el nombre, el email, la nota media, la mejor nota y el historial completo de tests de la cuenta. Estos datos se consultan desde la base de datos. El cierre de sesión está al final del menú y pide confirmación.
+- Menú lateral con acceso a **Mi progreso**, que muestra el número de tests completados, la nota media, la mejor nota y el historial de intentos. Las notas se guardan en el almacenamiento local del navegador y no se sincronizan entre dispositivos.
 - El test de Bases de datos incluye ejercicios abiertos de álgebra relacional: escribe tu expresión y compárala con una solución modelo. En modo Estudio te autoevalúas al responder; en modo Examen, al terminar y antes de calcular la nota.
 - En Bases de datos también puedes abrir **SQL en vivo**, una aplicación interactiva para practicar consultas SQL.
 - Puedes saltar preguntas y volver a ellas antes de terminar. En modo Examen hay una revisión previa a la entrega; las preguntas en blanco no suman ni restan. Los ejercicios abiertos incluyen botones para insertar símbolos de álgebra relacional en el cursor.
@@ -30,6 +30,8 @@ Aplicación web para practicar con **tests tipo examen**, organizada por asignat
 - **Nota final sobre 10** y número de aciertos al terminar.
 - Botón para **repetir el test** con una nueva selección de preguntas.
 - Diseño adaptable a móvil.
+
+El historial permanece en el navegador donde se completan los tests. Si se borran los datos del sitio o se cambia de navegador/dispositivo, el historial no estará disponible.
 
 # Bancos de preguntas disponibles
 

@@ -112,7 +112,7 @@ const TEMAS = {
   6: "Tema 6 · Colecciones y genéricos",
 };
 
-let modoInvitado = false;
+const CLAVE_HISTORIAL_LOCAL = "cuestionario_historial_intentos_v1";
 let banco = [];
 let preguntas = [];
 let asignaturaActual = null;
@@ -154,11 +154,10 @@ function prepararPregunta(q) {
 }
 
 function mostrar(id) {
-  ["pantalla-login", "pantalla-asignaturas", "pantalla-tests", "pantalla-perfil", "pantalla-test", "pantalla-revision-examen", "pantalla-autoevaluacion-examen", "pantalla-resultados"].forEach((p) => {
+  ["pantalla-asignaturas", "pantalla-tests", "pantalla-perfil", "pantalla-test", "pantalla-revision-examen", "pantalla-autoevaluacion-examen", "pantalla-resultados"].forEach((p) => {
     $(p).hidden = p !== id;
   });
-  $("novedades").hidden = !["pantalla-asignaturas", "pantalla-tests"].includes(id);
-  $("btn-menu").hidden = id === "pantalla-login";
+  $("novedades").hidden = id !== "pantalla-asignaturas";
   actualizarBotonModo();
   window.scrollTo({ top: 0 });
 }
@@ -189,38 +188,102 @@ function formatoNota(n) {
   return n.toLocaleString("es-ES", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
-/* ---------- perfil ---------- */
+/* ---------- historial local ---------- */
 
-async function pintarPerfil() {
-  const user = typeof usuarioActual === "function" ? await usuarioActual() : null;
-  pintarNombrePerfil(user);
-  $("email-perfil").textContent = user && user.email ? `Email: ${user.email}` : "";
-  $("email-perfil").hidden = !user || !user.email;
-  $("estado-perfil-cuenta").textContent = "Cargando tus datos…";
-  $("resumen-perfil").hidden = true;
-  $("tests-recientes").innerHTML = "";
-  $("titulo-tests-recientes").hidden = true;
-  if (typeof pintarDatosPerfilCuenta === "function") {
-    await pintarDatosPerfilCuenta(user);
-  } else {
-    $("estado-perfil-cuenta").textContent = "No se pudo conectar con la base de datos.";
+function leerHistorialLocal() {
+  const contenido = localStorage.getItem(CLAVE_HISTORIAL_LOCAL);
+  if (contenido === null) return [];
+
+  const historial = JSON.parse(contenido);
+  if (!Array.isArray(historial) || historial.some((intento) => (
+    !intento
+    || typeof intento.fecha !== "string"
+    || typeof intento.asignaturaNombre !== "string"
+    || typeof intento.testNombre !== "string"
+    || !Number.isFinite(intento.nota)
+    || !Number.isFinite(intento.aciertos)
+    || !Number.isFinite(intento.total)
+  ))) {
+    throw new Error("El historial local tiene un formato no válido.");
   }
+  return historial;
 }
 
-function pintarNombrePerfil(user) {
-  const nombre = user && ((user.user_metadata && user.user_metadata.nombre) || user.email);
-  $("nombre-perfil").textContent = nombre || "Invitado";
-}
-
-function borrarHistorialLocalAnterior() {
-  const prefijo = "poo_historial_v1";
+function guardarIntentoLocal(intento) {
   try {
-    Object.keys(localStorage)
-      .filter((clave) => clave === prefijo || clave.startsWith(`${prefijo}_`))
-      .forEach((clave) => localStorage.removeItem(clave));
+    const historial = leerHistorialLocal();
+    historial.unshift({ ...intento, fecha: new Date().toISOString() });
+    localStorage.setItem(CLAVE_HISTORIAL_LOCAL, JSON.stringify(historial));
+    return true;
   } catch (error) {
-    console.error("No se pudo borrar el historial local antiguo.", error);
+    console.error("No se pudo guardar la nota en el almacenamiento local.", error);
+    return false;
   }
+}
+
+function pintarPerfil() {
+  const estado = $("estado-historial");
+  const resumen = $("resumen-progreso");
+  const historialElementos = $("historial-tests");
+  const tituloHistorial = $("titulo-historial");
+  resumen.innerHTML = "";
+  historialElementos.innerHTML = "";
+  resumen.hidden = true;
+  tituloHistorial.hidden = true;
+
+  let historial;
+  try {
+    historial = leerHistorialLocal();
+  } catch (error) {
+    console.error("No se pudo leer el historial local.", error);
+    estado.textContent = "No se pudo leer el historial guardado en este navegador.";
+    return;
+  }
+
+  if (!historial.length) {
+    estado.textContent = "Aún no has completado ningún test en este navegador.";
+    return;
+  }
+
+  const media = historial.reduce((total, intento) => total + intento.nota, 0) / historial.length;
+  const mejor = historial.reduce((maxima, intento) => Math.max(maxima, intento.nota), 0);
+  [
+    { etiqueta: "Tests completados", valor: String(historial.length) },
+    { etiqueta: "Nota media", valor: `${formatoNota(media)}/10` },
+    { etiqueta: "Mejor nota", valor: `${formatoNota(mejor)}/10` },
+  ].forEach(({ etiqueta, valor }) => {
+    const dato = document.createElement("div");
+    dato.className = "dato";
+    const numero = document.createElement("strong");
+    numero.className = "valor";
+    numero.textContent = valor;
+    const texto = document.createElement("span");
+    texto.className = "etiqueta";
+    texto.textContent = etiqueta;
+    dato.append(numero, texto);
+    resumen.append(dato);
+  });
+
+  historial.forEach((intento) => {
+    const tarjeta = document.createElement("article");
+    tarjeta.className = "intento-reciente";
+    const nombre = document.createElement("strong");
+    nombre.textContent = `${intento.asignaturaNombre} - ${intento.testNombre}`;
+    const nota = document.createElement("span");
+    nota.className = "nota-intento";
+    nota.textContent = `${formatoNota(intento.nota)}/10`;
+    const detalles = document.createElement("span");
+    detalles.className = "etiquetas-intento";
+    const fecha = new Date(intento.fecha);
+    const fechaTexto = Number.isNaN(fecha.getTime()) ? "Fecha desconocida" : fecha.toLocaleString("es-ES");
+    detalles.textContent = `${fechaTexto} · ${intento.aciertos}/${intento.total} aciertos · ${intento.modo === "examen" ? "Examen" : "Estudio"}`;
+    tarjeta.append(nombre, nota, detalles);
+    historialElementos.append(tarjeta);
+  });
+
+  estado.textContent = "Este historial solo está disponible en este navegador.";
+  resumen.hidden = false;
+  tituloHistorial.hidden = false;
 }
 
 /* ---------- carga ---------- */
@@ -803,7 +866,7 @@ function terminar() {
     ? `Modo examen: ${aciertos} aciertos, ${fallos} fallos y ${sinResponder} sin responder. Penalización: ${formatoNota((penalizacion / totalPreguntas) * 10)} puntos.`
     : `${aciertos} aciertos, ${fallos} fallos y ${sinResponder} sin responder de ${totalPreguntas} preguntas.`;
 
-  $("nota-historica").textContent = "Guardando resultado en tu cuenta…";
+  $("nota-historica").textContent = "Guardando nota en este navegador…";
 
   desglosar($("desglose-tipo"), "tipo", TIPOS);
   desglosar($("desglose-tema"), "tema", TEMAS);
@@ -851,19 +914,17 @@ function terminar() {
     lista.append(d);
   });
 
-  if (typeof guardarIntentoRemoto === "function") {
-    const idsFalladas = falladas.map(({ q }) => q.id);
-    guardarIntentoRemoto({ asignatura: asignaturaActual.id, testId: testActual.id, aciertos, total: totalPreguntas, nota, falladas: idsFalladas }).then((r) => {
-      const extra = r.ok
-        ? "Resultado guardado en tu cuenta."
-        : r.motivo === "sin-sesion"
-        ? "Inicia sesión para guardar el resultado en tu cuenta."
-        : "No se pudo guardar el resultado en tu cuenta.";
-      $("nota-historica").textContent = extra;
-    });
-  } else {
-    $("nota-historica").textContent = "No se pudo guardar el resultado en tu cuenta.";
-  }
+  const guardado = guardarIntentoLocal({
+    asignaturaNombre: asignaturaActual.nombre,
+    testNombre: testActual.nombre,
+    aciertos,
+    total: totalPreguntas,
+    nota,
+    modo: modoTest,
+  });
+  $("nota-historica").textContent = guardado
+    ? "Nota guardada en este navegador."
+    : "No se pudo guardar la nota localmente. Comprueba el almacenamiento del navegador.";
 
   mostrar("pantalla-resultados");
 }
@@ -917,16 +978,6 @@ $("btn-finalizar-revision").addEventListener("click", terminar);
 $("btn-menu").addEventListener("click", abrirMenu);
 $("btn-cerrar-menu").addEventListener("click", cerrarMenu);
 $("cerrar-menu-fondo").addEventListener("click", cerrarMenu);
-$("btn-cerrar-sesion-menu").addEventListener("click", async () => {
-  if (!confirm("¿Seguro que quieres cerrar sesión?")) return;
-  cerrarMenu();
-  if (modoInvitado) {
-    modoInvitado = false;
-    mostrar("pantalla-login");
-  } else if (typeof cerrarSesion === "function") {
-    await cerrarSesion();
-  }
-});
 $("btn-menu-perfil").addEventListener("click", () => {
   cerrarMenu();
   mostrar("pantalla-perfil");
@@ -963,35 +1014,13 @@ $("btn-inicio").addEventListener("click", () => {
   mostrar("pantalla-tests");
 });
 
-$("btn-invitado").addEventListener("click", () => {
-  modoInvitado = true;
-  pintarNombrePerfil();
-  mostrar("pantalla-asignaturas");
-});
-$("btn-invitado-bases-datos").addEventListener("click", () => {
-  const asignatura = ASIGNATURAS.find((item) => item.id === "bases-datos");
-  if (!asignatura) throw new Error("No se encontró la asignatura Bases de datos.");
-  modoInvitado = true;
-  pintarNombrePerfil();
-  abrirAsignatura(asignatura);
-});
 $("btn-abrir-sql-novedades").addEventListener("click", () => {
   window.location.assign("sql-en-vivo.html");
 });
 $("btn-volver-asignaturas").addEventListener("click", () => mostrar("pantalla-asignaturas"));
 $("btn-volver-lista-tests").addEventListener("click", () => pintarTests());
-document.addEventListener("sesion-actualizada", (e) => {
-  const user = e.detail && e.detail.user;
-  pintarNombrePerfil(user);
-  if (user) {
-    modoInvitado = false;
-    mostrar("pantalla-asignaturas");
-  } else if (!modoInvitado) {
-    mostrar("pantalla-login");
-  }
-});
 
 renderizarAsignaturas();
 renderizarMenu();
 renderizarPaletaAlgebra();
-borrarHistorialLocalAnterior();
+mostrar("pantalla-asignaturas");
