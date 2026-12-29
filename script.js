@@ -53,6 +53,12 @@ const ASIGNATURAS = [
         archivo: 'preguntas_bd_relacional.json',
       },
       {
+        id: 'sql-tema-8',
+        nombre: 'SQL · Tema 8',
+        descripcion: 'Cuestionario de SQL: verdadero/falso y opción múltiple',
+        archivo: 'preguntas_bd_tema8_sql.json',
+      },
+      {
         id: 'sql-en-vivo',
         nombre: 'SQL en vivo',
         descripcion: 'Practica SQL con una base de datos interactiva',
@@ -88,6 +94,7 @@ const ASIGNATURAS = [
 ];
 const TIPOS = {
   test: "Concepto",
+  vf: "Verdadero o falso",
   multiple: "Respuesta múltiple",
   caso_practico: "Caso práctico",
   comparacion: "Comparación",

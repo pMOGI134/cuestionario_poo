@@ -1,0 +1,2853 @@
+[
+  {
+    "id": "T8-P3-VF-01",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El lenguaje SQL es de tipo procedimental donde el usuario define los pasos físicos para acceder a los datos.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-02",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El origen de SQL se remonta al prototipo SEQUEL desarrollado por IBM.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-03",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Por defecto, la cláusula ORDER BY organiza los resultados de forma ascendente (ASC).",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-04",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En una ordenación, SQL considera los valores nulos (NULL) como los más bajos de la lista.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-05",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En el orden de ejecución lógico de una consulta, la cláusula FROM es la primera en procesarse.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-06",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El carácter comodín % en un operador LIKE sustituye exactamente a un solo carácter.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-07",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El operador BETWEEN incluye los valores límites indicados en el rango de búsqueda.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-08",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La función COUNT(*) cuenta todas las filas de una tabla, incluyendo las que contienen valores nulos.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-09",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La cláusula HAVING se utiliza para filtrar grupos después de la agrupación (GROUP BY).",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-10",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La operación UNION ALL elimina los registros duplicados entre dos consultas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-11",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La propiedad de Atomicidad en una transacción significa que se ejecuta todo o nada.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-12",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Según la integridad de entidad, un atributo de la clave primaria puede ser nulo.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-13",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El operador lógico AND tiene prioridad de evaluación sobre el operador OR.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-14",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La sentencia ALTER TABLE pertenece al Lenguaje de Definición de Datos (LDD).",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-15",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Las vistas almacenan físicamente los datos resultantes de la consulta.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-16",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La sentencia DELETE FROM borra tanto el contenido como la estructura de la tabla.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-17",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El NATURAL JOIN combina tablas basándose en columnas con el mismo nombre.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-18",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La función AVG ignora los valores nulos al calcular el promedio.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-19",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El comando ROLLBACK confirma permanentemente los cambios de una transacción.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-20",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La versión SQL:2016 introdujo la compatibilidad con ficheros JSON.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-21",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El operador de conjunto UNION elimina automáticamente las tuplas duplicadas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-VF-22",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La propiedad de Durabilidad (ACID) asegura que los cambios confirmados perduren tras un fallo del sistema.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-MC-01",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué característica describe mejor SQL según el material del tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Procedimental y orientado a instrucciones físicas"
+      },
+      {
+        "letra": "B",
+        "texto": "Relacional y declarativo; opera con conjuntos de registros"
+      },
+      {
+        "letra": "C",
+        "texto": "Exclusivamente orientado a objetos"
+      },
+      {
+        "letra": "D",
+        "texto": "Un lenguaje de programación de propósito general"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "SQL es relacional y declarativo, y opera con conjuntos de registros."
+  },
+  {
+    "id": "T8-MC-02",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué producto comercial fue el primero en incorporar SQL, según las diapositivas?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Oracle"
+      },
+      {
+        "letra": "B",
+        "texto": "MySQL"
+      },
+      {
+        "letra": "C",
+        "texto": "PostgreSQL"
+      },
+      {
+        "letra": "D",
+        "texto": "SQLite"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "El material señala Oracle como primer producto comercial."
+  },
+  {
+    "id": "T8-MC-03",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué versión incorporó la compatibilidad con JSON?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SQL-89"
+      },
+      {
+        "letra": "B",
+        "texto": "SQL-92"
+      },
+      {
+        "letra": "C",
+        "texto": "SQL:1999"
+      },
+      {
+        "letra": "D",
+        "texto": "SQL:2016"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "La tabla de evolución indica JSON en SQL:2016."
+  },
+  {
+    "id": "T8-MC-04",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿A qué lenguaje pertenece SELECT?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "LDD"
+      },
+      {
+        "letra": "B",
+        "texto": "LMD"
+      },
+      {
+        "letra": "C",
+        "texto": "LCD"
+      },
+      {
+        "letra": "D",
+        "texto": "Ninguno de ellos"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "SELECT se utiliza para consultas y forma parte del LMD."
+  },
+  {
+    "id": "T8-MC-05",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué sentencia pertenece al LCD y confirma una transacción?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ALTER TABLE"
+      },
+      {
+        "letra": "B",
+        "texto": "DELETE"
+      },
+      {
+        "letra": "C",
+        "texto": "COMMIT"
+      },
+      {
+        "letra": "D",
+        "texto": "CREATE VIEW"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "COMMIT confirma la transacción actual."
+  },
+  {
+    "id": "T8-MC-06",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué cláusula indica las tablas de las que se obtiene la información?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SELECT"
+      },
+      {
+        "letra": "B",
+        "texto": "FROM"
+      },
+      {
+        "letra": "C",
+        "texto": "WHERE"
+      },
+      {
+        "letra": "D",
+        "texto": "HAVING"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "FROM identifica las tablas de origen."
+  },
+  {
+    "id": "T8-MC-07",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué hace DISTINCT?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Ordena el resultado"
+      },
+      {
+        "letra": "B",
+        "texto": "Elimina filas con NULL"
+      },
+      {
+        "letra": "C",
+        "texto": "Elimina duplicados del resultado"
+      },
+      {
+        "letra": "D",
+        "texto": "Agrupa filas"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "DISTINCT elimina duplicados."
+  },
+  {
+    "id": "T8-MC-08",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Si no se indica ASC ni DESC en ORDER BY, ¿qué orden se aplica?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Descendente"
+      },
+      {
+        "letra": "B",
+        "texto": "Aleatorio"
+      },
+      {
+        "letra": "C",
+        "texto": "Ascendente"
+      },
+      {
+        "letra": "D",
+        "texto": "Depende de la clave primaria"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "El orden por omisión es ASC."
+  },
+  {
+    "id": "T8-MC-09",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Según las diapositivas, ¿cómo se consideran los NULL al ordenar?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Como los valores más bajos"
+      },
+      {
+        "letra": "B",
+        "texto": "Como los valores más altos"
+      },
+      {
+        "letra": "C",
+        "texto": "Siempre se eliminan"
+      },
+      {
+        "letra": "D",
+        "texto": "Como cadenas vacías"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El material indica que los valores nulos son los más altos."
+  },
+  {
+    "id": "T8-MC-10",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué comodín de LIKE representa exactamente un carácter?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "%"
+      },
+      {
+        "letra": "B",
+        "texto": "_"
+      },
+      {
+        "letra": "C",
+        "texto": "*"
+      },
+      {
+        "letra": "D",
+        "texto": "?"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El guion bajo representa un carácter; % representa cero o más caracteres."
+  },
+  {
+    "id": "T8-MC-11",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué representa el comodín % en LIKE?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Exactamente un carácter"
+      },
+      {
+        "letra": "B",
+        "texto": "Uno o más caracteres obligatoriamente"
+      },
+      {
+        "letra": "C",
+        "texto": "Cero o más caracteres"
+      },
+      {
+        "letra": "D",
+        "texto": "Solo dígitos"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "% sustituye a n caracteres, pudiendo ser n igual a cero."
+  },
+  {
+    "id": "T8-MC-12",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué operador comprueba si un valor está dentro de un conjunto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "BETWEEN"
+      },
+      {
+        "letra": "B",
+        "texto": "IN"
+      },
+      {
+        "letra": "C",
+        "texto": "LIKE"
+      },
+      {
+        "letra": "D",
+        "texto": "EXISTS"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "IN comprueba la pertenencia a una lista de valores."
+  },
+  {
+    "id": "T8-MC-13",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué condición comprueba correctamente si una columna no tiene valor nulo?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "columna = NULL"
+      },
+      {
+        "letra": "B",
+        "texto": "columna <> NULL"
+      },
+      {
+        "letra": "C",
+        "texto": "columna IS NOT NULL"
+      },
+      {
+        "letra": "D",
+        "texto": "NOT NULL(columna)"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Los valores nulos se comprueban con IS NULL o IS NOT NULL."
+  },
+  {
+    "id": "T8-MC-14",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué operador lógico tiene prioridad sobre OR según el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "AND"
+      },
+      {
+        "letra": "B",
+        "texto": "NOT NULL"
+      },
+      {
+        "letra": "C",
+        "texto": "LIKE"
+      },
+      {
+        "letra": "D",
+        "texto": "IN"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "El material destaca que primero se evalúan condiciones con AND y después OR."
+  },
+  {
+    "id": "T8-MC-15",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué función cuenta todas las filas, incluso si hay valores nulos en columnas?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "COUNT(columna)"
+      },
+      {
+        "letra": "B",
+        "texto": "COUNT(*)"
+      },
+      {
+        "letra": "C",
+        "texto": "SUM(*)"
+      },
+      {
+        "letra": "D",
+        "texto": "AVG(*)"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "COUNT(*) cuenta filas; COUNT(columna) no cuenta los NULL de esa columna."
+  },
+  {
+    "id": "T8-MC-16",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué función de agrupación calcula la media?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SUM"
+      },
+      {
+        "letra": "B",
+        "texto": "MAX"
+      },
+      {
+        "letra": "C",
+        "texto": "AVG"
+      },
+      {
+        "letra": "D",
+        "texto": "COUNT"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "AVG calcula el promedio e ignora valores NULL."
+  },
+  {
+    "id": "T8-MC-17",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué cláusula filtra filas antes de agrupar?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "HAVING"
+      },
+      {
+        "letra": "B",
+        "texto": "WHERE"
+      },
+      {
+        "letra": "C",
+        "texto": "ORDER BY"
+      },
+      {
+        "letra": "D",
+        "texto": "DISTINCT"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "WHERE aplica la condición a las filas antes de GROUP BY."
+  },
+  {
+    "id": "T8-MC-18",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué cláusula filtra grupos después de GROUP BY?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "WHERE"
+      },
+      {
+        "letra": "B",
+        "texto": "FROM"
+      },
+      {
+        "letra": "C",
+        "texto": "HAVING"
+      },
+      {
+        "letra": "D",
+        "texto": "ON"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "HAVING establece condiciones sobre grupos."
+  },
+  {
+    "id": "T8-MC-19",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Cuál es el orden lógico de ejecución presentado en el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SELECT, FROM, WHERE, HAVING, GROUP BY, ORDER BY"
+      },
+      {
+        "letra": "B",
+        "texto": "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+      },
+      {
+        "letra": "C",
+        "texto": "FROM, SELECT, ORDER BY, WHERE, GROUP BY, HAVING"
+      },
+      {
+        "letra": "D",
+        "texto": "WHERE, FROM, SELECT, GROUP BY, ORDER BY, HAVING"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "El orden indicado es FROM, WHERE, GROUP BY, HAVING, SELECT y ORDER BY."
+  },
+  {
+    "id": "T8-MC-20",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué operador de conjuntos elimina duplicados por defecto?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "UNION ALL"
+      },
+      {
+        "letra": "B",
+        "texto": "UNION"
+      },
+      {
+        "letra": "C",
+        "texto": "CROSS JOIN"
+      },
+      {
+        "letra": "D",
+        "texto": "MINUS ALL"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "UNION elimina duplicados; UNION ALL los conserva."
+  },
+  {
+    "id": "T8-MC-21",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "En Oracle, ¿qué operador se utiliza en el tema para expresar la diferencia de conjuntos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "EXCEPT"
+      },
+      {
+        "letra": "B",
+        "texto": "MINUS"
+      },
+      {
+        "letra": "C",
+        "texto": "DIFFERENCE"
+      },
+      {
+        "letra": "D",
+        "texto": "NOT IN"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Las diapositivas indican que EXCEPT se expresa como MINUS en Oracle."
+  },
+  {
+    "id": "T8-MC-22",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué tipo de JOIN conserva todas las filas de la tabla izquierda?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "INNER JOIN"
+      },
+      {
+        "letra": "B",
+        "texto": "RIGHT OUTER JOIN"
+      },
+      {
+        "letra": "C",
+        "texto": "LEFT OUTER JOIN"
+      },
+      {
+        "letra": "D",
+        "texto": "CROSS JOIN"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "LEFT OUTER JOIN conserva todas las filas de la tabla izquierda."
+  },
+  {
+    "id": "T8-MC-23",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué tipo de JOIN combina cada fila de una tabla con cada fila de la otra?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "NATURAL JOIN"
+      },
+      {
+        "letra": "B",
+        "texto": "CROSS JOIN"
+      },
+      {
+        "letra": "C",
+        "texto": "INNER JOIN"
+      },
+      {
+        "letra": "D",
+        "texto": "LEFT JOIN"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "CROSS JOIN produce el producto cartesiano."
+  },
+  {
+    "id": "T8-MC-24",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿En qué se basa NATURAL JOIN?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "En la clave primaria siempre"
+      },
+      {
+        "letra": "B",
+        "texto": "En columnas que tienen el mismo nombre"
+      },
+      {
+        "letra": "C",
+        "texto": "En columnas con valores NULL"
+      },
+      {
+        "letra": "D",
+        "texto": "En el orden físico de las columnas"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "NATURAL JOIN utiliza las columnas con nombres coincidentes."
+  },
+  {
+    "id": "T8-MC-25",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué predicado es verdadero si la subconsulta devuelve al menos una fila?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ALL"
+      },
+      {
+        "letra": "B",
+        "texto": "ANY"
+      },
+      {
+        "letra": "C",
+        "texto": "EXISTS"
+      },
+      {
+        "letra": "D",
+        "texto": "BETWEEN"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "EXISTS es cierto si la subconsulta devuelve alguna fila."
+  },
+  {
+    "id": "T8-MC-26",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué significa ALL en una comparación con subconsulta?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "La comparación debe ser cierta para todos los valores devueltos"
+      },
+      {
+        "letra": "B",
+        "texto": "Debe ser cierta para al menos un valor"
+      },
+      {
+        "letra": "C",
+        "texto": "La subconsulta debe devolver una sola fila"
+      },
+      {
+        "letra": "D",
+        "texto": "La subconsulta no puede devolver NULL"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "ALL exige que la comparación sea cierta para todos los valores."
+  },
+  {
+    "id": "T8-MC-27",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué sentencia añade filas a una tabla?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "UPDATE"
+      },
+      {
+        "letra": "B",
+        "texto": "INSERT INTO"
+      },
+      {
+        "letra": "C",
+        "texto": "ALTER TABLE"
+      },
+      {
+        "letra": "D",
+        "texto": "COMMIT"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "INSERT INTO realiza altas."
+  },
+  {
+    "id": "T8-MC-28",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué ocurre con DELETE FROM tabla sin WHERE?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Se borra la tabla y su estructura"
+      },
+      {
+        "letra": "B",
+        "texto": "Se borran todas las filas de la tabla"
+      },
+      {
+        "letra": "C",
+        "texto": "Se borra solo la clave primaria"
+      },
+      {
+        "letra": "D",
+        "texto": "No se ejecuta"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "Sin WHERE, DELETE elimina todas las filas, no la estructura de la tabla."
+  },
+  {
+    "id": "T8-MC-29",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué sentencia modifica valores de filas existentes?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "UPDATE"
+      },
+      {
+        "letra": "B",
+        "texto": "DROP"
+      },
+      {
+        "letra": "C",
+        "texto": "CREATE"
+      },
+      {
+        "letra": "D",
+        "texto": "GRANT"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "UPDATE modifica columnas de las filas que cumplen la condición."
+  },
+  {
+    "id": "T8-MC-30",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué instrucción se utiliza para añadir una columna a una tabla existente?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ALTER TABLE ... ADD"
+      },
+      {
+        "letra": "B",
+        "texto": "UPDATE ... ADD"
+      },
+      {
+        "letra": "C",
+        "texto": "INSERT INTO ... COLUMN"
+      },
+      {
+        "letra": "D",
+        "texto": "CREATE VIEW ... ADD"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "ALTER TABLE permite modificar la estructura; ADD añade columnas."
+  },
+  {
+    "id": "T8-MC-31",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué restricción impide que una columna acepte valores nulos?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "UNIQUE"
+      },
+      {
+        "letra": "B",
+        "texto": "CHECK"
+      },
+      {
+        "letra": "C",
+        "texto": "NOT NULL"
+      },
+      {
+        "letra": "D",
+        "texto": "DEFAULT"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "NOT NULL prohíbe valores nulos."
+  },
+  {
+    "id": "T8-MC-32",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué restricción identifica de forma única cada fila y no admite NULL?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "PRIMARY KEY"
+      },
+      {
+        "letra": "B",
+        "texto": "DEFAULT"
+      },
+      {
+        "letra": "C",
+        "texto": "CHECK"
+      },
+      {
+        "letra": "D",
+        "texto": "FOREIGN KEY"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La clave primaria identifica cada fila y no puede contener NULL."
+  },
+  {
+    "id": "T8-MC-33",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué restricción establece una referencia a otra tabla?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "CHECK"
+      },
+      {
+        "letra": "B",
+        "texto": "FOREIGN KEY"
+      },
+      {
+        "letra": "C",
+        "texto": "UNIQUE"
+      },
+      {
+        "letra": "D",
+        "texto": "DEFAULT"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "FOREIGN KEY define una clave ajena que referencia otra tabla."
+  },
+  {
+    "id": "T8-MC-34",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué acción referencial propaga el borrado a las filas dependientes?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SET NULL"
+      },
+      {
+        "letra": "B",
+        "texto": "NO ACTION"
+      },
+      {
+        "letra": "C",
+        "texto": "CASCADE"
+      },
+      {
+        "letra": "D",
+        "texto": "DEFAULT"
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "ON DELETE CASCADE propaga el borrado a las filas relacionadas."
+  },
+  {
+    "id": "T8-MC-35",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué acción referencial coloca a NULL la clave ajena al borrar la fila referenciada?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SET NULL"
+      },
+      {
+        "letra": "B",
+        "texto": "CASCADE"
+      },
+      {
+        "letra": "C",
+        "texto": "SET DEFAULT"
+      },
+      {
+        "letra": "D",
+        "texto": "COMMIT"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "ON DELETE SET NULL establece a NULL la clave ajena dependiente."
+  },
+  {
+    "id": "T8-MC-36",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Cuál es la función de CREATE VIEW?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Crear una vista definida por una consulta"
+      },
+      {
+        "letra": "B",
+        "texto": "Crear un índice físico"
+      },
+      {
+        "letra": "C",
+        "texto": "Insertar una fila"
+      },
+      {
+        "letra": "D",
+        "texto": "Confirmar una transacción"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "CREATE VIEW define una vista a partir de una consulta SELECT."
+  },
+  {
+    "id": "T8-MC-37",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué sentencia permite crear un índice?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "CREATE INDEX"
+      },
+      {
+        "letra": "B",
+        "texto": "CREATE ASSERTION"
+      },
+      {
+        "letra": "C",
+        "texto": "ALTER VIEW"
+      },
+      {
+        "letra": "D",
+        "texto": "GRANT INDEX"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "CREATE INDEX crea un índice sobre una o varias columnas."
+  },
+  {
+    "id": "T8-MC-38",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué comando permite consultar la estructura de una tabla en Oracle, según el tema?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SHOW TABLE"
+      },
+      {
+        "letra": "B",
+        "texto": "DESC nombre_tabla"
+      },
+      {
+        "letra": "C",
+        "texto": "SELECT STRUCTURE"
+      },
+      {
+        "letra": "D",
+        "texto": "DESCRIBE DATABASE"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "DESC o DESCRIBE muestra la estructura de la tabla."
+  },
+  {
+    "id": "T8-MC-39",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué propiedad ACID garantiza que una transacción se ejecuta completamente o se deshace completamente?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Consistencia"
+      },
+      {
+        "letra": "B",
+        "texto": "Aislamiento"
+      },
+      {
+        "letra": "C",
+        "texto": "Durabilidad"
+      },
+      {
+        "letra": "D",
+        "texto": "Atomicidad"
+      }
+    ],
+    "respuestas_correctas": [
+      "D"
+    ],
+    "explicacion": "Atomicidad significa todo o nada."
+  },
+  {
+    "id": "T8-MC-40",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué propiedad ACID garantiza que los cambios confirmados perduren?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Durabilidad"
+      },
+      {
+        "letra": "B",
+        "texto": "Aislamiento"
+      },
+      {
+        "letra": "C",
+        "texto": "Consistencia"
+      },
+      {
+        "letra": "D",
+        "texto": "Atomicidad"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Durabilidad asegura la persistencia de los cambios confirmados."
+  },
+  {
+    "id": "T8-MC-41",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué hace ROLLBACK?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Confirma los cambios"
+      },
+      {
+        "letra": "B",
+        "texto": "Deshace la transacción hasta el último COMMIT"
+      },
+      {
+        "letra": "C",
+        "texto": "Elimina la tabla"
+      },
+      {
+        "letra": "D",
+        "texto": "Crea una nueva transacción confirmada"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "ROLLBACK deshace la transacción actual hasta el último COMMIT."
+  },
+  {
+    "id": "T8-VF-EX-23",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: SQL permite realizar consultas interactivas y también se utiliza en definición y manipulación de datos.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-24",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La cláusula SELECT aparece antes de FROM en el orden de escritura habitual de una consulta.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-25",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La cláusula WHERE aplica su condición a todas las filas antes de la agrupación.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-26",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: HAVING se utiliza para filtrar individualmente las filas antes de GROUP BY.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-27",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La expresión BETWEEN 20000 AND 25000 incluye ambos extremos del intervalo.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-28",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La condición precio NOT BETWEEN 20000 AND 25000 equivale a negar el intervalo BETWEEN.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-29",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El operador IN puede expresarse mediante una combinación de condiciones de igualdad unidas por OR.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-30",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: COUNT(columna) cuenta los valores NULL de esa columna.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-31",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: MAX y MIN son funciones de agrupación presentadas en el tema.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-32",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: SUM calcula la suma de los valores de una columna.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-33",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: GROUP BY permite agrupar filas que comparten el valor de una o varias columnas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-34",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una consulta con UNION exige que las consultas combinadas tengan el mismo número de columnas compatibles.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-35",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UNION ALL conserva las filas duplicadas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-36",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: INTERSECT devuelve las filas comunes a las dos consultas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-37",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: CROSS JOIN es una forma de obtener el producto cartesiano.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-38",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Un INNER JOIN conserva también las filas sin correspondencia de ambas tablas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-39",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: LEFT OUTER JOIN conserva todas las filas de la tabla situada a la izquierda.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-40",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: FULL OUTER JOIN conserva las filas coincidentes y también las no coincidentes de ambas tablas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-41",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una consulta anidada contiene una consulta dentro de otra.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-42",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: ANY y SOME son sinónimos según el material del tema.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-43",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El predicado ANY exige que la comparación sea cierta para todos los valores de la subconsulta.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-44",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: CREATE VIEW define una vista a partir de una consulta SELECT.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-45",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: INSERT INTO puede insertar filas obtenidas mediante una consulta SELECT.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-46",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UPDATE permite modificar una o varias columnas mediante SET.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-47",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: DROP TABLE elimina únicamente las filas, pero mantiene la definición de la tabla.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-48",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: ALTER TABLE puede utilizarse para añadir, modificar, borrar o renombrar columnas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-49",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una restricción CHECK permite comprobar una condición sobre los valores.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-50",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UNIQUE y PRIMARY KEY son restricciones de unicidad que aparecen en la definición de tablas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-51",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En el material, el comportamiento predeterminado de borrado y actualización referencial es restringido (NO ACTION).",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-VF-EX-52",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: GRANT y REVOKE se relacionan con la seguridad y protección dentro del LCD.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": ""
+  },
+  {
+    "id": "T8-P3-MC-01",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Obtener el nombre completo de los médicos con un salario entre 2000 y 4000 inclusive.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SELECT nombre_completo FROM medico WHERE salario > 2000 AND salario < 4000;"
+      },
+      {
+        "letra": "B",
+        "texto": "SELECT nombre_completo FROM medico WHERE salario BETWEEN 2000 AND 4000;"
+      },
+      {
+        "letra": "C",
+        "texto": "SELECT nombre_completo FROM medico WHERE salario IN (2000, 4000);"
+      },
+      {
+        "letra": "D",
+        "texto": "SELECT nombre_completo FROM medico HAVING salario BETWEEN 2000 AND 4000;"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "SELECT nombre_completo FROM medico WHERE salario BETWEEN 2000 AND 4000;"
+  },
+  {
+    "id": "T8-P3-MC-02",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Listar los edificios (edificio) de las áreas donde trabaja algún médico con salario entre 1000 y 3000.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SELECT edificio FROM area WHERE salario BETWEEN 1000 AND 3000;"
+      },
+      {
+        "letra": "B",
+        "texto": "SELECT DISTINCT edificio FROM area WHERE (nombre, id_unidad) IN (SELECT nom_area, id_unidad FROM medico WHERE salario BETWEEN 1000 AND 3000);"
+      },
+      {
+        "letra": "C",
+        "texto": "SELECT edificio FROM medico WHERE salario BETWEEN 1000 AND 3000;"
+      },
+      {
+        "letra": "D",
+        "texto": "SELECT DISTINCT edificio FROM area GROUP BY salario;"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La subconsulta obtiene las parejas de área y unidad de médicos en ese rango salarial; DISTINCT evita repetir edificios."
+  },
+  {
+    "id": "T8-P3-MC-03",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Obtener el nombre completo del médico junto al nombre completo de su mentor.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "SELECT m1.nombre_completo, m2.nombre_completo FROM medico m1 JOIN medico m2 ON m1.mentor = m2.id;"
+      },
+      {
+        "letra": "B",
+        "texto": "SELECT nombre_completo FROM medico WHERE mentor = id;"
+      },
+      {
+        "letra": "C",
+        "texto": "SELECT m1.nombre_completo, m2.nombre_completo FROM medico m1 CROSS JOIN medico m2;"
+      },
+      {
+        "letra": "D",
+        "texto": "SELECT nombre_completo FROM medico GROUP BY mentor;"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "Es una autocombinación (self join): la columna mentor de un médico referencia el id de otro médico."
+  },
+  {
+    "id": "T8-P3-MC-04",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica la salida de la consulta: SELECT nom_area FROM medico WHERE COUNT(*) > 1 GROUP BY nom_area;",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Devuelve las áreas con más de un médico."
+      },
+      {
+        "letra": "B",
+        "texto": "Devuelve todas las áreas ordenadas por número de médicos."
+      },
+      {
+        "letra": "C",
+        "texto": "Error: una función de grupo no está permitida en WHERE."
+      },
+      {
+        "letra": "D",
+        "texto": "No devuelve filas porque COUNT(*) siempre es NULL."
+      }
+    ],
+    "respuestas_correctas": [
+      "C"
+    ],
+    "explicacion": "Las funciones de grupo no se utilizan en WHERE; para filtrar grupos se utiliza HAVING."
+  },
+  {
+    "id": "T8-P3-MC-05",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "SELECT nombre_completo, salario FROM medico WHERE id_unidad = 'URG1' ORDER BY salario; ¿qué salida se obtiene en los datos de la prueba?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Gregory House 5000 / Lisa Cuddy 6000"
+      },
+      {
+        "letra": "B",
+        "texto": "Lisa Cuddy 6000 / Gregory House 5000"
+      },
+      {
+        "letra": "C",
+        "texto": "Gregory House 6000 / Lisa Cuddy 5000"
+      },
+      {
+        "letra": "D",
+        "texto": "James Wilson 4000 / Robert Chase 3000"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La salida ordenada por salario ascendente es Gregory House (5000) y Lisa Cuddy (6000)."
+  },
+  {
+    "id": "T8-P3-MC-06",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "test",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "¿Qué sentencia completa el esquema añadiendo en MEDICO la clave ajena que referencia a AREA?",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "ALTER TABLE medico ADD CONSTRAINT fk_area FOREIGN KEY (nom_area, id_unidad) REFERENCES area (nombre, id_unidad);"
+      },
+      {
+        "letra": "B",
+        "texto": "ALTER TABLE area ADD PRIMARY KEY medico;"
+      },
+      {
+        "letra": "C",
+        "texto": "UPDATE medico SET FOREIGN KEY area;"
+      },
+      {
+        "letra": "D",
+        "texto": "CREATE VIEW fk_area AS SELECT * FROM area;"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "La clave ajena compuesta de MEDICO referencia las columnas nombre e id_unidad de AREA."
+  }
+]
