@@ -54,8 +54,8 @@ const ASIGNATURAS = [
       },
       {
         id: 'sql-tema-8',
-        nombre: 'SQL · Tema 8',
-        descripcion: 'Cuestionario de SQL: verdadero/falso y opción múltiple',
+        nombre: 'SQL · Tema 8 avanzado',
+        descripcion: 'SQL avanzado con explicaciones detalladas y preguntas de examen',
         archivo: 'preguntas_bd_tema8_sql.json',
       },
       {

@@ -22,7 +22,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "SQL es declarativo, no procedimental: se indica qué datos se quieren y el SGBD (su optimizador) decide los pasos físicos, como qué índice usar o en qué orden combinar las tablas."
   },
   {
     "id": "T8-P3-VF-02",
@@ -47,7 +47,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "SQL procede de SEQUEL (Structured English Query Language), desarrollado por IBM en los años 70 para su sistema relacional experimental System R."
   },
   {
     "id": "T8-P3-VF-03",
@@ -72,7 +72,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Si no se escribe ASC ni DESC, ORDER BY ordena de forma ascendente. Con varias columnas, cada una tiene su propio sentido y por defecto es ASC."
   },
   {
     "id": "T8-P3-VF-04",
@@ -97,7 +97,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "Según el material (y en Oracle), NULL se considera el valor más alto: en orden ascendente aparece al final. Atención: otros SGBD, como MySQL o SQL Server, lo colocan como el más bajo."
   },
   {
     "id": "T8-P3-VF-05",
@@ -122,7 +122,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "El orden lógico es FROM, WHERE, GROUP BY, HAVING, SELECT y ORDER BY. Primero hay que saber de qué tablas salen las filas."
   },
   {
     "id": "T8-P3-VF-06",
@@ -147,7 +147,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "% sustituye a cero o más caracteres. El comodín que representa exactamente un carácter es el guion bajo (_)."
   },
   {
     "id": "T8-P3-VF-07",
@@ -172,7 +172,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "BETWEEN a AND b equivale a valor >= a AND valor <= b, así que incluye los dos extremos."
   },
   {
     "id": "T8-P3-VF-08",
@@ -197,7 +197,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "COUNT(*) cuenta filas, tengan o no nulos. COUNT(columna) solo cuenta las filas en las que esa columna no es NULL."
   },
   {
     "id": "T8-P3-VF-09",
@@ -222,7 +222,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "HAVING filtra grupos ya formados y puede usar funciones de grupo. WHERE filtra filas individuales antes de agrupar."
   },
   {
     "id": "T8-P3-VF-10",
@@ -247,7 +247,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "UNION ALL conserva todos los registros, incluidos los repetidos. El que elimina duplicados es UNION."
   },
   {
     "id": "T8-P3-VF-11",
@@ -272,7 +272,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Atomicidad: la transacción es una unidad indivisible. O se aplican todos sus cambios o ninguno."
   },
   {
     "id": "T8-P3-VF-12",
@@ -297,7 +297,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "La integridad de entidad exige que ningún atributo de la clave primaria sea nulo, porque la clave debe identificar cada fila. Esto vale también para las claves compuestas."
   },
   {
     "id": "T8-P3-VF-13",
@@ -322,7 +322,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "La precedencia es NOT, después AND y por último OR. Para cambiar el orden se usan paréntesis."
   },
   {
     "id": "T8-P3-VF-14",
@@ -347,7 +347,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "ALTER TABLE modifica la estructura de una tabla, igual que CREATE y DROP actúan sobre objetos: es LDD."
   },
   {
     "id": "T8-P3-VF-15",
@@ -372,7 +372,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "Una vista normal es una tabla virtual: se almacena su definición (la consulta), no los datos. Se calcula al usarla. Las vistas materializadas son un caso distinto."
   },
   {
     "id": "T8-P3-VF-16",
@@ -397,7 +397,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "DELETE FROM borra filas y la tabla sigue existiendo, vacía si no hay WHERE. Para eliminar contenido y estructura se usa DROP TABLE."
   },
   {
     "id": "T8-P3-VF-17",
@@ -422,7 +422,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "NATURAL JOIN iguala automáticamente todas las columnas que tienen el mismo nombre en ambas tablas y las muestra una sola vez."
   },
   {
     "id": "T8-P3-VF-18",
@@ -447,7 +447,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "AVG solo promedia los valores no nulos: suma esos valores y divide entre cuántos son, no entre el total de filas."
   },
   {
     "id": "T8-P3-VF-19",
@@ -472,7 +472,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "ROLLBACK deshace los cambios no confirmados. El que los confirma permanentemente es COMMIT."
   },
   {
     "id": "T8-P3-VF-20",
@@ -497,7 +497,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "SQL:2016 incorporó al estándar funciones para almacenar y consultar datos en formato JSON."
   },
   {
     "id": "T8-P3-VF-21",
@@ -522,7 +522,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "UNION combina los resultados de dos consultas y elimina las tuplas repetidas. UNION ALL las conserva."
   },
   {
     "id": "T8-P3-VF-22",
@@ -547,7 +547,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Durabilidad: una vez hecho COMMIT, los cambios se mantienen aunque después falle el sistema, gracias a mecanismos de registro y recuperación."
   },
   {
     "id": "T8-MC-01",
@@ -556,31 +556,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué característica describe mejor SQL según el material del tema?",
+    "pregunta": "Dos usuarios escriben consultas distintas que devuelven el mismo resultado y el SGBD las ejecuta con el mismo plan de acceso. ¿Qué característica de SQL explica mejor que esto sea posible?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Procedimental y orientado a instrucciones físicas"
+        "texto": "Es procedimental: cada consulta fija los pasos, y el SGBD solo puede ejecutarlos en el orden escrito"
       },
       {
         "letra": "B",
-        "texto": "Relacional y declarativo; opera con conjuntos de registros"
+        "texto": "Es declarativo: se describe el resultado deseado y el optimizador decide cómo obtenerlo"
       },
       {
         "letra": "C",
-        "texto": "Exclusivamente orientado a objetos"
+        "texto": "Es navegacional: se recorren los registros uno a uno siguiendo punteros entre tablas"
       },
       {
         "letra": "D",
-        "texto": "Un lenguaje de programación de propósito general"
+        "texto": "Es declarativo porque el usuario elige el índice y el algoritmo de combinación en cada SELECT"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "SQL es relacional y declarativo, y opera con conjuntos de registros."
+    "explicacion": "En un lenguaje declarativo se indica QUÉ datos se quieren, no CÓMO obtenerlos. El optimizador puede reescribir dos consultas equivalentes y llegar al mismo plan. SQL además trabaja con conjuntos de filas, no registro a registro (eso descarta la opción navegacional). La última opción es contradictoria: si el usuario tuviera que elegir índice y algoritmo, el lenguaje no sería declarativo."
   },
   {
     "id": "T8-MC-02",
@@ -589,31 +589,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué producto comercial fue el primero en incorporar SQL, según las diapositivas?",
+    "pregunta": "Según el material, ¿cuál de estas secuencias relaciona correctamente el origen de SQL con su comercialización?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Oracle"
+        "texto": "SEQUEL (prototipo de IBM), y Oracle como primer producto comercial que incorpora SQL"
       },
       {
         "letra": "B",
-        "texto": "MySQL"
+        "texto": "SEQUEL (prototipo de Oracle), e IBM como primer producto comercial que incorpora SQL"
       },
       {
         "letra": "C",
-        "texto": "PostgreSQL"
+        "texto": "QUEL (prototipo de IBM), y MySQL como primer producto comercial que incorpora SQL"
       },
       {
         "letra": "D",
-        "texto": "SQLite"
+        "texto": "SQL-86 (norma ANSI), y solo después el prototipo SEQUEL desarrollado por IBM"
       }
     ],
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": "El material señala Oracle como primer producto comercial."
+    "explicacion": "El antecedente de SQL es SEQUEL, un prototipo de IBM de los años 70. El material señala a Oracle como primer producto comercial. La trampa habitual es intercambiar los papeles de IBM y Oracle. La norma SQL-86 es posterior al prototipo, no anterior. QUEL era el lenguaje de Ingres, otro sistema distinto."
   },
   {
     "id": "T8-MC-03",
@@ -622,31 +622,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué versión incorporó la compatibilidad con JSON?",
+    "pregunta": "Una aplicación necesita guardar documentos JSON y consultarlos con funciones definidas en el estándar. Según la evolución vista en el tema, ¿cuál es la versión más antigua que lo cubre?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SQL-89"
+        "texto": "SQL-92, que amplió de forma notable los tipos de datos y los tipos de JOIN"
       },
       {
         "letra": "B",
-        "texto": "SQL-92"
+        "texto": "SQL:1999, que añadió disparadores, consultas recursivas y objetos"
       },
       {
         "letra": "C",
-        "texto": "SQL:1999"
+        "texto": "SQL:2003, que añadió las funciones de ventana y el soporte para XML"
       },
       {
         "letra": "D",
-        "texto": "SQL:2016"
+        "texto": "SQL:2016, que añadió funciones para trabajar con datos en formato JSON"
       }
     ],
     "respuestas_correctas": [
       "D"
     ],
-    "explicacion": "La tabla de evolución indica JSON en SQL:2016."
+    "explicacion": "El soporte estándar de JSON llega con SQL:2016. Las otras descripciones son de avances reales de cada versión, pero ninguna incluye JSON: SQL-92 amplió tipos y combinaciones, SQL:1999 añadió disparadores y recursividad, y SQL:2003 añadió XML y funciones de ventana. No confundas XML (2003) con JSON (2016)."
   },
   {
     "id": "T8-MC-04",
@@ -655,31 +655,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿A qué lenguaje pertenece SELECT?",
+    "pregunta": "¿En cuál de estas listas TODAS las sentencias pertenecen al LMD (Lenguaje de Manipulación de Datos)?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "LDD"
+        "texto": "SELECT, INSERT, UPDATE, DROP"
       },
       {
         "letra": "B",
-        "texto": "LMD"
+        "texto": "SELECT, INSERT, DELETE, COMMIT"
       },
       {
         "letra": "C",
-        "texto": "LCD"
+        "texto": "SELECT, INSERT, UPDATE, DELETE"
       },
       {
         "letra": "D",
-        "texto": "Ninguno de ellos"
+        "texto": "INSERT, UPDATE, DELETE, ALTER"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "SELECT se utiliza para consultas y forma parte del LMD."
+    "explicacion": "El LMD consulta y modifica los datos: SELECT, INSERT, UPDATE y DELETE. DROP y ALTER actúan sobre la estructura, por lo que son LDD. COMMIT controla transacciones y pertenece al LCD. Ojo con la pareja DELETE/DROP: DELETE quita filas (LMD), DROP quita objetos (LDD)."
   },
   {
     "id": "T8-MC-05",
@@ -688,31 +688,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué sentencia pertenece al LCD y confirma una transacción?",
+    "pregunta": "Se ejecuta en este orden: INSERT (fila 1); SAVEPOINT s; INSERT (fila 2); ROLLBACK TO s; INSERT (fila 3); COMMIT. ¿Qué filas quedan guardadas?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "ALTER TABLE"
+        "texto": "Solo la fila 3"
       },
       {
         "letra": "B",
-        "texto": "DELETE"
+        "texto": "Las filas 1 y 3"
       },
       {
         "letra": "C",
-        "texto": "COMMIT"
+        "texto": "Las filas 1, 2 y 3"
       },
       {
         "letra": "D",
-        "texto": "CREATE VIEW"
+        "texto": "Ninguna de las tres"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "B"
     ],
-    "explicacion": "COMMIT confirma la transacción actual."
+    "explicacion": "SAVEPOINT marca un punto intermedio. ROLLBACK TO s deshace únicamente lo posterior a la marca (la fila 2) y deja la transacción abierta, con la fila 1 todavía pendiente. Después se inserta la fila 3 y COMMIT confirma las filas 1 y 3. Un ROLLBACK sin TO s sí habría deshecho también la fila 1."
   },
   {
     "id": "T8-MC-06",
@@ -721,31 +721,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué cláusula indica las tablas de las que se obtiene la información?",
+    "pregunta": "SELECT e.nombre, d.nombre FROM empleado e, departamento d; Si empleado tiene 10 filas y departamento 4, ¿qué ocurre?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SELECT"
+        "texto": "Error, porque falta la condición de combinación en WHERE"
       },
       {
         "letra": "B",
-        "texto": "FROM"
+        "texto": "Devuelve 10 filas, usando automáticamente la clave ajena"
       },
       {
         "letra": "C",
-        "texto": "WHERE"
+        "texto": "Devuelve 14 filas, al concatenar las filas de ambas tablas"
       },
       {
         "letra": "D",
-        "texto": "HAVING"
+        "texto": "Devuelve 40 filas, el producto cartesiano de ambas tablas"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "D"
     ],
-    "explicacion": "FROM identifica las tablas de origen."
+    "explicacion": "FROM con varias tablas y sin condición produce el producto cartesiano: 10 × 4 = 40 filas. No es un error de sintaxis y el SGBD no usa las claves ajenas por su cuenta: la condición hay que escribirla (WHERE e.id_dep = d.id o JOIN ... ON). Sumar filas (14) se parecería más a una unión de conjuntos, no a una combinación."
   },
   {
     "id": "T8-MC-07",
@@ -754,31 +754,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué hace DISTINCT?",
+    "pregunta": "Una tabla T(a,b) contiene: (1,'x'), (1,'x'), (1,'y'), (2,'x'), (NULL,'x'), (NULL,'x'). ¿Cuántas filas devuelve SELECT DISTINCT a, b FROM T?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Ordena el resultado"
+        "texto": "3"
       },
       {
         "letra": "B",
-        "texto": "Elimina filas con NULL"
+        "texto": "4"
       },
       {
         "letra": "C",
-        "texto": "Elimina duplicados del resultado"
+        "texto": "5"
       },
       {
         "letra": "D",
-        "texto": "Agrupa filas"
+        "texto": "6"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "B"
     ],
-    "explicacion": "DISTINCT elimina duplicados."
+    "explicacion": "DISTINCT se aplica a la combinación completa de columnas seleccionadas, no solo a la primera. Quedan (1,'x'), (1,'y'), (2,'x') y (NULL,'x'): 4 filas. A efectos de eliminar duplicados, dos NULL se consideran iguales, aunque en una comparación con = el resultado sea desconocido."
   },
   {
     "id": "T8-MC-08",
@@ -787,31 +787,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Si no se indica ASC ni DESC en ORDER BY, ¿qué orden se aplica?",
+    "pregunta": "¿Cómo ordena el resultado la cláusula ORDER BY departamento DESC, salario?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Descendente"
+        "texto": "Por departamento descendente y, dentro de cada departamento, por salario ascendente"
       },
       {
         "letra": "B",
-        "texto": "Aleatorio"
+        "texto": "Por departamento descendente y, dentro de cada departamento, por salario descendente"
       },
       {
         "letra": "C",
-        "texto": "Ascendente"
+        "texto": "Por salario ascendente y, con salarios iguales, por departamento descendente"
       },
       {
         "letra": "D",
-        "texto": "Depende de la clave primaria"
+        "texto": "Por departamento ascendente y, dentro de cada departamento, por salario descendente"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "A"
     ],
-    "explicacion": "El orden por omisión es ASC."
+    "explicacion": "DESC afecta solo a la columna que lo precede. salario no lleva indicación, así que usa el orden por defecto, ASC. La primera columna de la lista es el criterio principal y la segunda solo desempata. Para ordenar ambas en descendente habría que escribir departamento DESC, salario DESC."
   },
   {
     "id": "T8-MC-09",
@@ -820,31 +820,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Según las diapositivas, ¿cómo se consideran los NULL al ordenar?",
+    "pregunta": "Con el criterio de las diapositivas (Oracle), la columna comision vale 100, NULL y 300. ¿Qué orden produce ORDER BY comision DESC?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Como los valores más bajos"
+        "texto": "300, 100, NULL"
       },
       {
         "letra": "B",
-        "texto": "Como los valores más altos"
+        "texto": "100, 300, NULL"
       },
       {
         "letra": "C",
-        "texto": "Siempre se eliminan"
+        "texto": "NULL, 300, 100"
       },
       {
         "letra": "D",
-        "texto": "Como cadenas vacías"
+        "texto": "NULL, 100, 300"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "El material indica que los valores nulos son los más altos."
+    "explicacion": "El material (y Oracle) trata NULL como el valor más alto. En orden ascendente sale al final; en descendente, al principio: NULL, 300, 100. En Oracle puede cambiarse con NULLS FIRST o NULLS LAST. Otros SGBD, como MySQL o SQL Server, lo consideran el valor más bajo."
   },
   {
     "id": "T8-MC-10",
@@ -853,31 +853,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué comodín de LIKE representa exactamente un carácter?",
+    "pregunta": "¿Qué patrón selecciona los códigos que tienen al menos 3 caracteres y cuyo segundo carácter es una A?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "%"
+        "texto": "LIKE '%A_%'"
       },
       {
         "letra": "B",
-        "texto": "_"
+        "texto": "LIKE '_A%'"
       },
       {
         "letra": "C",
-        "texto": "*"
+        "texto": "LIKE '_A_%'"
       },
       {
         "letra": "D",
-        "texto": "?"
+        "texto": "LIKE '%_A_'"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "El guion bajo representa un carácter; % representa cero o más caracteres."
+    "explicacion": "'_A_%' exige: un carácter, una A en segunda posición, otro carácter obligatorio y después cero o más. Así hay como mínimo 3. '_A%' admite códigos de 2 caracteres. '%A_%' permite la A en cualquier posición que tenga algo detrás. '%_A_' obliga a que la A sea la penúltima."
   },
   {
     "id": "T8-MC-11",
@@ -886,31 +886,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué representa el comodín % en LIKE?",
+    "pregunta": "¿Cuál de estos valores NO cumple la condición nombre LIKE 'M%a_'?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Exactamente un carácter"
+        "texto": "'Marta'"
       },
       {
         "letra": "B",
-        "texto": "Uno o más caracteres obligatoriamente"
+        "texto": "'Mar'"
       },
       {
         "letra": "C",
-        "texto": "Cero o más caracteres"
+        "texto": "'Manual'"
       },
       {
         "letra": "D",
-        "texto": "Solo dígitos"
+        "texto": "'Matías'"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "A"
     ],
-    "explicacion": "% sustituye a n caracteres, pudiendo ser n igual a cero."
+    "explicacion": "El patrón pide: empezar por M, cualquier secuencia (incluso vacía), una 'a' y exactamente un carácter final. Es decir, la penúltima letra debe ser 'a'. En 'Mar' la penúltima es 'a'; en 'Matías' también es 'a' (la última a, sin tilde, seguida de s). En 'Manual' la penúltima es 'a'. En 'Marta' la penúltima es 't', así que es la única que no cumple."
   },
   {
     "id": "T8-MC-12",
@@ -919,31 +919,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué operador comprueba si un valor está dentro de un conjunto?",
+    "pregunta": "La subconsulta (SELECT mentor FROM medico) devuelve los valores 1, 2 y NULL. ¿Qué devuelve SELECT * FROM medico WHERE id NOT IN (SELECT mentor FROM medico)?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "BETWEEN"
+        "texto": "Los médicos cuyo id no es 1 ni 2"
       },
       {
         "letra": "B",
-        "texto": "IN"
+        "texto": "Ninguna fila"
       },
       {
         "letra": "C",
-        "texto": "LIKE"
+        "texto": "Solo los médicos cuyo id es NULL"
       },
       {
         "letra": "D",
-        "texto": "EXISTS"
+        "texto": "Un error porque la subconsulta contiene NULL"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "IN comprueba la pertenencia a una lista de valores."
+    "explicacion": "NOT IN equivale a id <> 1 AND id <> 2 AND id <> NULL. La última comparación es siempre desconocida, así que el AND nunca llega a ser verdadero y no se devuelve ninguna fila. No hay error. Se evita añadiendo WHERE mentor IS NOT NULL en la subconsulta o usando NOT EXISTS."
   },
   {
     "id": "T8-MC-13",
@@ -952,31 +952,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué condición comprueba correctamente si una columna no tiene valor nulo?",
+    "pregunta": "Una columna bonus vale 0, 50 y NULL (una fila cada uno). ¿Cuántas filas devuelve WHERE bonus <> 50 OR bonus IS NULL?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "columna = NULL"
+        "texto": "0"
       },
       {
         "letra": "B",
-        "texto": "columna <> NULL"
+        "texto": "1"
       },
       {
         "letra": "C",
-        "texto": "columna IS NOT NULL"
+        "texto": "2"
       },
       {
         "letra": "D",
-        "texto": "NOT NULL(columna)"
+        "texto": "3"
       }
     ],
     "respuestas_correctas": [
       "C"
     ],
-    "explicacion": "Los valores nulos se comprueban con IS NULL o IS NOT NULL."
+    "explicacion": "Para 0: 0 <> 50 es verdadero. Para 50: falso, y además no es NULL. Para NULL: NULL <> 50 es desconocido, pero bonus IS NULL es verdadero. Resultado: 2 filas. Sin la parte IS NULL solo saldría la fila con 0."
   },
   {
     "id": "T8-MC-14",
@@ -985,31 +985,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué operador lógico tiene prioridad sobre OR según el tema?",
+    "pregunta": "¿Qué selecciona WHERE ciudad = 'Madrid' OR ciudad = 'Móstoles' AND salario > 3000?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "AND"
+        "texto": "Los de Madrid o Móstoles que, en ambos casos, cobran más de 3000"
       },
       {
         "letra": "B",
-        "texto": "NOT NULL"
+        "texto": "Todos los de Madrid, y los de Móstoles que cobran más de 3000"
       },
       {
         "letra": "C",
-        "texto": "LIKE"
+        "texto": "Todos los de Móstoles, y los de Madrid que cobran más de 3000"
       },
       {
         "letra": "D",
-        "texto": "IN"
+        "texto": "Los de Madrid y Móstoles, sin que el salario influya en el resultado"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": "El material destaca que primero se evalúan condiciones con AND y después OR."
+    "explicacion": "AND se evalúa antes que OR, así que la condición es ciudad = 'Madrid' OR (ciudad = 'Móstoles' AND salario > 3000). El filtro de salario solo afecta a Móstoles. Para exigirlo en las dos ciudades hay que escribir paréntesis: (ciudad = 'Madrid' OR ciudad = 'Móstoles') AND salario > 3000."
   },
   {
     "id": "T8-MC-15",
@@ -1018,31 +1018,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué función cuenta todas las filas, incluso si hay valores nulos en columnas?",
+    "pregunta": "Una tabla tiene 5 filas y la columna comision vale 10, 10, NULL, 20, NULL. ¿Qué devuelven COUNT(*), COUNT(comision) y COUNT(DISTINCT comision), en ese orden?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "COUNT(columna)"
+        "texto": "5, 3, 2"
       },
       {
         "letra": "B",
-        "texto": "COUNT(*)"
+        "texto": "5, 5, 3"
       },
       {
         "letra": "C",
-        "texto": "SUM(*)"
+        "texto": "3, 3, 2"
       },
       {
         "letra": "D",
-        "texto": "AVG(*)"
+        "texto": "5, 3, 3"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": "COUNT(*) cuenta filas; COUNT(columna) no cuenta los NULL de esa columna."
+    "explicacion": "COUNT(*) cuenta filas: 5. COUNT(comision) cuenta los valores no nulos: 10, 10 y 20, es decir 3. COUNT(DISTINCT comision) cuenta valores distintos no nulos: 10 y 20, es decir 2. NULL no se cuenta como un valor distinto más."
   },
   {
     "id": "T8-MC-16",
@@ -1051,31 +1051,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué función de agrupación calcula la media?",
+    "pregunta": "La columna nota vale 6, NULL y 9. ¿Qué devuelven AVG(nota) y SUM(nota)/COUNT(*)?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SUM"
+        "texto": "5 y 5"
       },
       {
         "letra": "B",
-        "texto": "MAX"
+        "texto": "7,5 y 7,5"
       },
       {
         "letra": "C",
-        "texto": "AVG"
+        "texto": "5 y 7,5"
       },
       {
         "letra": "D",
-        "texto": "COUNT"
+        "texto": "7,5 y 5"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "D"
     ],
-    "explicacion": "AVG calcula el promedio e ignora valores NULL."
+    "explicacion": "AVG ignora los NULL: (6 + 9) / 2 = 7,5. SUM también los ignora y da 15, pero COUNT(*) cuenta las 3 filas: 15 / 3 = 5. Si se quiere que el nulo cuente como cero, se puede usar AVG(NVL(nota, 0)) en Oracle."
   },
   {
     "id": "T8-MC-17",
@@ -1084,31 +1084,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué cláusula filtra filas antes de agrupar?",
+    "pregunta": "Se quieren los departamentos con más de 3 empleados, contando solo a quienes cobran más de 2000. ¿Qué consulta es correcta?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "HAVING"
+        "texto": "SELECT dep FROM emp WHERE salario > 2000 AND COUNT(*) > 3 GROUP BY dep"
       },
       {
         "letra": "B",
-        "texto": "WHERE"
+        "texto": "SELECT dep FROM emp GROUP BY dep HAVING salario > 2000 AND COUNT(*) > 3"
       },
       {
         "letra": "C",
-        "texto": "ORDER BY"
+        "texto": "SELECT dep FROM emp WHERE salario > 2000 GROUP BY dep HAVING COUNT(*) > 3"
       },
       {
         "letra": "D",
-        "texto": "DISTINCT"
+        "texto": "SELECT dep FROM emp GROUP BY dep WHERE salario > 2000 HAVING COUNT(*) > 3"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "WHERE aplica la condición a las filas antes de GROUP BY."
+    "explicacion": "La condición sobre cada fila (salario) va en WHERE, antes de agrupar. La condición sobre el grupo (COUNT) va en HAVING. COUNT no puede ir en WHERE; salario no puede usarse suelto en HAVING porque no está en GROUP BY ni en una función de grupo; y WHERE nunca se escribe después de GROUP BY."
   },
   {
     "id": "T8-MC-18",
@@ -1117,31 +1117,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué cláusula filtra grupos después de GROUP BY?",
+    "pregunta": "Con SELECT dep, AVG(salario) FROM emp GROUP BY dep, ¿cuál de estas condiciones se puede añadir en HAVING sin error?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "WHERE"
+        "texto": "HAVING MAX(salario) > 5000"
       },
       {
         "letra": "B",
-        "texto": "FROM"
+        "texto": "HAVING salario > 5000"
       },
       {
         "letra": "C",
-        "texto": "HAVING"
+        "texto": "HAVING nombre = 'Ana'"
       },
       {
         "letra": "D",
-        "texto": "ON"
+        "texto": "HAVING AVG(MAX(salario)) > 5000"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "A"
     ],
-    "explicacion": "HAVING establece condiciones sobre grupos."
+    "explicacion": "HAVING puede usar columnas de GROUP BY o funciones de grupo, aunque esa función no aparezca en SELECT. salario y nombre tienen un valor distinto en cada fila del grupo, así que no pueden usarse sueltos. Tampoco se pueden anidar funciones de grupo en HAVING de esta forma."
   },
   {
     "id": "T8-MC-19",
@@ -1150,31 +1150,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Cuál es el orden lógico de ejecución presentado en el tema?",
+    "pregunta": "¿Qué consulta falla porque el alias se usa antes de haber sido definido según el orden lógico de ejecución?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SELECT, FROM, WHERE, HAVING, GROUP BY, ORDER BY"
+        "texto": "SELECT sal*12 AS anual FROM emp ORDER BY anual"
       },
       {
         "letra": "B",
-        "texto": "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+        "texto": "SELECT sal*12 AS anual FROM emp WHERE anual > 30000"
       },
       {
         "letra": "C",
-        "texto": "FROM, SELECT, ORDER BY, WHERE, GROUP BY, HAVING"
+        "texto": "SELECT e.sal FROM emp e WHERE e.sal > 3000"
       },
       {
         "letra": "D",
-        "texto": "WHERE, FROM, SELECT, GROUP BY, ORDER BY, HAVING"
+        "texto": "SELECT sal*12 AS anual FROM emp WHERE sal*12 > 30000"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "El orden indicado es FROM, WHERE, GROUP BY, HAVING, SELECT y ORDER BY."
+    "explicacion": "El orden lógico es FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. El alias de columna nace en SELECT: WHERE se evalúa antes y no lo conoce, mientras que ORDER BY se evalúa después y sí puede usarlo. El alias de tabla (e) se define en FROM, el primer paso, por lo que sirve en WHERE."
   },
   {
     "id": "T8-MC-20",
@@ -1183,31 +1183,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué operador de conjuntos elimina duplicados por defecto?",
+    "pregunta": "A devuelve los valores 1, 1, 2 y B devuelve 2, 3, 3. ¿Cuántas filas producen A UNION B y A UNION ALL B?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "UNION ALL"
+        "texto": "6 y 6"
       },
       {
         "letra": "B",
-        "texto": "UNION"
+        "texto": "3 y 5"
       },
       {
         "letra": "C",
-        "texto": "CROSS JOIN"
+        "texto": "4 y 6"
       },
       {
         "letra": "D",
-        "texto": "MINUS ALL"
+        "texto": "3 y 6"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "D"
     ],
-    "explicacion": "UNION elimina duplicados; UNION ALL los conserva."
+    "explicacion": "UNION elimina todos los duplicados, incluidos los que ya había dentro de una misma consulta: quedan 1, 2 y 3 (3 filas). UNION ALL concatena sin eliminar nada: 3 + 3 = 6 filas."
   },
   {
     "id": "T8-MC-21",
@@ -1216,31 +1216,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "En Oracle, ¿qué operador se utiliza en el tema para expresar la diferencia de conjuntos?",
+    "pregunta": "En Oracle, A = {1, 2, 2, 3} y B = {3, 4}. ¿Qué devuelve SELECT de A MINUS SELECT de B?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "EXCEPT"
+        "texto": "1, 2, 2"
       },
       {
         "letra": "B",
-        "texto": "MINUS"
+        "texto": "1, 2"
       },
       {
         "letra": "C",
-        "texto": "DIFFERENCE"
+        "texto": "4"
       },
       {
         "letra": "D",
-        "texto": "NOT IN"
+        "texto": "1, 2, 4"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "Las diapositivas indican que EXCEPT se expresa como MINUS en Oracle."
+    "explicacion": "MINUS devuelve las filas de la primera consulta que no están en la segunda y elimina duplicados: 1 y 2. No es conmutativo: B MINUS A daría 4. La opción 1, 2, 4 sería la diferencia simétrica, que no es lo que calcula MINUS."
   },
   {
     "id": "T8-MC-22",
@@ -1249,31 +1249,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué tipo de JOIN conserva todas las filas de la tabla izquierda?",
+    "pregunta": "Se quiere listar TODOS los clientes y, si existen, sus pedidos de 2025. ¿Qué consulta lo consigue?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "INNER JOIN"
+        "texto": "SELECT * FROM cliente c LEFT JOIN pedido p ON c.id = p.cliente WHERE p.anio = 2025"
       },
       {
         "letra": "B",
-        "texto": "RIGHT OUTER JOIN"
+        "texto": "SELECT * FROM cliente c INNER JOIN pedido p ON c.id = p.cliente AND p.anio = 2025"
       },
       {
         "letra": "C",
-        "texto": "LEFT OUTER JOIN"
+        "texto": "SELECT * FROM cliente c LEFT JOIN pedido p ON c.id = p.cliente AND p.anio = 2025"
       },
       {
         "letra": "D",
-        "texto": "CROSS JOIN"
+        "texto": "SELECT * FROM cliente c RIGHT JOIN pedido p ON c.id = p.cliente AND p.anio = 2025"
       }
     ],
     "respuestas_correctas": [
       "C"
     ],
-    "explicacion": "LEFT OUTER JOIN conserva todas las filas de la tabla izquierda."
+    "explicacion": "Con la condición del año en ON, se filtran los pedidos antes de rellenar con NULL, y todos los clientes se conservan. Si se pone en WHERE, las filas rellenadas tienen p.anio NULL y se eliminan, con lo que el LEFT JOIN se comporta como un INNER. RIGHT JOIN conservaría todos los pedidos, no todos los clientes."
   },
   {
     "id": "T8-MC-23",
@@ -1282,31 +1282,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué tipo de JOIN combina cada fila de una tabla con cada fila de la otra?",
+    "pregunta": "A tiene 8 filas y B tiene 5. ¿Cuál es el mínimo y el máximo de filas que puede devolver A LEFT OUTER JOIN B ON (condición cualquiera)?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "NATURAL JOIN"
+        "texto": "Mínimo 8 y máximo 40"
       },
       {
         "letra": "B",
-        "texto": "CROSS JOIN"
+        "texto": "Mínimo 0 y máximo 40"
       },
       {
         "letra": "C",
-        "texto": "INNER JOIN"
+        "texto": "Mínimo 5 y máximo 8"
       },
       {
         "letra": "D",
-        "texto": "LEFT JOIN"
+        "texto": "Mínimo 8 y máximo 13"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": "CROSS JOIN produce el producto cartesiano."
+    "explicacion": "LEFT OUTER JOIN conserva cada fila de A al menos una vez, así que el mínimo es 8. Si la condición se cumple para todos los pares, cada fila de A se combina con las 5 de B: 40. Que sea LEFT no limita el resultado a 8, porque una fila puede tener varias correspondencias."
   },
   {
     "id": "T8-MC-24",
@@ -1315,31 +1315,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿En qué se basa NATURAL JOIN?",
+    "pregunta": "empleado(id, nombre, id_dep) y departamento(id_dep, nombre, sede). ¿Sobre qué condición combina empleado NATURAL JOIN departamento?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "En la clave primaria siempre"
+        "texto": "Solo sobre id_dep, porque es la clave ajena"
       },
       {
         "letra": "B",
-        "texto": "En columnas que tienen el mismo nombre"
+        "texto": "Sobre id_dep y también sobre nombre"
       },
       {
         "letra": "C",
-        "texto": "En columnas con valores NULL"
+        "texto": "Sobre id = id_dep, por ser las claves"
       },
       {
         "letra": "D",
-        "texto": "En el orden físico de las columnas"
+        "texto": "Sobre ninguna, al ser un producto cartesiano"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "NATURAL JOIN utiliza las columnas con nombres coincidentes."
+    "explicacion": "NATURAL JOIN iguala TODAS las columnas que comparten nombre, sin mirar claves: aquí id_dep y nombre. Solo saldrían empleados que se llamen igual que su departamento. Es el riesgo de NATURAL JOIN; con JOIN ... USING (id_dep) se indica expresamente la columna."
   },
   {
     "id": "T8-MC-25",
@@ -1348,31 +1348,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué predicado es verdadero si la subconsulta devuelve al menos una fila?",
+    "pregunta": "¿Qué devuelve SELECT d.nombre FROM dep d WHERE NOT EXISTS (SELECT * FROM emp e WHERE e.id_dep = d.id)?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "ALL"
+        "texto": "Los departamentos que tienen exactamente un empleado"
       },
       {
         "letra": "B",
-        "texto": "ANY"
+        "texto": "Los departamentos cuyos empleados tienen id_dep nulo"
       },
       {
         "letra": "C",
-        "texto": "EXISTS"
+        "texto": "Todos los departamentos, si alguno carece de empleados"
       },
       {
         "letra": "D",
-        "texto": "BETWEEN"
+        "texto": "Los departamentos que no tienen ningún empleado"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "D"
     ],
-    "explicacion": "EXISTS es cierto si la subconsulta devuelve alguna fila."
+    "explicacion": "La subconsulta es correlacionada: se evalúa para cada departamento. NOT EXISTS es verdadero cuando no devuelve ninguna fila, es decir, cuando no hay empleados con ese id_dep. Los empleados con id_dep nulo no coinciden con ningún departamento. El filtro es por fila, no global."
   },
   {
     "id": "T8-MC-26",
@@ -1381,31 +1381,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué significa ALL en una comparación con subconsulta?",
+    "pregunta": "La subconsulta de salario > ALL (SELECT salario FROM emp WHERE dep = 99) no devuelve ninguna fila. ¿Qué filas cumplen la condición?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "La comparación debe ser cierta para todos los valores devueltos"
+        "texto": "Ninguna, porque no hay con qué comparar"
       },
       {
         "letra": "B",
-        "texto": "Debe ser cierta para al menos un valor"
+        "texto": "Todas las filas evaluadas"
       },
       {
         "letra": "C",
-        "texto": "La subconsulta debe devolver una sola fila"
+        "texto": "Solo las que tienen salario NULL"
       },
       {
         "letra": "D",
-        "texto": "La subconsulta no puede devolver NULL"
+        "texto": "Ninguna, y además se produce un error"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": "ALL exige que la comparación sea cierta para todos los valores."
+    "explicacion": "Sobre un conjunto vacío, ALL es verdadero: no existe ningún valor que incumpla la comparación. Con ANY ocurriría lo contrario (falso). En cambio, salario > (SELECT MAX(salario) ... WHERE dep = 99) no devolvería filas, porque MAX sobre vacío es NULL: por eso ALL y MAX no siempre son equivalentes."
   },
   {
     "id": "T8-MC-27",
@@ -1414,31 +1414,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué sentencia añade filas a una tabla?",
+    "pregunta": "Se quiere copiar en historico(id, nombre) todos los empleados dados de baja. ¿Qué sentencia es correcta?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "UPDATE"
+        "texto": "INSERT INTO historico VALUES (SELECT id, nombre FROM emp WHERE baja = 'S')"
       },
       {
         "letra": "B",
-        "texto": "INSERT INTO"
+        "texto": "UPDATE historico SET (SELECT id, nombre FROM emp WHERE baja = 'S')"
       },
       {
         "letra": "C",
-        "texto": "ALTER TABLE"
+        "texto": "INSERT INTO historico (id, nombre) SELECT id, nombre FROM emp WHERE baja = 'S'"
       },
       {
         "letra": "D",
-        "texto": "COMMIT"
+        "texto": "INSERT INTO historico SELECT * INTO emp WHERE baja = 'S'"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "INSERT INTO realiza altas."
+    "explicacion": "Para insertar varias filas obtenidas de una consulta se usa INSERT INTO tabla (columnas) SELECT ..., sin la palabra VALUES. VALUES se usa para dar los valores de una fila concreta. UPDATE modifica filas existentes, no añade. El número y el tipo de las columnas del SELECT deben corresponder."
   },
   {
     "id": "T8-MC-28",
@@ -1447,31 +1447,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué ocurre con DELETE FROM tabla sin WHERE?",
+    "pregunta": "En Oracle: DELETE FROM emp; (sin COMMIT) seguido de ROLLBACK; ¿Cuál es el estado final si no hay autocommit?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Se borra la tabla y su estructura"
+        "texto": "La tabla conserva sus filas, porque DELETE se puede deshacer"
       },
       {
         "letra": "B",
-        "texto": "Se borran todas las filas de la tabla"
+        "texto": "La tabla queda vacía, porque DELETE sin WHERE confirma solo"
       },
       {
         "letra": "C",
-        "texto": "Se borra solo la clave primaria"
+        "texto": "La tabla desaparece, porque se ha borrado todo su contenido"
       },
       {
         "letra": "D",
-        "texto": "No se ejecuta"
+        "texto": "La tabla queda sin filas ni restricciones, pero con sus columnas"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": "Sin WHERE, DELETE elimina todas las filas, no la estructura de la tabla."
+    "explicacion": "DELETE es LMD: sus cambios quedan pendientes hasta COMMIT y ROLLBACK los deshace, aunque no tenga WHERE. No borra la estructura ni las restricciones. Lo que confirma implícitamente en Oracle es el LDD (por ejemplo, DROP o TRUNCATE)."
   },
   {
     "id": "T8-MC-29",
@@ -1480,31 +1480,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué sentencia modifica valores de filas existentes?",
+    "pregunta": "Dos filas tienen (sal, bono): (1000, 100) y (2000, 200). Se ejecuta UPDATE emp SET sal = sal + 500, bono = sal * 0.1. ¿Cómo queda la primera fila?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "UPDATE"
+        "texto": "sal = 1500, bono = 150"
       },
       {
         "letra": "B",
-        "texto": "DROP"
+        "texto": "sal = 1500, bono = 100"
       },
       {
         "letra": "C",
-        "texto": "CREATE"
+        "texto": "sal = 1000, bono = 100"
       },
       {
         "letra": "D",
-        "texto": "GRANT"
+        "texto": "sal = 1500, bono = 50"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": "UPDATE modifica columnas de las filas que cumplen la condición."
+    "explicacion": "En SQL estándar y en Oracle, todas las expresiones de SET se calculan con los valores anteriores de la fila. sal pasa a 1500, pero bono se calcula con el sal antiguo: 1000 × 0,1 = 100. Sin WHERE, el cambio se aplica a las dos filas. (MySQL es una excepción y evalúa de izquierda a derecha.)"
   },
   {
     "id": "T8-MC-30",
@@ -1513,31 +1513,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué instrucción se utiliza para añadir una columna a una tabla existente?",
+    "pregunta": "Una tabla emp ya tiene filas. ¿Qué sentencia falla en Oracle precisamente por ese motivo?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "ALTER TABLE ... ADD"
+        "texto": "ALTER TABLE emp ADD telefono VARCHAR2(15)"
       },
       {
         "letra": "B",
-        "texto": "UPDATE ... ADD"
+        "texto": "ALTER TABLE emp ADD activo CHAR(1) DEFAULT 'S' NOT NULL"
       },
       {
         "letra": "C",
-        "texto": "INSERT INTO ... COLUMN"
+        "texto": "ALTER TABLE emp ADD dni VARCHAR2(9) NOT NULL"
       },
       {
         "letra": "D",
-        "texto": "CREATE VIEW ... ADD"
+        "texto": "ALTER TABLE emp ADD alta DATE DEFAULT SYSDATE"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "C"
     ],
-    "explicacion": "ALTER TABLE permite modificar la estructura; ADD añade columnas."
+    "explicacion": "Al añadir una columna, las filas existentes toman NULL si no hay DEFAULT. Exigir NOT NULL sin DEFAULT es contradictorio y falla. Con DEFAULT, las filas reciben ese valor y la restricción se cumple. Las columnas opcionales se añaden sin problema."
   },
   {
     "id": "T8-MC-31",
@@ -1546,31 +1546,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué restricción impide que una columna acepte valores nulos?",
+    "pregunta": "Columna edad NUMBER CHECK (edad >= 18). ¿Qué ocurre al insertar un NULL en ella?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "UNIQUE"
+        "texto": "Se rechaza, porque NULL no es mayor o igual que 18"
       },
       {
         "letra": "B",
-        "texto": "CHECK"
+        "texto": "Se inserta, porque el CHECK solo rechaza cuando es falso"
       },
       {
         "letra": "C",
-        "texto": "NOT NULL"
+        "texto": "Se inserta un 18, que es el mínimo que admite el CHECK"
       },
       {
         "letra": "D",
-        "texto": "DEFAULT"
+        "texto": "Se rechaza, porque CHECK implica también NOT NULL"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "B"
     ],
-    "explicacion": "NOT NULL prohíbe valores nulos."
+    "explicacion": "NULL >= 18 se evalúa como desconocido, y una restricción CHECK solo se incumple cuando el resultado es falso. Por eso el NULL se acepta. Para impedirlo hay que añadir NOT NULL. CHECK no asigna valores: de eso se encarga DEFAULT."
   },
   {
     "id": "T8-MC-32",
@@ -1579,31 +1579,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué restricción identifica de forma única cada fila y no admite NULL?",
+    "pregunta": "Una tabla declara PRIMARY KEY (curso, alumno). ¿Cuál de estas afirmaciones es correcta?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "PRIMARY KEY"
+        "texto": "curso no se puede repetir y alumno tampoco"
       },
       {
         "letra": "B",
-        "texto": "DEFAULT"
+        "texto": "curso puede ser nulo si alumno tiene un valor"
       },
       {
         "letra": "C",
-        "texto": "CHECK"
+        "texto": "La pareja no se repite y ninguna de las dos es nula"
       },
       {
         "letra": "D",
-        "texto": "FOREIGN KEY"
+        "texto": "Se crean dos claves primarias independientes"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "C"
     ],
-    "explicacion": "La clave primaria identifica cada fila y no puede contener NULL."
+    "explicacion": "Es una única clave primaria compuesta. La unicidad se exige a la combinación: un mismo curso puede aparecer con varios alumnos y viceversa. Por integridad de entidad, ningún atributo de la clave puede ser nulo. Una tabla solo puede tener una clave primaria."
   },
   {
     "id": "T8-MC-33",
@@ -1612,31 +1612,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué restricción establece una referencia a otra tabla?",
+    "pregunta": "emp.id_dep es clave ajena hacia dep.id y admite nulos. ¿Qué inserción en emp viola la integridad referencial?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "CHECK"
+        "texto": "Una con id_dep = NULL"
       },
       {
         "letra": "B",
-        "texto": "FOREIGN KEY"
+        "texto": "Una con un id_dep que ya usan otros empleados"
       },
       {
         "letra": "C",
-        "texto": "UNIQUE"
+        "texto": "Una con el id_dep de un departamento sin empleados"
       },
       {
         "letra": "D",
-        "texto": "DEFAULT"
+        "texto": "Una con id_dep = 99 cuando no existe el departamento 99"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "D"
     ],
-    "explicacion": "FOREIGN KEY define una clave ajena que referencia otra tabla."
+    "explicacion": "Una clave ajena debe ser nula o coincidir con un valor existente de la clave referenciada. Por eso NULL es válido aquí, repetir valores es normal (muchos empleados por departamento) y da igual que el departamento estuviera vacío. Solo falla la referencia a un valor inexistente."
   },
   {
     "id": "T8-MC-34",
@@ -1645,31 +1645,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué acción referencial propaga el borrado a las filas dependientes?",
+    "pregunta": "A referencia a B con ON DELETE CASCADE, y B referencia a C con ON DELETE CASCADE. Se borra una fila de C. ¿Qué ocurre?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SET NULL"
+        "texto": "Se borran las filas de B que la referencian y las de A que referencian a esas"
       },
       {
         "letra": "B",
-        "texto": "NO ACTION"
+        "texto": "Se borran las filas de B que la referencian y las de A quedan sin cambios"
       },
       {
         "letra": "C",
-        "texto": "CASCADE"
+        "texto": "Se impide el borrado porque la cascada solo admite un nivel de profundidad"
       },
       {
         "letra": "D",
-        "texto": "DEFAULT"
+        "texto": "Se borran las tres tablas completas junto con sus definiciones"
       }
     ],
     "respuestas_correctas": [
-      "C"
+      "A"
     ],
-    "explicacion": "ON DELETE CASCADE propaga el borrado a las filas relacionadas."
+    "explicacion": "La cascada se propaga en cadena: al borrarse una fila de B por CASCADE, se aplica a su vez la regla de A. Solo se borran las filas relacionadas, no tablas enteras. La propagación va de la tabla referenciada a las que la referencian, nunca al revés."
   },
   {
     "id": "T8-MC-35",
@@ -1678,31 +1678,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué acción referencial coloca a NULL la clave ajena al borrar la fila referenciada?",
+    "pregunta": "id_jefe es clave ajena declarada NOT NULL y con ON DELETE SET NULL. ¿Qué pasa al borrar un jefe que tiene subordinados?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SET NULL"
+        "texto": "Se borran en cascada todos sus subordinados"
       },
       {
         "letra": "B",
-        "texto": "CASCADE"
+        "texto": "El borrado falla, porque id_jefe no puede quedar nulo"
       },
       {
         "letra": "C",
-        "texto": "SET DEFAULT"
+        "texto": "Los subordinados conservan el id del jefe borrado"
       },
       {
         "letra": "D",
-        "texto": "COMMIT"
+        "texto": "id_jefe queda nulo, ya que la acción anula NOT NULL"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": "ON DELETE SET NULL establece a NULL la clave ajena dependiente."
+    "explicacion": "SET NULL intenta poner la clave ajena a NULL, pero eso viola la restricción NOT NULL, así que la operación se rechaza. Una acción referencial no desactiva otras restricciones. Tampoco se convierte en CASCADE ni deja referencias colgantes."
   },
   {
     "id": "T8-MC-36",
@@ -1711,31 +1711,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Cuál es la función de CREATE VIEW?",
+    "pregunta": "CREATE VIEW caros AS SELECT * FROM producto WHERE precio > 100; Después se inserta en producto una fila con precio 500. ¿Qué muestra SELECT * FROM caros?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Crear una vista definida por una consulta"
+        "texto": "Solo las filas que había al crear la vista"
       },
       {
         "letra": "B",
-        "texto": "Crear un índice físico"
+        "texto": "Las filas anteriores y la nueva, tras recrear la vista"
       },
       {
         "letra": "C",
-        "texto": "Insertar una fila"
+        "texto": "Las filas que cumplen ahora la condición, incluida la nueva"
       },
       {
         "letra": "D",
-        "texto": "Confirmar una transacción"
+        "texto": "Las filas anteriores, hasta que se ejecute un ALTER VIEW"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "C"
     ],
-    "explicacion": "CREATE VIEW define una vista a partir de una consulta SELECT."
+    "explicacion": "Una vista normal no guarda datos: guarda la consulta. Cada vez que se usa, se evalúa sobre el contenido actual de las tablas base, por lo que la fila nueva aparece sin recrear ni modificar nada. Distinto es el caso de una vista materializada, que sí almacena resultados."
   },
   {
     "id": "T8-MC-37",
@@ -1744,31 +1744,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué sentencia permite crear un índice?",
+    "pregunta": "¿En qué situación es más probable que un índice sobre una columna resulte beneficioso?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "CREATE INDEX"
+        "texto": "Tabla grande, consultada a menudo por un valor muy selectivo de esa columna"
       },
       {
         "letra": "B",
-        "texto": "CREATE ASSERTION"
+        "texto": "Tabla pequeña, consultada casi siempre por completo y sin filtros"
       },
       {
         "letra": "C",
-        "texto": "ALTER VIEW"
+        "texto": "Columna con solo dos valores en una tabla que se actualiza sin parar"
       },
       {
         "letra": "D",
-        "texto": "GRANT INDEX"
+        "texto": "Columna que se modifica constantemente y que nunca se usa al buscar"
       }
     ],
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": "CREATE INDEX crea un índice sobre una o varias columnas."
+    "explicacion": "Un índice acelera las búsquedas que devuelven pocas filas de una tabla grande. Tiene un coste: ocupa espacio y hay que mantenerlo en cada INSERT, UPDATE o DELETE. En tablas pequeñas, lecturas completas, columnas poco selectivas o que nunca se filtran, ese coste normalmente no compensa. El índice se crea con CREATE INDEX."
   },
   {
     "id": "T8-MC-38",
@@ -1777,31 +1777,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué comando permite consultar la estructura de una tabla en Oracle, según el tema?",
+    "pregunta": "En Oracle, ¿cuál es la diferencia entre DESC emp y SELECT * FROM emp ORDER BY sal DESC?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "SHOW TABLE"
+        "texto": "Ambos usan DESC para ordenar, pero el primero ordena por la clave primaria"
       },
       {
         "letra": "B",
-        "texto": "DESC nombre_tabla"
+        "texto": "El primero muestra la estructura de emp; el segundo ordena las filas de mayor a menor"
       },
       {
         "letra": "C",
-        "texto": "SELECT STRUCTURE"
+        "texto": "El primero muestra las filas al revés; el segundo muestra la estructura de sal"
       },
       {
         "letra": "D",
-        "texto": "DESCRIBE DATABASE"
+        "texto": "El primero elimina emp de la memoria; el segundo la ordena de menor a mayor"
       }
     ],
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "DESC o DESCRIBE muestra la estructura de la tabla."
+    "explicacion": "DESC (o DESCRIBE) como comando muestra la estructura de la tabla: columnas, tipos y si admiten nulos. Dentro de ORDER BY, DESC significa orden descendente. Es la misma abreviatura con dos significados según el contexto."
   },
   {
     "id": "T8-MC-39",
@@ -1810,13 +1810,13 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué propiedad ACID garantiza que una transacción se ejecuta completamente o se deshace completamente?",
+    "pregunta": "Una transferencia resta 100 de una cuenta y el sistema cae antes de sumarlos en la otra y antes de COMMIT. Al recuperarse, la resta se ha deshecho. ¿Qué propiedad ACID se ha aplicado principalmente?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Consistencia"
+        "texto": "Durabilidad"
       },
       {
         "letra": "B",
@@ -1824,7 +1824,7 @@
       },
       {
         "letra": "C",
-        "texto": "Durabilidad"
+        "texto": "Consistencia"
       },
       {
         "letra": "D",
@@ -1834,7 +1834,7 @@
     "respuestas_correctas": [
       "D"
     ],
-    "explicacion": "Atomicidad significa todo o nada."
+    "explicacion": "Atomicidad: la transacción se ejecuta entera o no se ejecuta. Como no llegó a confirmarse, se deshace la parte realizada. La consistencia se beneficia de ello, pero la propiedad que impone el 'todo o nada' es la atomicidad. Durabilidad solo protege cambios ya confirmados, y aislamiento trata de la concurrencia."
   },
   {
     "id": "T8-MC-40",
@@ -1843,7 +1843,7 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué propiedad ACID garantiza que los cambios confirmados perduren?",
+    "pregunta": "Mientras la transacción T1 modifica un saldo sin confirmar, T2 no ve ese valor intermedio. ¿Qué propiedad ACID describe esto?",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -1857,17 +1857,17 @@
       },
       {
         "letra": "C",
-        "texto": "Consistencia"
+        "texto": "Atomicidad"
       },
       {
         "letra": "D",
-        "texto": "Atomicidad"
+        "texto": "Consistencia"
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": "Durabilidad asegura la persistencia de los cambios confirmados."
+    "explicacion": "El aislamiento evita que las transacciones concurrentes interfieran entre sí, por ejemplo leyendo datos sin confirmar. Durabilidad trata de que lo confirmado sobreviva a fallos; atomicidad, del todo o nada; consistencia, de pasar de un estado válido a otro respetando las restricciones."
   },
   {
     "id": "T8-MC-41",
@@ -1876,31 +1876,31 @@
     "tipo": "test",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "¿Qué hace ROLLBACK?",
+    "pregunta": "En Oracle: INSERT (fila 1); CREATE TABLE aux (x NUMBER); INSERT (fila 2); ROLLBACK. ¿Qué filas insertadas permanecen?",
     "imagen": "",
     "codigo": "",
     "opciones": [
       {
         "letra": "A",
-        "texto": "Confirma los cambios"
+        "texto": "Ninguna"
       },
       {
         "letra": "B",
-        "texto": "Deshace la transacción hasta el último COMMIT"
+        "texto": "Solo la fila 2"
       },
       {
         "letra": "C",
-        "texto": "Elimina la tabla"
+        "texto": "Solo la fila 1"
       },
       {
         "letra": "D",
-        "texto": "Crea una nueva transacción confirmada"
+        "texto": "Las filas 1 y 2"
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "C"
     ],
-    "explicacion": "ROLLBACK deshace la transacción actual hasta el último COMMIT."
+    "explicacion": "En Oracle una sentencia LDD como CREATE TABLE ejecuta un COMMIT implícito, que confirma la fila 1. La fila 2 pertenece a una transacción nueva y ROLLBACK la deshace. Por eso conviene no mezclar LDD dentro de una transacción de datos."
   },
   {
     "id": "T8-VF-EX-23",
@@ -1909,7 +1909,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: SQL permite realizar consultas interactivas y también se utiliza en definición y manipulación de datos.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Como SQL es declarativo, solo sirve para consultar: definir tablas o modificar datos requiere otro lenguaje.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -1923,9 +1923,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "SQL cubre consulta, manipulación (LMD), definición (LDD) y control (LCD). Que sea declarativo describe cómo se expresan las órdenes, no limita para qué sirven."
   },
   {
     "id": "T8-VF-EX-24",
@@ -1934,7 +1934,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La cláusula SELECT aparece antes de FROM en el orden de escritura habitual de una consulta.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Como SELECT se escribe antes que FROM, el SGBD evalúa lógicamente la lista de columnas antes de conocer las tablas.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -1948,9 +1948,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "El orden de escritura no es el de ejecución. Lógicamente se evalúa primero FROM, luego WHERE, GROUP BY, HAVING, SELECT y ORDER BY. Sin conocer las tablas no se podrían resolver las columnas."
   },
   {
     "id": "T8-VF-EX-25",
@@ -1959,7 +1959,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La cláusula WHERE aplica su condición a todas las filas antes de la agrupación.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En WHERE se conservan tanto las filas cuya condición es verdadera como aquellas en las que es desconocida por un NULL.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -1973,9 +1973,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "SQL usa lógica de tres valores: verdadero, falso y desconocido. WHERE solo conserva las filas con resultado verdadero; las desconocidas se descartan igual que las falsas."
   },
   {
     "id": "T8-VF-EX-26",
@@ -1984,7 +1984,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: HAVING se utiliza para filtrar individualmente las filas antes de GROUP BY.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una consulta puede usar HAVING sin GROUP BY, tratando todo el resultado como un único grupo.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -1998,9 +1998,9 @@
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": ""
+    "explicacion": "Es válido: SELECT COUNT(*) FROM emp HAVING COUNT(*) > 10. Sin GROUP BY, todas las filas que pasan el WHERE forman un solo grupo, que se conserva o se descarta entero."
   },
   {
     "id": "T8-VF-EX-27",
@@ -2009,7 +2009,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La expresión BETWEEN 20000 AND 25000 incluye ambos extremos del intervalo.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La condición x BETWEEN 25000 AND 20000 devuelve las mismas filas que x BETWEEN 20000 AND 25000.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2023,9 +2023,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "BETWEEN a AND b equivale a x >= a AND x <= b. Con los límites invertidos se pide x >= 25000 y x <= 20000 a la vez, algo imposible: no devuelve filas. El límite menor debe escribirse primero."
   },
   {
     "id": "T8-VF-EX-28",
@@ -2034,7 +2034,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: La condición precio NOT BETWEEN 20000 AND 25000 equivale a negar el intervalo BETWEEN.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: precio NOT BETWEEN 20 AND 30 equivale a precio < 20 OR precio > 30, y no incluye las filas con precio NULL.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2050,7 +2050,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Es la negación de precio >= 20 AND precio <= 30, que por De Morgan da precio < 20 OR precio > 30. Los extremos 20 y 30 quedan fuera. Con NULL ambas comparaciones son desconocidas, así que la fila no se devuelve."
   },
   {
     "id": "T8-VF-EX-29",
@@ -2059,7 +2059,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El operador IN puede expresarse mediante una combinación de condiciones de igualdad unidas por OR.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: x NOT IN (1, 2, 3) equivale a x <> 1 OR x <> 2 OR x <> 3.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2073,9 +2073,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "La negación de x = 1 OR x = 2 OR x = 3 es x <> 1 AND x <> 2 AND x <> 3. La versión con OR es verdadera para cualquier x no nulo, porque ningún número es igual a los tres a la vez."
   },
   {
     "id": "T8-VF-EX-30",
@@ -2084,7 +2084,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: COUNT(columna) cuenta los valores NULL de esa columna.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Si ninguna fila cumple el WHERE, SELECT COUNT(*), SUM(sal) sin GROUP BY devuelve una fila con 0 y NULL.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2098,9 +2098,9 @@
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": ""
+    "explicacion": "Una consulta con funciones de grupo y sin GROUP BY devuelve siempre una fila. COUNT sobre un conjunto vacío es 0; SUM, AVG, MAX y MIN devuelven NULL."
   },
   {
     "id": "T8-VF-EX-31",
@@ -2109,7 +2109,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: MAX y MIN son funciones de agrupación presentadas en el tema.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: MAX y MIN pueden aplicarse a columnas de fecha y de texto, no solo a columnas numéricas.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2125,7 +2125,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Funcionan con cualquier tipo que se pueda ordenar: en fechas MAX es la más reciente y en texto el último según la ordenación. En cambio, SUM y AVG requieren valores numéricos."
   },
   {
     "id": "T8-VF-EX-32",
@@ -2134,7 +2134,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: SUM calcula la suma de los valores de una columna.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: SUM(sal + comision) y SUM(sal) + SUM(comision) devuelven siempre el mismo resultado, aunque comision tenga nulos.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2148,9 +2148,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "En SUM(sal + comision), si comision es NULL la suma de esa fila es NULL y se ignora entera, incluido su sal. SUM(sal) + SUM(comision) sí cuenta ese sal. Con las filas (100, NULL) y (200, 10) salen 210 y 310."
   },
   {
     "id": "T8-VF-EX-33",
@@ -2159,7 +2159,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: GROUP BY permite agrupar filas que comparten el valor de una o varias columnas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En GROUP BY, las filas que tienen NULL en la columna de agrupación se descartan y no forman ningún grupo.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2173,9 +2173,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "Todos los NULL de la columna de agrupación se reúnen en un mismo grupo, que aparece en el resultado. Para excluirlo hay que filtrar con WHERE columna IS NOT NULL."
   },
   {
     "id": "T8-VF-EX-34",
@@ -2184,7 +2184,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una consulta con UNION exige que las consultas combinadas tengan el mismo número de columnas compatibles.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En un UNION, las columnas de las dos consultas deben llamarse igual, además de coincidir en número y ser compatibles.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2198,9 +2198,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "No hace falta que se llamen igual: la correspondencia es por posición. Deben coincidir en número y tener tipos compatibles. Los nombres del resultado son los de la primera consulta."
   },
   {
     "id": "T8-VF-EX-35",
@@ -2209,7 +2209,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UNION ALL conserva las filas duplicadas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Cuando se sabe que no habrá filas repetidas, UNION ALL suele ser preferible a UNION porque evita buscar duplicados.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2225,7 +2225,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "UNION debe ordenar o aplicar una técnica de dispersión para eliminar repetidos, lo que tiene un coste. UNION ALL solo concatena. Si los conjuntos son disjuntos y sin repetidos internos, el resultado es el mismo."
   },
   {
     "id": "T8-VF-EX-36",
@@ -2234,7 +2234,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: INTERSECT devuelve las filas comunes a las dos consultas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: A INTERSECT B puede devolver una misma fila varias veces si aparece repetida en A y en B.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2248,9 +2248,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "INTERSECT (sin ALL) devuelve las filas comunes eliminando duplicados. Aunque una fila esté tres veces en cada consulta, aparece una sola vez."
   },
   {
     "id": "T8-VF-EX-37",
@@ -2259,7 +2259,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: CROSS JOIN es una forma de obtener el producto cartesiano.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Si una de las dos tablas está vacía, su CROSS JOIN con otra de 100 filas no devuelve ninguna fila.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2275,7 +2275,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "El producto cartesiano tiene tantas filas como el producto de ambos tamaños: 100 × 0 = 0. No hay parejas que formar."
   },
   {
     "id": "T8-VF-EX-38",
@@ -2284,7 +2284,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Un INNER JOIN conserva también las filas sin correspondencia de ambas tablas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Un INNER JOIN entre una tabla de 10 filas y otra de 3 nunca puede devolver más de 10 filas.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2300,7 +2300,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "El número de filas depende de cuántas parejas cumplen la condición. Si cada fila de la primera casa con las 3 de la segunda, salen 30. El límite es el producto, no el tamaño mayor."
   },
   {
     "id": "T8-VF-EX-39",
@@ -2309,7 +2309,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: LEFT OUTER JOIN conserva todas las filas de la tabla situada a la izquierda.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: A LEFT OUTER JOIN B devuelve el mismo conjunto de datos que B RIGHT OUTER JOIN A con la misma condición.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2325,7 +2325,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "En ambos casos se conservan todas las filas de A. Solo puede cambiar el orden de las columnas al usar SELECT *."
   },
   {
     "id": "T8-VF-EX-40",
@@ -2334,7 +2334,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: FULL OUTER JOIN conserva las filas coincidentes y también las no coincidentes de ambas tablas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En un FULL OUTER JOIN, una fila sin correspondencia se combina con todas las filas de la otra tabla.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2348,9 +2348,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "Una fila sin pareja aparece una sola vez, con NULL en las columnas de la otra tabla. Combinar con todas las filas es lo que hace el producto cartesiano."
   },
   {
     "id": "T8-VF-EX-41",
@@ -2359,7 +2359,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una consulta anidada contiene una consulta dentro de otra.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una subconsulta usada con el operador = falla en ejecución si devuelve más de una fila.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2375,7 +2375,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "El operador = espera un único valor. Si la subconsulta devuelve varias filas se produce un error (ORA-01427 en Oracle). Para varios valores hay que usar IN, ANY o ALL. Si no devuelve ninguna, la comparación es desconocida."
   },
   {
     "id": "T8-VF-EX-42",
@@ -2384,7 +2384,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: ANY y SOME son sinónimos según el material del tema.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: x = ANY (subconsulta) equivale a IN, pero x <> ANY (subconsulta) no equivale a NOT IN.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2400,7 +2400,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "= ANY es cierto si x coincide con algún valor: igual que IN. <> ANY es cierto si x es distinto de al menos un valor, algo mucho más débil. NOT IN equivale a <> ALL."
   },
   {
     "id": "T8-VF-EX-43",
@@ -2409,7 +2409,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: El predicado ANY exige que la comparación sea cierta para todos los valores de la subconsulta.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: x > ANY (10, 20, 30) es cierto para x = 15, mientras que x > ALL (10, 20, 30) no lo es.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2423,9 +2423,9 @@
       }
     ],
     "respuestas_correctas": [
-      "B"
+      "A"
     ],
-    "explicacion": ""
+    "explicacion": "ANY basta con un valor: 15 > 10. ALL exige todos, y 15 no es mayor que 20 ni que 30. En la práctica, > ANY compara con el mínimo y > ALL con el máximo cuando el conjunto no está vacío y no tiene nulos."
   },
   {
     "id": "T8-VF-EX-44",
@@ -2434,82 +2434,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: CREATE VIEW define una vista a partir de una consulta SELECT.",
-    "imagen": "",
-    "codigo": "",
-    "opciones": [
-      {
-        "letra": "A",
-        "texto": "Verdadero"
-      },
-      {
-        "letra": "B",
-        "texto": "Falso"
-      }
-    ],
-    "respuestas_correctas": [
-      "A"
-    ],
-    "explicacion": ""
-  },
-  {
-    "id": "T8-VF-EX-45",
-    "asignatura": "BD",
-    "tema": 8,
-    "tipo": "vf",
-    "dificultad": "medio",
-    "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: INSERT INTO puede insertar filas obtenidas mediante una consulta SELECT.",
-    "imagen": "",
-    "codigo": "",
-    "opciones": [
-      {
-        "letra": "A",
-        "texto": "Verdadero"
-      },
-      {
-        "letra": "B",
-        "texto": "Falso"
-      }
-    ],
-    "respuestas_correctas": [
-      "A"
-    ],
-    "explicacion": ""
-  },
-  {
-    "id": "T8-VF-EX-46",
-    "asignatura": "BD",
-    "tema": 8,
-    "tipo": "vf",
-    "dificultad": "medio",
-    "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UPDATE permite modificar una o varias columnas mediante SET.",
-    "imagen": "",
-    "codigo": "",
-    "opciones": [
-      {
-        "letra": "A",
-        "texto": "Verdadero"
-      },
-      {
-        "letra": "B",
-        "texto": "Falso"
-      }
-    ],
-    "respuestas_correctas": [
-      "A"
-    ],
-    "explicacion": ""
-  },
-  {
-    "id": "T8-VF-EX-47",
-    "asignatura": "BD",
-    "tema": 8,
-    "tipo": "vf",
-    "dificultad": "medio",
-    "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: DROP TABLE elimina únicamente las filas, pero mantiene la definición de la tabla.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Todas las vistas admiten INSERT, UPDATE y DELETE, también las que usan GROUP BY o DISTINCT.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2525,7 +2450,82 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": ""
+    "explicacion": "Para modificar a través de una vista, cada fila de la vista debe poder relacionarse sin ambigüedad con una fila de la tabla base. Con GROUP BY, funciones de grupo o DISTINCT esa correspondencia se pierde y la vista no es actualizable directamente."
+  },
+  {
+    "id": "T8-VF-EX-45",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: INSERT INTO t SELECT ... exige añadir la palabra VALUES delante del SELECT para insertar varias filas.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "La forma correcta es INSERT INTO t (columnas) SELECT ..., sin VALUES. VALUES se emplea para escribir explícitamente los valores de una fila."
+  },
+  {
+    "id": "T8-VF-EX-46",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UPDATE emp SET sal = sal * 2 WHERE id = 999 produce un error si no existe ninguna fila con ese id.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "B"
+    ],
+    "explicacion": "No es un error: la sentencia se ejecuta correctamente y actualiza 0 filas. Un WHERE que no selecciona nada simplemente no cambia datos."
+  },
+  {
+    "id": "T8-VF-EX-47",
+    "asignatura": "BD",
+    "tema": 8,
+    "tipo": "vf",
+    "dificultad": "medio",
+    "diapositiva": "Tema 8",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En Oracle, DROP TABLE sobre una tabla referenciada por claves ajenas falla salvo que se indique CASCADE CONSTRAINTS.",
+    "imagen": "",
+    "codigo": "",
+    "opciones": [
+      {
+        "letra": "A",
+        "texto": "Verdadero"
+      },
+      {
+        "letra": "B",
+        "texto": "Falso"
+      }
+    ],
+    "respuestas_correctas": [
+      "A"
+    ],
+    "explicacion": "No se puede dejar una clave ajena apuntando a una tabla inexistente. CASCADE CONSTRAINTS elimina esas restricciones en las tablas hijas, pero no borra dichas tablas ni sus filas."
   },
   {
     "id": "T8-VF-EX-48",
@@ -2534,7 +2534,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: ALTER TABLE puede utilizarse para añadir, modificar, borrar o renombrar columnas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Al borrar con ALTER TABLE una columna, se eliminan las filas que tenían algún valor en ella.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2548,9 +2548,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "DROP COLUMN quita esa columna y sus valores de todas las filas, pero las filas siguen existiendo con las demás columnas. Las filas se borran con DELETE."
   },
   {
     "id": "T8-VF-EX-49",
@@ -2559,7 +2559,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una restricción CHECK permite comprobar una condición sobre los valores.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una restricción CHECK declarada a nivel de tabla puede comparar dos columnas de la misma fila.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2575,7 +2575,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "Por ejemplo: CHECK (fecha_fin >= fecha_inicio). Como intervienen dos columnas, se declara como restricción de tabla. Lo que no puede hacer normalmente un CHECK es consultar otras filas o tablas mediante subconsultas."
   },
   {
     "id": "T8-VF-EX-50",
@@ -2584,7 +2584,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: UNIQUE y PRIMARY KEY son restricciones de unicidad que aparecen en la definición de tablas.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Una tabla puede tener varias restricciones UNIQUE, pero una sola PRIMARY KEY, y las columnas UNIQUE pueden admitir nulos.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2600,7 +2600,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "La clave primaria es única por tabla y no admite nulos. UNIQUE sirve para las claves alternativas: puede haber varias y, salvo que se declaren NOT NULL, permiten valores nulos."
   },
   {
     "id": "T8-VF-EX-51",
@@ -2609,7 +2609,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: En el material, el comportamiento predeterminado de borrado y actualización referencial es restringido (NO ACTION).",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Si no se define ninguna acción referencial, al borrar un departamento con empleados se borran también esos empleados.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2623,9 +2623,9 @@
       }
     ],
     "respuestas_correctas": [
-      "A"
+      "B"
     ],
-    "explicacion": ""
+    "explicacion": "Según el material, el comportamiento por defecto es restringido (NO ACTION): el borrado se rechaza mientras haya filas que lo referencien. Para borrar los empleados habría que declarar ON DELETE CASCADE."
   },
   {
     "id": "T8-VF-EX-52",
@@ -2634,7 +2634,7 @@
     "tipo": "vf",
     "dificultad": "medio",
     "diapositiva": "Tema 8",
-    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: GRANT y REVOKE se relacionan con la seguridad y protección dentro del LCD.",
+    "pregunta": "Indica si la siguiente afirmaci?n es verdadera o falsa: Si A concede a B un privilegio WITH GRANT OPTION y B lo concede a C, B queda autorizado a propagarlo, y la concesión se retira con REVOKE.",
     "imagen": "",
     "codigo": "",
     "opciones": [
@@ -2650,7 +2650,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": ""
+    "explicacion": "WITH GRANT OPTION permite al receptor conceder a otros el privilegio de objeto. REVOKE lo retira; en el caso de privilegios de objeto en Oracle, la retirada alcanza también a las concesiones encadenadas. GRANT y REVOKE forman parte del control de seguridad."
   },
   {
     "id": "T8-P3-MC-01",
@@ -2683,7 +2683,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "SELECT nombre_completo FROM medico WHERE salario BETWEEN 2000 AND 4000;"
+    "explicacion": "'Inclusive' significa que 2000 y 4000 deben entrar, y BETWEEN incluye ambos extremos. Con > y < quedarían fuera los dos límites. IN (2000, 4000) solo selecciona esos dos valores exactos. HAVING sirve para filtrar grupos, no para sustituir al WHERE en este filtro por filas."
   },
   {
     "id": "T8-P3-MC-02",
@@ -2716,7 +2716,7 @@
     "respuestas_correctas": [
       "B"
     ],
-    "explicacion": "La subconsulta obtiene las parejas de área y unidad de médicos en ese rango salarial; DISTINCT evita repetir edificios."
+    "explicacion": "El salario está en MEDICO y el edificio en AREA, así que hay que relacionarlas. La subconsulta devuelve las parejas (nom_area, id_unidad) de los médicos en el rango, y la consulta externa busca las áreas con esas parejas: se comparan dos columnas porque la clave de AREA es compuesta. DISTINCT evita edificios repetidos. Las demás buscan columnas en la tabla equivocada o agrupan por una columna que no corresponde."
   },
   {
     "id": "T8-P3-MC-03",
@@ -2749,7 +2749,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": "Es una autocombinación (self join): la columna mentor de un médico referencia el id de otro médico."
+    "explicacion": "Es una autocombinación (self join): la misma tabla se usa dos veces con alias distintos. m1 es el médico y m2 su mentor, unidos por m1.mentor = m2.id. WHERE mentor = id solo encontraría médicos que son mentores de sí mismos; CROSS JOIN combina todos con todos; GROUP BY no relaciona cada médico con su mentor. Con este JOIN interno no aparecen los médicos sin mentor (para incluirlos haría falta LEFT JOIN)."
   },
   {
     "id": "T8-P3-MC-04",
@@ -2782,7 +2782,7 @@
     "respuestas_correctas": [
       "C"
     ],
-    "explicacion": "Las funciones de grupo no se utilizan en WHERE; para filtrar grupos se utiliza HAVING."
+    "explicacion": "WHERE se evalúa fila a fila antes de agrupar, cuando todavía no existen grupos que contar, así que COUNT(*) no está permitido ahí y la consulta da error. La versión correcta es SELECT nom_area FROM medico GROUP BY nom_area HAVING COUNT(*) > 1."
   },
   {
     "id": "T8-P3-MC-05",
@@ -2815,7 +2815,7 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": "La salida ordenada por salario ascendente es Gregory House (5000) y Lisa Cuddy (6000)."
+    "explicacion": "La consulta filtra los médicos de la unidad URG1 y los ordena por salario; al no indicar DESC, el orden es ascendente. En los datos de la prueba son Gregory House (5000) y Lisa Cuddy (6000), así que House aparece primero. Las otras opciones invierten el orden, intercambian los salarios o muestran médicos que no corresponden a esa salida."
   },
   {
     "id": "T8-P3-MC-06",
@@ -2848,6 +2848,6 @@
     "respuestas_correctas": [
       "A"
     ],
-    "explicacion": "La clave ajena compuesta de MEDICO referencia las columnas nombre e id_unidad de AREA."
+    "explicacion": "Para añadir una restricción a una tabla existente se usa ALTER TABLE ... ADD CONSTRAINT. Como la clave primaria de AREA es compuesta (nombre, id_unidad), la clave ajena de MEDICO también tiene dos columnas, en el orden correspondiente. UPDATE cambia datos, no restricciones; una vista no crea ninguna clave ajena; y la opción sobre AREA no es sintaxis válida."
   }
 ]
